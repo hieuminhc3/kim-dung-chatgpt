@@ -1,0 +1,39 @@
+{
+  "name": "Tô Phổ",
+  "slug": "to-pho",
+  "archetype": "youth",
+  "palette": {
+    "skin": "#E8B89E",
+    "skinShadow": "#CC9C83",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#8E5E42",
+    "robeShadow": "#6B442E",
+    "lapel": "#B58E66",
+    "innerCollar": "#E6DEC8",
+    "belt": "#593B2A",
+    "beltShadow": "#3D271B",
+    "blush": "#DF8274"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "accessoryColor": "#8E5E42",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "fur_cap"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "neutral"
+  }
+}

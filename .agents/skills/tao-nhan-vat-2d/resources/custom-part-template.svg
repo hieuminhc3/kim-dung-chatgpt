@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <!--
+    SHARED ARTBOARD TEMPLATE (512 x 640 px @ 1080p)
+    Use these exact coordinate anchors when authoring customHairFrontSvg, customHairBackSvg,
+    customTorsoExtraSvg, or customPropSvg in a character .spec.json!
+    - Orientation: 3/4 facing RIGHT (+X)
+    - Skull bounds (male): x=147..365, y=188..382 | Left ear: x=147..182, y=279..336
+    - Skull bounds (female/youth): x=151..359, y=202..398 | Left ear: x=151..184, y=296..352
+    - Nose-chin 3/4 axis: x ≈ 296..307
+    - Armless torso bounds: x=162..350, y=374..564 (hem curve peak at y=564)
+    - Head+Hair unified pivot (headBase & hairBack locked together): (248, 378) [male] / (248, 394) [female]
+    - Unified hair rule: split fill + outer-only 6px stroke so no internal 6px seam cuts between hair_front and hair_back
+    - Default Floating Hand pivot: (392, 444) [male] / (390, 456) [female] / (388, 446) [angular]
+    - Weapon grip axis: rotate(28) around hand pivot (handle centered at y=-21..+26, guard at y<=-21)
+  -->
+  <g stroke="#00AEEF" stroke-width="1" stroke-dasharray="4 4" fill="none" opacity="0.5">
+    <rect x="147" y="188" width="218" height="194"/>
+    <line x1="296" y1="140" x2="296" y2="580"/>
+    <rect x="162" y="374" width="188" height="190"/>
+    <circle cx="392" cy="444" r="24"/>
+  </g>
+</svg>

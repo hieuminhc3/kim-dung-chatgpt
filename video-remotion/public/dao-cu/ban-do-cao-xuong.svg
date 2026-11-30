@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" shape-rendering="geometricPrecision">
+  <!-- Bản Đồ Mê Cung Cao Xương Tây Vực (SC-30) -->
+  <rect x="26" y="24" width="434" height="316" rx="8" fill="#2B1B11" opacity="0.24" />
+  <!-- Tấm da dê cổ viền răng cưa nhẹ -->
+  <path d="M 24 22 L 456 26 L 450 332 L 22 328 Z" fill="#E6D2AD" stroke="#3E1D10" stroke-width="4.2" stroke-linejoin="round" />
+  <rect x="42" y="40" width="394" height="272" fill="none" stroke="#9B7A52" stroke-width="2.4" stroke-dasharray="10 6" />
+
+  <!-- Ký hiệu cồn cát & núi Tây Vực -->
+  <g stroke="#7A6248" stroke-width="2.6" fill="none" stroke-linecap="round">
+    <path d="M 68 92 L 88 62 L 108 92 M 96 92 L 116 68 L 136 92" />
+    <path d="M 332 88 L 354 58 L 376 88 M 364 88 L 386 64 L 406 88" />
+    <path d="M 68 272 Q 112 254, 156 272" />
+    <path d="M 326 268 Q 372 250, 412 268" />
+  </g>
+
+  <!-- Mê cung trung tâm Cao Xương -->
+  <g transform="translate(154, 96)" stroke="#3E1D10" stroke-width="4" fill="none" stroke-linecap="square">
+    <rect x="0" y="0" width="172" height="164" fill="#D9C196" />
+    <path d="M 0 36 L 128 36 M 44 74 L 172 74 M 28 116 L 140 116" />
+    <path d="M 44 0 L 44 36 M 128 36 L 128 116 M 84 74 L 84 164" />
+    <!-- Dấu X đỏ chỉ mật thất -->
+    <line x1="72" y1="128" x2="96" y2="152" stroke="#9E3B2E" stroke-width="5" />
+    <line x1="96" y1="128" x2="72" y2="152" stroke="#9E3B2E" stroke-width="5" />
+  </g>
+
+  <!-- Đường chấm dẫn từ Tây Nguyên -->
+  <path d="M 76 176 Q 112 150, 152 178" fill="none" stroke="#9E3B2E" stroke-width="3.5" stroke-dasharray="8 6" />
+  <rect x="140" y="274" width="200" height="32" rx="5" fill="#9E4B3B" stroke="#3E1D10" stroke-width="2.5" />
+  <text x="240" y="296" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="16" fill="#F2E4C8">MÊ CUNG CAO XƯƠNG</text>
+</svg>

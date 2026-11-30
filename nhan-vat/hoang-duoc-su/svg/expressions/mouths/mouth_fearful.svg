@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  
+      <g>
+        <clipPath id="m-fear"><path d="M 273 353 C 277 343, 289 341, 297 344 C 305 341, 314 345, 315 355 C 316 363, 306 366, 295 362 C 284 366, 271 362, 273 353 Z"/></clipPath>
+        <path d="M 273 353 C 277 343, 289 341, 297 344 C 305 341, 314 345, 315 355 C 316 363, 306 366, 295 362 C 284 366, 271 362, 273 353 Z" fill="#5E211E"/>
+        <rect x="271" y="340" width="48" height="7" fill="#FAF6EE" clip-path="url(#m-fear)"/>
+        <ellipse cx="294" cy="362" rx="13" ry="6.5" fill="#E06D65" clip-path="url(#m-fear)"/>
+        <path d="M 273 353 C 277 343, 289 341, 297 344 C 305 341, 314 345, 315 355 C 316 363, 306 366, 295 362 C 284 366, 271 362, 273 353 Z" fill="none" stroke="#4D2719" stroke-width="3.7" stroke-linejoin="round"/>
+      </g>
+    
+</svg>

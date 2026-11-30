@@ -1,0 +1,38 @@
+{
+  "name": "Lính Nhà Thanh",
+  "slug": "linh-nha-thanh",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E5B298",
+    "skinShadow": "#CA977E",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#3C4C63",
+    "robeShadow": "#2A3647",
+    "lapel": "#9C3E34",
+    "innerCollar": "#E6DEC8",
+    "belt": "#4A3A32",
+    "beltShadow": "#332721",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "qing_braid",
+    "frontStyle": "qing_cap"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "angry"
+  }
+}

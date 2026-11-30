@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="440" viewBox="0 0 560 440" shape-rendering="geometricPrecision">
+  <!-- Đôi Uyên Ương Đao (Uyên dài + Ương ngắn) đặt chéo trước cuộn tranh -->
+  <!-- Đao 1 (Uyên - bên trái chéo lên phải) -->
+  <g transform="translate(280, 290) rotate(-32)">
+    <path d="M -16 40 L -14 -165 Q -10 -215, 18 -245 Q 24 -190, 14 -140 L 14 40 Z"
+          fill="#C9D6E2" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+    <path d="M 2 -198 Q 20 -175, 14 -140 L 14 40 L 2 40 Z" fill="#8EA2B8" />
+    <rect x="-32" y="36" width="64" height="16" rx="5" fill="#C99D52" stroke="#3E1D10" stroke-width="3.5" />
+    <rect x="-10" y="52" width="20" height="72" rx="4" fill="#9E3B2E" stroke="#3E1D10" stroke-width="3.5" />
+    <circle cx="0" cy="132" r="12" fill="#C99D52" stroke="#3E1D10" stroke-width="3.5" />
+  </g>
+
+  <!-- Đao 2 (Ương - bên phải chéo lên trái) -->
+  <g transform="translate(280, 290) rotate(32)">
+    <path d="M -14 40 L -14 -125 Q -8 -168, -20 -196 Q 12 -162, 16 -110 L 16 40 Z"
+          fill="#C9D6E2" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+    <path d="M -14 -125 L -14 40 L 0 40 L 0 -145 Z" fill="#8EA2B8" />
+    <rect x="-30" y="36" width="60" height="16" rx="5" fill="#C99D52" stroke="#3E1D10" stroke-width="3.5" />
+    <rect x="-10" y="52" width="20" height="68" rx="4" fill="#465E75" stroke="#3E1D10" stroke-width="3.5" />
+    <circle cx="0" cy="128" r="12" fill="#C99D52" stroke="#3E1D10" stroke-width="3.5" />
+  </g>
+</svg>

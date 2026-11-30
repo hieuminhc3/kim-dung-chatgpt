@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  
+      <path d="M 233 290 C 249 289, 266 279, 281 270" fill="none" stroke="#2B1914" stroke-width="6" stroke-linecap="round"/>
+      <path d="M 316 271 C 328 281, 340 289, 351 291" fill="none" stroke="#2B1914" stroke-width="5.5" stroke-linecap="round"/>
+      <path d="M 295 276 L 296 288" fill="none" stroke="#552821" stroke-width="2.5" stroke-linecap="round"/>
+    
+</svg>

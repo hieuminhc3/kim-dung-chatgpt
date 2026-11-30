@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="440" viewBox="0 0 260 440" shape-rendering="geometricPrecision">
+  <!-- Cờ Phái Hoa Sơn (SC-23, SC-42) -->
+  <rect x="44" y="42" width="12" height="384" rx="5" fill="#5D3B25" stroke="#3E1D10" stroke-width="3.8" />
+  <polygon points="50,12 62,46 38,46" fill="#C99D52" stroke="#3E1D10" stroke-width="3.2" stroke-linejoin="round" />
+  <line x1="56" y1="62" x2="224" y2="62" stroke="#5D3B25" stroke-width="8" stroke-linecap="round" />
+  <path d="M 68 64 L 214 64 L 214 316 L 141 286 L 68 316 Z" fill="#465E75" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 190 66 L 212 66 L 212 314 L 190 305 Z" fill="#324659" />
+  <path d="M 80 76 L 202 76 L 202 296 L 141 271 L 80 296 Z" fill="none" stroke="#D8DFEA" stroke-width="3.5" />
+  <!-- Song Kiếm & Đỉnh Hoa Sơn -->
+  <g transform="translate(141, 146)">
+    <polygon points="-34,24 0,-28 34,24" fill="#8FA4BA" stroke="#3E1D10" stroke-width="3" stroke-linejoin="round" />
+    <line x1="0" y1="-34" x2="0" y2="30" stroke="#F2E4C8" stroke-width="5" stroke-linecap="round" />
+    <line x1="-14" y1="12" x2="14" y2="12" stroke="#C99D52" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <text x="141" y="218" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="20" fill="#F2E4C8">HOA SƠN</text>
+  <text x="141" y="244" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="13" fill="#C8D6E2">KIẾM PHÁI</text>
+</svg>

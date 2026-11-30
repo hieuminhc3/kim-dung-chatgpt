@@ -1,0 +1,25 @@
+{
+  "name": "character-2d-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:preview": "remotion render src/index.ts CharacterStatePreview out/character-state-preview.mp4 --codec=h264 --crf=18",
+    "render:ch00": "node scripts/build-video.mjs draft ch00",
+    "render:master": "node scripts/build-video.mjs master",
+    "qc:stills": "node scripts/build-video.mjs stills",
+    "chapters": "node scripts/build-video.mjs chapters"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@remotion/fonts": "4.0.547",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "typescript": "^5.7.3"
+  }
+}

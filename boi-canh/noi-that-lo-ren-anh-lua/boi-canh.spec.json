@@ -1,0 +1,26 @@
+{
+  "name": "Nội Thất Lò Rèn Ánh Lửa (Đúc Đồ Long – Ỷ Thiên)",
+  "slug": "noi-that-lo-ren-anh-lua",
+  "group": "B3_interior_blacksmith_forge",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/noi-that-lo-ren-anh-lua/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 718,
+    "yStand": 950,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "embers",
+    "count": 44,
+    "seed": 1265
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

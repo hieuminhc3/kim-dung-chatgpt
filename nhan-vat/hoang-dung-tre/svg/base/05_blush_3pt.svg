@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <clipPath id="head-clip"><path d="M 198 202 C 242 186, 324 194, 349 234 C 359 252, 355 282, 354 300 C 354 316, 364 332, 359 352 C 353 378, 322 398, 282 398 C 238 398, 200 380, 184 352 C 164 354, 150 338, 151 318 C 152 298, 166 290, 182 296 C 180 262, 185 218, 198 202 Z"/></clipPath>
+  </defs>
+  
+    <g clip-path="url(#head-clip)" opacity="0.35" filter="url(#blur-blush)"><ellipse cx="238" cy="336" rx="24" ry="13" fill="#EA8D86"/><ellipse cx="304" cy="329" rx="10" ry="12" fill="#EA8D86"/><ellipse cx="350" cy="336" rx="14" ry="12" fill="#EA8D86"/></g>
+  
+</svg>

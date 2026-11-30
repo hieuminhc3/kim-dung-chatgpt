@@ -1,0 +1,40 @@
+{
+  "name": "Nỗ Nhĩ Cáp Xích",
+  "slug": "no-nhi-cap-xich",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#E2AE93",
+    "skinShadow": "#C7937A",
+    "hair": "#8C8986",
+    "hairShadow": "#6B6865",
+    "beard": "#8C8986",
+    "robe": "#8E3F35",
+    "robeShadow": "#6B2D25",
+    "lapel": "#C49852",
+    "innerCollar": "#E6DEC8",
+    "belt": "#4A3628",
+    "beltShadow": "#33241A",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "accessoryColor": "#8E3F35",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "fur_cap"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "angry"
+  }
+}

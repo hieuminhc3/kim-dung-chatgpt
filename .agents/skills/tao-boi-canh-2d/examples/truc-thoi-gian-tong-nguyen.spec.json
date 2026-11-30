@@ -1,0 +1,39 @@
+{
+  "name": "Trục Thời Gian Nam Tống – Nguyên",
+  "slug": "truc-thoi-gian-tong-nguyen",
+  "group": "D2_timeline_scroll",
+  "mode": "procedural_vector",
+  "referenceSample": "hinh-anh/boi-canh/25-nen-giay-truc-thoi-gian.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 736,
+    "yStand": 736
+  },
+  "timeline": {
+    "parchmentCenter": "#EBDDC1",
+    "parchmentCorner": "#C2B59E",
+    "axisY": 736,
+    "axisHeight": 14,
+    "dynasties": [
+      { "label": "Nam Tống", "startX": 0, "endX": 1140, "color": "#55708A" },
+      { "label": "Nguyên", "startX": 1148, "endX": 1920, "color": "#948B72" }
+    ],
+    "bookSpans": [
+      { "title": "Thần điêu đại hiệp", "startX": 120, "endX": 680, "color": "#9E4B3B" }
+    ],
+    "milestones": [
+      { "year": "1236", "x": 120, "tagY": 575 },
+      { "year": "1259", "x": 680, "tagY": 575 },
+      { "year": "1273", "x": 990, "tagY": 380, "caption": "Tương Dương thất thủ" },
+      { "year": "1279", "x": 1144, "tagY": 240, "caption": "Nam Tống mất" }
+    ]
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

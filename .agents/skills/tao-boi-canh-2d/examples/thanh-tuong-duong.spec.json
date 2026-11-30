@@ -1,0 +1,24 @@
+{
+  "name": "Thành Tương Dương Biển Lửa",
+  "slug": "thanh-tuong-duong",
+  "group": "A4_fortress_siege_fire",
+  "mode": "illustrated_plate",
+  "referenceSample": "hinh-anh/boi-canh/16-thanh-tuong-duong-bien-lua.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 696,
+    "yStand": 956,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "embers",
+    "count": 56,
+    "seed": 1273
+  },
+  "timeVariants": ["day"]
+}

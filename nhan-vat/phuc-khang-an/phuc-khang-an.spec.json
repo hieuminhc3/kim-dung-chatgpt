@@ -1,0 +1,38 @@
+{
+  "name": "Phúc Khang An",
+  "slug": "phuc-khang-an",
+  "archetype": "male",
+  "palette": {
+    "skin": "#F2C6B2",
+    "skinShadow": "#D6A894",
+    "hair": "#342C2E",
+    "hairShadow": "#221C1E",
+    "robe": "#584463",
+    "robeShadow": "#3F2F47",
+    "lapel": "#CFA044",
+    "innerCollar": "#EEE6D1",
+    "belt": "#8F3B32",
+    "beltShadow": "#6B2A23",
+    "blush": "#E58A7D"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "qing_braid",
+    "frontStyle": "qing_cap"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "folding_fan",
+    "actionExpression": "happy"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Giác Viễn",
+  "slug": "giac-vien",
+  "archetype": "monk",
+  "palette": {
+    "skin": "#ECC1A6",
+    "skinShadow": "#D0A389",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#787268",
+    "robeShadow": "#5C574F",
+    "lapel": "#918A7E",
+    "innerCollar": "#E6DEC8",
+    "belt": "#A3643B",
+    "beltShadow": "#7D4A29",
+    "blush": "#DF8878"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "monk_dots_6",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "bald_monk"
+  },
+  "torso": {
+    "collarStyle": "monk_kasaya",
+    "beltStyle": "none"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

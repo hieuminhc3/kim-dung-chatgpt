@@ -1,0 +1,36 @@
+{
+  "name": "Thành Tương Dương Công Thành & Biển Lửa · Bản duyệt toàn bộ",
+  "slug": "thanh-tuong-duong-master",
+  "group": "A4_fortress_siege_fire",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/thanh-tuong-duong-master/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 696,
+    "yStand": 956,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "embers",
+    "count": 56,
+    "seed": 1273
+  },
+  "timeVariants": [
+    "day"
+  ],
+  "artDirection": {
+    "tool": "ImageGen",
+    "brief": "Cổng Tương Dương với mảng lửa phía sau tường thành và sân trống",
+    "style": "Nền minh họa võ hiệp 2D 16:9, nét mực nâu mảnh, bóng phẳng một cấp. Giữ phần dưới 35% làm sân trống.",
+    "prompt": "Create an original high-craft illustrated 16:9 wide flat cel-shaded 2D background plate for a classical wuxia chibi animated explainer. FIRST local reference is the specific layout/design to re-illustrate with more craft, second reference is the already-approved production style. Use crisp fine warm brown drawn ink thinner than character outline, controlled muted matte colours, fine detail at edges and middle distance, one-step cel shadow. No blur, no 3D rendering, no typography, no people, no animals, no FX particles; use crisp illustration. Keep the bottom 35% a clean flat stage floor, wall/floor or true horizon at about 64% height across the central 70%. Ground must be usable for multiple characters, with no objects, dark perspective stripes or large shadows. historical Xiangyang city walls and central Chinese gate-house during the 1273 siege, layered slate and grey stone masonry, architecturally detailed curved roof, restrained flame tongues and smoke BEHIND the wall, calm uncluttered tan ash courtyard flat in the foreground, dusty burnt orange evening sky. No bodies, weapons or people.",
+    "references": [
+      "boi-canh/thanh-tuong-duong/layers/00_illustrated_base_plate.png",
+      "boi-canh/cung-ngo-ch00/layers/00_illustrated_base_plate.png"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "character": "Miêu Nhược Lan",
+  "slug": "mieu-nhuoc-lan",
+  "archetype": "female",
+  "artboard": {
+    "width": 512,
+    "height": 640,
+    "resolutionTarget": "1920x1080"
+  },
+  "orientation": "3/4_right",
+  "armlessTorso": true,
+  "unifiedHeadHairBlock": true,
+  "proportions": {
+    "headPercent": 61.5,
+    "torsoPercent": 38.5
+  },
+  "pivots": {
+    "groundShadow": [
+      256,
+      562
+    ],
+    "torso": [
+      256,
+      556
+    ],
+    "headBase": [
+      248,
+      394
+    ],
+    "hairBack": [
+      248,
+      394
+    ],
+    "handFrontDefault": [
+      390,
+      456
+    ]
+  },
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "fearful"
+  ],
+  "floatingHands": [
+    "hand_front_grip",
+    "hand_front_point",
+    "hand_front_palm",
+    "hand_front_hold"
+  ]
+}

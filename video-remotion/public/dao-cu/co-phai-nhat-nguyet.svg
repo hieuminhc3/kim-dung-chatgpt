@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="440" viewBox="0 0 260 440" shape-rendering="geometricPrecision">
+  <!-- Cờ Nhật Nguyệt Thần Giáo (SC-26, SC-42) -->
+  <rect x="44" y="42" width="12" height="384" rx="5" fill="#5D3B25" stroke="#3E1D10" stroke-width="3.8" />
+  <polygon points="50,12 62,46 38,46" fill="#C99D52" stroke="#3E1D10" stroke-width="3.2" stroke-linejoin="round" />
+  <line x1="56" y1="62" x2="224" y2="62" stroke="#5D3B25" stroke-width="8" stroke-linecap="round" />
+  <path d="M 68 64 L 214 64 L 214 316 L 141 286 L 68 316 Z" fill="#4E2638" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 190 66 L 212 66 L 212 314 L 190 305 Z" fill="#381A28" />
+  <path d="M 80 76 L 202 76 L 202 296 L 141 271 L 80 296 Z" fill="none" stroke="#C94B4B" stroke-width="3.5" />
+  <!-- Nhật + Nguyệt -->
+  <g transform="translate(141, 146)">
+    <circle cx="-12" cy="-6" r="18" fill="#E56A3C" stroke="#3E1D10" stroke-width="3" />
+    <path d="M 2 -14 A 20 20 0 1 1 2 22 A 14 16 0 1 0 2 -14 Z" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.6" />
+  </g>
+  <text x="141" y="218" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="18" fill="#F2E4C8">NHẬT NGUYỆT</text>
+  <text x="141" y="244" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="13" fill="#E58B7B">HẮC MỘC NHAI</text>
+</svg>

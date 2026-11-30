@@ -1,0 +1,22 @@
+{
+  "name": "Đình Viện Cầu Đá Hồ Sen (Cung Ngô Cô Tô / Vương Phủ)",
+  "slug": "dinh-vien-cau-da-ho-sen",
+  "group": "A3_pavilion_lotus_courtyard",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/dinh-vien-cau-da-ho-sen/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 675,
+    "yStand": 950,
+    "leftActorX": 540,
+    "rightActorX": 1360
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

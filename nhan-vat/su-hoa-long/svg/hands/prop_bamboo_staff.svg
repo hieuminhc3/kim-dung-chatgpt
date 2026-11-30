@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g transform="translate(388, 446) rotate(28)">
+          <rect x="-7" y="-210" width="14" height="270" rx="5" fill="#7FA668" stroke="#3E1D10" stroke-width="5"/>
+          <line x1="-8" y1="-152" x2="8" y2="-152" stroke="#4D2719" stroke-width="4"/>
+          <line x1="-8" y1="-88" x2="8" y2="-88" stroke="#4D2719" stroke-width="4"/>
+          <line x1="-8" y1="-26" x2="8" y2="-26" stroke="#4D2719" stroke-width="4"/>
+        </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="310" viewBox="0 0 240 310" shape-rendering="geometricPrecision">
+  <!-- Sách Phi Hồ Ngoại Truyện (SC-37) -->
+  <rect x="34" y="34" width="176" height="248" rx="6" fill="#2B1B11" opacity="0.25" />
+  <rect x="26" y="24" width="176" height="248" rx="6" fill="#4E6B7A" stroke="#3E1D10" stroke-width="4" />
+  <rect x="174" y="26" width="26" height="244" rx="4" fill="#3B5360" />
+  <g stroke="#EBDDC1" stroke-width="2.2">
+    <line x1="40" y1="24" x2="40" y2="272" />
+    <line x1="26" y1="74" x2="40" y2="74" />
+    <line x1="26" y1="128" x2="40" y2="128" />
+    <line x1="26" y1="182" x2="40" y2="182" />
+    <line x1="26" y1="234" x2="40" y2="234" />
+  </g>
+  <rect x="62" y="48" width="98" height="186" rx="4" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.8" />
+  <text x="111" y="92" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="18" fill="#2D1E14">PHI HỒ</text>
+  <text x="111" y="120" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="16" fill="#4E6B7A">NGOẠI</text>
+  <text x="111" y="148" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="16" fill="#4E6B7A">TRUYỆN</text>
+  <line x1="78" y1="170" x2="144" y2="170" stroke="#C99D52" stroke-width="2.2" />
+  <text x="111" y="196" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="13" fill="#5D3D28">~1770 · Phúc Khang An</text>
+</svg>

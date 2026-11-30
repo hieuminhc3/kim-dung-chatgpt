@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="420" viewBox="0 0 440 420" shape-rendering="geometricPrecision">
+  <!-- Bàn Thờ Linh Đường Viên Sùng Hoán (SC-31) -->
+  <ellipse cx="220" cy="388" rx="185" ry="18" fill="#2B1B11" opacity="0.24" />
+
+  <!-- Bài vị trung tâm -->
+  <g id="memorial-tablet">
+    <rect x="172" y="182" width="96" height="24" rx="4" fill="#5D3B25" stroke="#3E1D10" stroke-width="3.5" />
+    <rect x="186" y="42" width="68" height="142" rx="8" fill="#472D1E" stroke="#3E1D10" stroke-width="4" />
+    <rect x="196" y="54" width="48" height="118" rx="4" fill="#9E3B2E" stroke="#C99D52" stroke-width="2.5" />
+    <text x="220" y="92" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="14" fill="#F2E4C8">VIÊN</text>
+    <text x="220" y="114" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="14" fill="#F2E4C8">SÙNG</text>
+    <text x="220" y="136" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="14" fill="#F2E4C8">HOÁN</text>
+    <text x="220" y="158" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="11" fill="#E5C073">1630</text>
+  </g>
+
+  <!-- Bàn thờ gỗ tối -->
+  <g id="altar-table">
+    <rect x="70" y="226" width="28" height="154" rx="4" fill="#4E3120" stroke="#3E1D10" stroke-width="4" />
+    <rect x="342" y="226" width="28" height="154" rx="4" fill="#4E3120" stroke="#3E1D10" stroke-width="4" />
+    <!-- Khăn phủ bàn thờ trắng tang -->
+    <polygon points="96,226 344,226 332,334 108,334" fill="#E6DFD0" stroke="#3E1D10" stroke-width="3.5" stroke-linejoin="round" />
+    <polygon points="220,226 344,226 332,334 220,334" fill="#CFC6B4" />
+    <!-- Mặt bàn -->
+    <rect x="48" y="204" width="344" height="26" rx="5" fill="#6E462C" stroke="#3E1D10" stroke-width="4" />
+  </g>
+
+  <!-- Lư hương & 3 nén nhang đang cháy -->
+  <g id="incense-burner">
+    <line x1="208" y1="158" x2="205" y2="122" stroke="#5D3D28" stroke-width="2.5" />
+    <line x1="220" y1="158" x2="220" y2="118" stroke="#5D3D28" stroke-width="2.5" />
+    <line x1="232" y1="158" x2="235" y2="122" stroke="#5D3D28" stroke-width="2.5" />
+    <circle cx="205" cy="122" r="2.8" fill="#F46830" />
+    <circle cx="220" cy="118" r="2.8" fill="#F46830" />
+    <circle cx="235" cy="122" r="2.8" fill="#F46830" />
+    <path d="M 206 112 Q 198 94, 212 78 M 222 110 Q 230 90, 218 72" fill="none" stroke="#E5DEC8" stroke-width="2.6" stroke-linecap="round" opacity="0.65" />
+    <ellipse cx="220" cy="182" rx="34" ry="22" fill="#B58B42" stroke="#3E1D10" stroke-width="3.8" />
+    <rect x="196" y="196" width="48" height="10" rx="3" fill="#8C682E" stroke="#3E1D10" stroke-width="3" />
+  </g>
+
+  <!-- Hai cây nến trắng hai bên -->
+  <g id="candles">
+    <rect x="114" y="148" width="16" height="56" rx="3" fill="#EFE6D0" stroke="#3E1D10" stroke-width="3" />
+    <path d="M 122 124 Q 130 138, 122 146 Q 114 138, 122 124 Z" fill="#F89236" stroke="#3E1D10" stroke-width="2" />
+    <circle cx="122" cy="138" r="3.5" fill="#FFD45C" />
+
+    <rect x="310" y="148" width="16" height="56" rx="3" fill="#EFE6D0" stroke="#3E1D10" stroke-width="3" />
+    <path d="M 318 124 Q 326 138, 318 146 Q 310 138, 318 124 Z" fill="#F89236" stroke="#3E1D10" stroke-width="2" />
+    <circle cx="318" cy="138" r="3.5" fill="#FFD45C" />
+  </g>
+</svg>

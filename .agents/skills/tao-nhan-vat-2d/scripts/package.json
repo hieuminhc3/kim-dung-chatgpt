@@ -1,0 +1,10 @@
+{
+  "name": "tao-nhan-vat-2d-renderer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modular 2D chibi character SVG-to-PNG compiler for Kim Dung animation style",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "sharp": "^0.35.5"
+  }
+}

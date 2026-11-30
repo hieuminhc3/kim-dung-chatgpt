@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="520" viewBox="0 0 360 520" shape-rendering="geometricPrecision">
+  <!-- Cờ Mông Cổ Mặt Trời (Bị Dương Quá ném đá đánh gãy năm 1259 — SC-17) -->
+  <!-- Cán cờ -->
+  <rect x="74" y="54" width="14" height="446" rx="5" fill="#6E4932" stroke="#3E1D10" stroke-width="4" />
+  <!-- Đỉnh giáo đồng -->
+  <polygon points="81,14 96,56 66,56" fill="#C99D52" stroke="#3E1D10" stroke-width="3.5" stroke-linejoin="round" />
+  <!-- Chùm đuôi ngựa dưới mũi giáo -->
+  <path d="M 78 62 Q 52 98, 58 148 Q 74 128, 81 154 Q 88 128, 102 146 Q 108 98, 84 62 Z"
+        fill="#D9CEB8" stroke="#3E1D10" stroke-width="3.2" stroke-linejoin="round" />
+
+  <!-- Lá cờ tam giác đuôi nheo -->
+  <path d="M 88 78 L 328 118 L 284 186 L 324 252 L 88 278 Z"
+        fill="#B54632" stroke="#3E1D10" stroke-width="4.5" stroke-linejoin="round" />
+  <!-- Viền vàng mặt cờ -->
+  <path d="M 96 92 L 304 126 L 268 186 L 300 240 L 96 264 Z"
+        fill="none" stroke="#E0B660" stroke-width="4" stroke-linejoin="round" />
+  <!-- Cel shadow nếp cờ -->
+  <path d="M 205 106 L 304 126 L 268 186 L 300 240 L 200 254 Q 225 180, 205 106 Z" fill="#8C3122" opacity="0.45" />
+
+  <!-- Biểu tượng Mặt Trời & Trăng Lưỡi Liềm vàng -->
+  <g transform="translate(182, 180)">
+    <!-- Tia mặt trời -->
+    <g fill="#E5B95C" stroke="#3E1D10" stroke-width="2.5">
+      <polygon points="0,-54 7,-34 -7,-34" />
+      <polygon points="0,54 7,34 -7,34" />
+      <polygon points="-54,0 -34,7 -34,-7" />
+      <polygon points="54,0 34,7 34,-7" />
+      <polygon points="-38,-38 -20,-28 -28,-20" />
+      <polygon points="38,-38 28,-20 20,-28" />
+      <polygon points="-38,38 -28,20 -20,28" />
+      <polygon points="38,38 20,28 28,20" />
+    </g>
+    <circle cx="0" cy="0" r="28" fill="#F2C864" stroke="#3E1D10" stroke-width="3.5" />
+    <!-- Trăng lưỡi liềm dưới -->
+    <path d="M -26 28 Q 0 56, 26 28 Q 0 42, -26 28 Z" fill="#F2C864" stroke="#3E1D10" stroke-width="2.5" />
+  </g>
+</svg>

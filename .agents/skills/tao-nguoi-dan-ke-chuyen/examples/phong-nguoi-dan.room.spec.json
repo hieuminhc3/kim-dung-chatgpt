@@ -1,0 +1,40 @@
+{
+  "name": "Phòng Người Dẫn — Bàn Máy Tính",
+  "slug": "phong-nguoi-dan-ban-may-tinh",
+  "group": "C_host_studio_desk",
+  "mode": "illustrated_plate",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 753,
+    "yDesk": 753,
+    "yStand": 852,
+    "leftActorX": 960,
+    "rightActorX": 960,
+    "actorScale": 1.08
+  },
+  "studioProps": {
+    "wallTop": "#586375",
+    "wallMid": "#657183",
+    "wallBottom": "#5D6879",
+    "wainscot": "#525D6E",
+    "deskWood": "#755038",
+    "deskLip": "#503525",
+    "deskPanel": "#624330",
+    "mugBandColor": "#A84638",
+    "centerWallProp": "folding_fan",
+    "deskAccentProp": "hourglass"
+  },
+  "fxOverlay": {
+    "type": "desk_lamp",
+    "lampCx": 0.22,
+    "lampCy": 0.60,
+    "steamX": 468,
+    "steamY": 698,
+    "seed": 2026
+  },
+  "timeVariants": ["day"]
+}

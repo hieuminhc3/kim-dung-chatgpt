@@ -1,0 +1,39 @@
+{
+  "name": "Trường Bình",
+  "slug": "cong-chua-truong-binh",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F5CBB9",
+    "skinShadow": "#DFB2A0",
+    "hair": "#32282A",
+    "hairShadow": "#21191B",
+    "hairRibbon": "#78988E",
+    "robe": "#78988E",
+    "robeShadow": "#59756C",
+    "lapel": "#F0E8D4",
+    "innerCollar": "#DFB2A0",
+    "belt": "#B58E4A",
+    "beltShadow": "#8C6C34",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "sad"
+  }
+}

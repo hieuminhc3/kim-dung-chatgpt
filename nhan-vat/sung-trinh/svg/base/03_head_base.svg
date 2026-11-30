@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <clipPath id="head-clip"><path d="M 206 182 C 248 168, 322 176, 344 218 C 352 242, 348 274, 346 302 C 344 334, 326 382, 288 384 C 248 386, 212 362, 196 332 C 176 334, 162 318, 163 298 C 164 278, 178 270, 194 277 C 192 242, 196 198, 206 182 Z"/></clipPath>
+  </defs>
+  
+    <g id="head_base">
+      <g clip-path="url(#head-clip)">
+        <path d="M 206 182 C 248 168, 322 176, 344 218 C 352 242, 348 274, 346 302 C 344 334, 326 382, 288 384 C 248 386, 212 362, 196 332 C 176 334, 162 318, 163 298 C 164 278, 178 270, 194 277 C 192 242, 196 198, 206 182 Z" fill="#EBC0A8"/>
+        <rect x="160" y="274" width="40" height="64" fill="#CFA28B" opacity="0.44"/>
+        <path d="M 194 328 C 214 366, 252 384, 292 384 C 246 386, 206 368, 190 334 Z" fill="#CFA28B" opacity="0.60"/>
+      </g>
+      <path d="M 206 182 C 248 168, 322 176, 344 218 C 352 242, 348 274, 346 302 C 344 334, 326 382, 288 384 C 248 386, 212 362, 196 332 C 176 334, 162 318, 163 298 C 164 278, 178 270, 194 277 C 192 242, 196 198, 206 182 Z" fill="none" stroke="#3E1D10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 174 292 C 183 290, 187 299, 183 314" fill="none" stroke="#4D2719" stroke-width="3.1" stroke-linecap="round"/>
+      <path d="M 228 318 C 232 340, 242 358, 254 370" fill="none" stroke="#552821" stroke-width="2.4" stroke-linecap="round"/>
+      
+      <ellipse cx="305" cy="309" rx="10" ry="12" fill="#DF967C" opacity="0.48" filter="url(#blur-shadow)"/>
+      <path d="M 306 294 C 309 303, 314 310, 315 315 C 315 319, 308 320, 302 319"
+            fill="none" stroke="#4D2719" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+</svg>

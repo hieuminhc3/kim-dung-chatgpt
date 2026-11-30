@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="sun-beam-qing" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#F5E4C3" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#F5E4C3" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="floor-qing" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8A6143" />
+      <stop offset="100%" stop-color="#A67A58" />
+    </linearGradient>
+  </defs>
+  <!-- Nội Điện Hoàng Cung Nhà Thanh — Ngự Thư Phòng (B1, Y_horizon=720, cột đỏ #A84638, cửa nan #F5E4C3, sàn gỗ #9E7352) -->
+  <!-- Tường hậu & cửa sổ nan gỗ lấy sáng -->
+  <rect x="0" y="0" width="1920" height="720" fill="#B89B78" />
+  <!-- Tủ sách & bình phong hai bên tường hậu -->
+  <rect x="270" y="130" width="430" height="590" fill="#6E462E" stroke="#3A281C" stroke-width="3.2" />
+  <rect x="1220" y="130" width="430" height="590" fill="#6E462E" stroke="#3A281C" stroke-width="3.2" />
+  <!-- Gáy sách vàng/đỏ/lam trên kệ Ngự thư phòng -->
+  <g stroke="#3A281C" stroke-width="2">
+    <rect x="300" y="180" width="370" height="86" fill="#4D2F1E" />
+    <rect x="300" y="294" width="370" height="86" fill="#4D2F1E" />
+    <rect x="300" y="408" width="370" height="86" fill="#4D2F1E" />
+    <rect x="1250" y="180" width="370" height="86" fill="#4D2F1E" />
+    <rect x="1250" y="294" width="370" height="86" fill="#4D2F1E" />
+    <rect x="1250" y="408" width="370" height="86" fill="#4D2F1E" />
+  </g>
+
+  <!-- Cửa sổ nan gỗ trung tâm lớn & Bức bình phong Long Ngai -->
+  <rect x="700" y="130" width="520" height="440" fill="#F2E0BC" stroke="#3A281C" stroke-width="3.4" />
+  <g stroke="#6E462E" stroke-width="4">
+    <line x1="830" y1="130" x2="830" y2="570" />
+    <line x1="960" y1="130" x2="960" y2="570" />
+    <line x1="1090" y1="130" x2="1090" y2="570" />
+    <line x1="700" y1="240" x2="1220" y2="240" />
+    <line x1="700" y1="350" x2="1220" y2="350" />
+    <line x1="700" y1="460" x2="1220" y2="460" />
+  </g>
+  <!-- Bệ vàng & bức trướng rồng phía trước cửa sổ -->
+  <rect x="740" y="570" width="440" height="150" fill="#C49645" stroke="#3A281C" stroke-width="3.4" />
+  <rect x="780" y="592" width="360" height="106" fill="#A84638" stroke="#3A281C" stroke-width="2.6" />
+  <circle cx="960" cy="645" r="34" fill="#E0B65A" stroke="#3A281C" stroke-width="2.5" />
+
+  <!-- Tường bên 1 điểm tụ & Trần cung đình -->
+  <polygon points="0,0 270,130 270,720 0,940" fill="#9E7E5D" stroke="#3A281C" stroke-width="3.6" />
+  <polygon points="1920,0 1650,130 1650,720 1920,940" fill="#9E7E5D" stroke="#3A281C" stroke-width="3.6" />
+  <polygon points="0,0 1920,0 1650,130 270,130" fill="#6E462E" stroke="#3A281C" stroke-width="3.4" />
+
+  <!-- 4 cột gỗ sơn son đỏ thẫm (#A84638) -->
+  <g fill="#A84638" stroke="#3A281C" stroke-width="3.6">
+    <rect x="210" y="88" width="60" height="638" />
+    <rect x="650" y="130" width="46" height="590" />
+    <rect x="1224" y="130" width="46" height="590" />
+    <rect x="1650" y="88" width="60" height="638" />
+  </g>
+  <!-- Chân cột đá trắng -->
+  <g fill="#D8CBB8" stroke="#3A281C" stroke-width="2.8">
+    <rect x="200" y="698" width="80" height="28" rx="4" />
+    <rect x="642" y="698" width="62" height="24" rx="4" />
+    <rect x="1216" y="698" width="62" height="24" rx="4" />
+    <rect x="1640" y="698" width="80" height="28" rx="4" />
+  </g>
+
+  <!-- Chùm nắng xiên nhẹ -->
+  <polygon points="700,130 1220,130 1440,1080 560,1080" fill="url(#sun-beam-qing)" />
+
+  <!-- Sàn gỗ hoàng cung (Y=720..1080) -->
+  <rect x="0" y="720" width="1920" height="360" fill="url(#floor-qing)" stroke="#3A281C" stroke-width="3.4" />
+  <!-- Thảm vàng hoàng gia chính giữa -->
+  <polygon points="740,720 1180,720 1320,1080 600,1080" fill="#C49246" stroke="#3A281C" stroke-width="2.8" />
+  <polygon points="776,720 1144,720 1256,1080 664,1080" fill="none" stroke="#8C3A2B" stroke-width="3" />
+  <g stroke="#6E4B32" stroke-width="2.2" opacity="0.72">
+    <line x1="480" y1="720" x2="140" y2="1080" />
+    <line x1="1440" y1="720" x2="1780" y2="1080" />
+    <line x1="0" y1="840" x2="1920" y2="840" />
+    <line x1="0" y1="965" x2="1920" y2="965" />
+  </g>
+</svg>

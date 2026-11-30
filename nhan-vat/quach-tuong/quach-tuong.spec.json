@@ -1,0 +1,39 @@
+{
+  "name": "Quách Tương",
+  "slug": "quach-tuong",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F4C9B8",
+    "skinShadow": "#DFB0A0",
+    "hair": "#342A2C",
+    "hairShadow": "#231B1D",
+    "hairRibbon": "#C99642",
+    "robe": "#C4974C",
+    "robeShadow": "#9E7636",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#DFB0A0",
+    "belt": "#6E4A36",
+    "beltShadow": "#523424",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "twin_buns",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "happy"
+  }
+}

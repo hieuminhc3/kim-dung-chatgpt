@@ -1,0 +1,39 @@
+{
+  "name": "Kiều Phong",
+  "slug": "kieu-phong",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E5B09A",
+    "skinShadow": "#CC9D8B",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#403A45",
+    "robeShadow": "#2E2933",
+    "lapel": "#35303A",
+    "innerCollar": "#E6DEC8",
+    "belt": "#78685E",
+    "beltShadow": "#594C44",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "short_stubble",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "rope_belt"
+  },
+  "prop": {
+    "type": "bamboo_staff",
+    "actionExpression": "angry"
+  }
+}

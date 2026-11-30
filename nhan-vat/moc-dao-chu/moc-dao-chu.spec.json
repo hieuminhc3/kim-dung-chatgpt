@@ -1,0 +1,39 @@
+{
+  "name": "Mộc Đảo Chủ",
+  "slug": "moc-dao-chu",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#E8BA9F",
+    "skinShadow": "#CC9E84",
+    "hair": "#CECDCB",
+    "hairShadow": "#AEADAB",
+    "beard": "#CECDCB",
+    "robe": "#6E4B45",
+    "robeShadow": "#523631",
+    "lapel": "#B88C58",
+    "innerCollar": "#E6DEC8",
+    "belt": "#4A342F",
+    "beltShadow": "#33221F",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "long_sage_beard",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

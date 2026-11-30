@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="440" viewBox="0 0 260 440" shape-rendering="geometricPrecision">
+  <!-- Cờ Phái Cái Bang (SC-22, SC-42) -->
+  <rect x="44" y="42" width="12" height="384" rx="5" fill="#5D3B25" stroke="#3E1D10" stroke-width="3.8" />
+  <polygon points="50,12 62,46 38,46" fill="#C99D52" stroke="#3E1D10" stroke-width="3.2" stroke-linejoin="round" />
+  <line x1="56" y1="62" x2="224" y2="62" stroke="#5D3B25" stroke-width="8" stroke-linecap="round" />
+  <path d="M 68 64 L 214 64 L 214 316 L 141 286 L 68 316 Z" fill="#8C6E4B" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 190 66 L 212 66 L 212 314 L 190 305 Z" fill="#6E5436" />
+  <path d="M 80 76 L 202 76 L 202 296 L 141 271 L 80 296 Z" fill="none" stroke="#4D6E42" stroke-width="3.5" />
+  <!-- Đả Cẩu Bổng & Bầu Rượu -->
+  <g transform="translate(141, 146)">
+    <line x1="-26" y1="26" x2="28" y2="-28" stroke="#5D8C4E" stroke-width="8" stroke-linecap="round" />
+    <line x1="-26" y1="26" x2="28" y2="-28" stroke="#3E1D10" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="-6" cy="14" r="14" fill="#D9A84A" stroke="#3E1D10" stroke-width="3" />
+    <circle cx="-6" cy="-4" r="9" fill="#D9A84A" stroke="#3E1D10" stroke-width="3" />
+  </g>
+  <text x="141" y="218" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="20" fill="#F2E4C8">CÁI BANG</text>
+  <text x="141" y="244" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="13" fill="#EBDDC1">HÀNG LONG</text>
+</svg>

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="580" viewBox="0 0 840 580" shape-rendering="geometricPrecision">
+  <!-- Kệ 15 Bộ Truyện Kim Dung (3 tầng × 5 cuốn) — Viền mực nâu #3E1D10, cel-shading 1 cấp, L in [12%, 93%] -->
+  <g id="wooden-shelf">
+    <!-- Main frame -->
+    <rect x="20" y="20" width="800" height="540" rx="14" fill="#6E4932" stroke="#3E1D10" stroke-width="5" />
+    <!-- 1-step cel shadow right/bottom -->
+    <path d="M 796 24 L 814 24 Q 818 24 818 28 L 818 552 Q 818 558 810 558 L 28 558 L 28 540 L 796 540 Z" fill="#523422" />
+    <!-- Top decorative cornice -->
+    <rect x="8" y="10" width="824" height="28" rx="8" fill="#82573C" stroke="#3E1D10" stroke-width="4.5" />
+    <rect x="12" y="26" width="816" height="10" fill="#5E3D29" />
+
+    <!-- 3 interior shelf bays -->
+    <rect x="44" y="54" width="752" height="148" rx="4" fill="#472D1E" stroke="#3E1D10" stroke-width="3.5" />
+    <rect x="44" y="220" width="752" height="148" rx="4" fill="#472D1E" stroke="#3E1D10" stroke-width="3.5" />
+    <rect x="44" y="386" width="752" height="148" rx="4" fill="#472D1E" stroke="#3E1D10" stroke-width="3.5" />
+
+    <!-- Shelf planks highlight -->
+    <rect x="40" y="200" width="760" height="20" fill="#7D543A" stroke="#3E1D10" stroke-width="3.5" />
+    <rect x="40" y="366" width="760" height="20" fill="#7D543A" stroke="#3E1D10" stroke-width="3.5" />
+    <rect x="40" y="532" width="760" height="22" fill="#7D543A" stroke="#3E1D10" stroke-width="3.5" />
+  </g>
+
+  <!-- Row 1: 5 books (Phi Tuyết Liên Thiên Xạ) -->
+  <g id="books-row-1" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <!-- 1. Phi Hồ Ngoại Truyện -->
+    <g transform="translate(64, 68)">
+      <rect width="132" height="132" rx="6" fill="#4E6B7A" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="128" rx="3" fill="#3B5360" />
+      <rect x="14" y="16" width="84" height="100" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="52" font-size="16" fill="#2D1E14">PHI HỒ</text>
+      <text x="56" y="74" font-size="14" fill="#6E3B2B">NGOẠI</text>
+      <text x="56" y="94" font-size="14" fill="#6E3B2B">TRUYỆN</text>
+    </g>
+    <!-- 2. Tuyết Sơn Phi Hồ -->
+    <g transform="translate(208, 72)">
+      <rect width="132" height="128" rx="6" fill="#788DA0" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="124" rx="3" fill="#5B6E80" />
+      <rect x="14" y="14" width="84" height="98" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="48" font-size="15" fill="#2D1E14">TUYẾT</text>
+      <text x="56" y="68" font-size="15" fill="#2D1E14">SƠN</text>
+      <text x="56" y="88" font-size="14" fill="#6E3B2B">PHI HỒ</text>
+    </g>
+    <!-- 3. Liên Thành Quyết -->
+    <g transform="translate(352, 66)">
+      <rect width="132" height="134" rx="6" fill="#9E4B3B" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="130" rx="3" fill="#7A382B" />
+      <rect x="14" y="16" width="84" height="102" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="52" font-size="15" fill="#2D1E14">LIÊN</text>
+      <text x="56" y="72" font-size="15" fill="#2D1E14">THÀNH</text>
+      <text x="56" y="92" font-size="14" fill="#9E4B3B">QUYẾT</text>
+    </g>
+    <!-- 4. Thiên Long Bát Bộ -->
+    <g transform="translate(496, 64)">
+      <rect width="132" height="136" rx="6" fill="#6A4B6E" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="132" rx="3" fill="#4E3552" />
+      <rect x="14" y="16" width="84" height="104" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="50" font-size="15" fill="#2D1E14">THIÊN</text>
+      <text x="56" y="70" font-size="15" fill="#2D1E14">LONG</text>
+      <text x="56" y="90" font-size="14" fill="#6A4B6E">BÁT BỘ</text>
+    </g>
+    <!-- 5. Anh Hùng Xạ Điêu -->
+    <g transform="translate(640, 68)">
+      <rect width="132" height="132" rx="6" fill="#C4873B" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="128" rx="3" fill="#9B672A" />
+      <rect x="14" y="16" width="84" height="100" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="48" font-size="14" fill="#2D1E14">ANH</text>
+      <text x="56" y="68" font-size="14" fill="#2D1E14">HÙNG</text>
+      <text x="56" y="88" font-size="14" fill="#8C3A2B">XẠ ĐIÊU</text>
+    </g>
+  </g>
+
+  <!-- Row 2: 5 books (Bạch Lộc Tiếu Thư Thần) -->
+  <g id="books-row-2" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <!-- 6. Bạch Mã Khiếu Tây Phong -->
+    <g transform="translate(64, 236)">
+      <rect width="132" height="130" rx="6" fill="#B89B6A" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="126" rx="3" fill="#8F764E" />
+      <rect x="14" y="14" width="84" height="100" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="50" font-size="14" fill="#2D1E14">BẠCH MÃ</text>
+      <text x="56" y="70" font-size="14" fill="#2D1E14">KHIẾU</text>
+      <text x="56" y="90" font-size="13" fill="#6E3B2B">TÂY PHONG</text>
+    </g>
+    <!-- 7. Lộc Đỉnh Ký -->
+    <g transform="translate(208, 232)">
+      <rect width="132" height="134" rx="6" fill="#3E6B52" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="130" rx="3" fill="#2B4E3A" />
+      <rect x="14" y="16" width="84" height="102" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="56" font-size="16" fill="#2D1E14">LỘC</text>
+      <text x="56" y="78" font-size="16" fill="#2D1E14">ĐỈNH</text>
+      <text x="56" y="98" font-size="16" fill="#3E6B52">KÝ</text>
+    </g>
+    <!-- 8. Tiếu Ngạo Giang Hồ -->
+    <g transform="translate(352, 230)">
+      <rect width="132" height="136" rx="6" fill="#5D6B5D" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="132" rx="3" fill="#434F43" />
+      <rect x="14" y="16" width="84" height="104" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="50" font-size="15" fill="#2D1E14">TIẾU</text>
+      <text x="56" y="70" font-size="15" fill="#2D1E14">NGẠO</text>
+      <text x="56" y="90" font-size="13" fill="#434F43">GIANG HỒ</text>
+    </g>
+    <!-- 9. Thư Kiếm Ân Cừu Lục -->
+    <g transform="translate(496, 234)">
+      <rect width="132" height="132" rx="6" fill="#8C4A3B" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="128" rx="3" fill="#693529" />
+      <rect x="14" y="16" width="84" height="100" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="48" font-size="14" fill="#2D1E14">THƯ KIẾM</text>
+      <text x="56" y="68" font-size="14" fill="#2D1E14">ÂN CỪU</text>
+      <text x="56" y="88" font-size="14" fill="#8C4A3B">LỤC</text>
+    </g>
+    <!-- 10. Thần Điêu Hiệp Lữ -->
+    <g transform="translate(640, 232)">
+      <rect width="132" height="134" rx="6" fill="#4F5E75" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="130" rx="3" fill="#394659" />
+      <rect x="14" y="16" width="84" height="102" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="50" font-size="15" fill="#2D1E14">THẦN</text>
+      <text x="56" y="70" font-size="15" fill="#2D1E14">ĐIÊU</text>
+      <text x="56" y="90" font-size="13" fill="#4F5E75">HIỆP LỮ</text>
+    </g>
+  </g>
+
+  <!-- Row 3: 5 books (Hiệp Ỷ Bích Uyên + Việt Nữ Kiếm) -->
+  <g id="books-row-3" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <!-- 11. Hiệp Khách Hành -->
+    <g transform="translate(64, 400)">
+      <rect width="132" height="132" rx="6" fill="#7D6552" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="128" rx="3" fill="#5D4A3B" />
+      <rect x="14" y="16" width="84" height="100" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="52" font-size="15" fill="#2D1E14">HIỆP</text>
+      <text x="56" y="72" font-size="15" fill="#2D1E14">KHÁCH</text>
+      <text x="56" y="92" font-size="15" fill="#5D4A3B">HÀNH</text>
+    </g>
+    <!-- 12. Ỷ Thiên Đồ Long Ký -->
+    <g transform="translate(208, 396)">
+      <rect width="132" height="136" rx="6" fill="#9B3D23" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="132" rx="3" fill="#752C18" />
+      <rect x="14" y="16" width="84" height="104" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="48" font-size="14" fill="#2D1E14">Ỷ THIÊN</text>
+      <text x="56" y="68" font-size="14" fill="#2D1E14">ĐỒ LONG</text>
+      <text x="56" y="88" font-size="14" fill="#9B3D23">KÝ</text>
+    </g>
+    <!-- 13. Bích Huyết Kiếm -->
+    <g transform="translate(352, 402)">
+      <rect width="132" height="130" rx="6" fill="#3F6E5D" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="126" rx="3" fill="#2D5245" />
+      <rect x="14" y="14" width="84" height="100" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="50" font-size="15" fill="#2D1E14">BÍCH</text>
+      <text x="56" y="70" font-size="15" fill="#2D1E14">HUYẾT</text>
+      <text x="56" y="90" font-size="15" fill="#2D5245">KIẾM</text>
+    </g>
+    <!-- 14. Uyên Ương Đao -->
+    <g transform="translate(496, 402)">
+      <rect width="132" height="130" rx="6" fill="#B57B3C" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="126" rx="3" fill="#8C5D2B" />
+      <rect x="14" y="14" width="84" height="100" rx="3" fill="#F2E4C8" stroke="#3E1D10" stroke-width="2.2" />
+      <text x="56" y="50" font-size="15" fill="#2D1E14">UYÊN</text>
+      <text x="56" y="70" font-size="15" fill="#2D1E14">ƯƠNG</text>
+      <text x="56" y="90" font-size="15" fill="#8C5D2B">ĐAO</text>
+    </g>
+    <!-- 15. Việt Nữ Kiếm (Highlighted with golden rim) -->
+    <g transform="translate(640, 398)">
+      <rect width="132" height="134" rx="6" fill="#6F8C58" stroke="#3E1D10" stroke-width="4" />
+      <rect x="108" y="2" width="22" height="130" rx="3" fill="#52693F" />
+      <rect x="14" y="16" width="84" height="102" rx="3" fill="#F4E6C5" stroke="#C99D52" stroke-width="3" />
+      <text x="56" y="48" font-size="15" fill="#2D1E14">VIỆT NỮ</text>
+      <text x="56" y="68" font-size="15" fill="#2D1E14">KIẾM</text>
+      <text x="56" y="92" font-size="12" fill="#9E4B3B">(1970)</text>
+    </g>
+  </g>
+</svg>

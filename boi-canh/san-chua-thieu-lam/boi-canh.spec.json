@@ -1,0 +1,24 @@
+{
+  "name": "Sân Chùa Thiếu Lâm Cổ Tự",
+  "slug": "san-chua-thieu-lam",
+  "group": "A3_temple_courtyard",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/san-chua-thieu-lam/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 712,
+    "yStand": 950,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

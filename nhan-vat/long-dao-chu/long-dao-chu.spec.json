@@ -1,0 +1,39 @@
+{
+  "name": "Long Đảo Chủ",
+  "slug": "long-dao-chu",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#E7B99E",
+    "skinShadow": "#CC9D82",
+    "hair": "#C8C6C2",
+    "hairShadow": "#A8A5A1",
+    "beard": "#C8C6C2",
+    "robe": "#3C5C63",
+    "robeShadow": "#2B444A",
+    "lapel": "#C49B54",
+    "innerCollar": "#E6DEC8",
+    "belt": "#8F6E38",
+    "beltShadow": "#6B5027",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

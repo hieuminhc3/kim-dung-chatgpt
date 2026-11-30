@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  
+      <g>
+        <clipPath id="m-hap"><path d="M 274 339 C 289 342, 305 342, 317 339 C 317 357, 304 365, 295 365 C 284 365, 274 356, 274 339 Z"/></clipPath>
+        <path d="M 274 339 C 289 342, 305 342, 317 339 C 317 357, 304 365, 295 365 C 284 365, 274 356, 274 339 Z" fill="#5E211E"/>
+        <ellipse cx="296" cy="361" rx="15" ry="8.5" fill="#E06D65" clip-path="url(#m-hap)"/>
+        <path d="M 274 339 C 289 342, 305 342, 317 339 C 317 357, 304 365, 295 365 C 284 365, 274 356, 274 339 Z"
+              fill="none" stroke="#4D2719" stroke-width="3.7" stroke-linejoin="round"/>
+      </g>
+    
+</svg>

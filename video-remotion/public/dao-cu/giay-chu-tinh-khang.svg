@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" shape-rendering="geometricPrecision">
+  <!-- Hai tờ giấy chữ Tĩnh (靖) – Khang (康) — SC-14 -->
+  <!-- Tờ trái: TĨNH -->
+  <g transform="translate(26, 26) rotate(-4 100 140)">
+    <rect x="8" y="10" width="196" height="288" rx="4" fill="#2B1B11" opacity="0.24" />
+    <rect x="0" y="0" width="196" height="288" rx="4" fill="#EBDDC1" stroke="#3E1D10" stroke-width="4" />
+    <rect x="12" y="12" width="172" height="264" fill="none" stroke="#B59F7D" stroke-width="2" />
+    <text x="98" y="168" text-anchor="middle" font-family="PingFang SC, Songti SC, serif" font-weight="700" font-size="112" fill="#2D1E14">靖</text>
+    <rect x="38" y="218" width="120" height="34" rx="4" fill="#9E4B3B" stroke="#3E1D10" stroke-width="2.5" />
+    <text x="98" y="241" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="18" fill="#F2E4C8">QUÁCH TĨNH</text>
+  </g>
+
+  <!-- Tờ phải: KHANG -->
+  <g transform="translate(284, 34) rotate(5 100 140)">
+    <rect x="8" y="10" width="196" height="288" rx="4" fill="#2B1B11" opacity="0.24" />
+    <rect x="0" y="0" width="196" height="288" rx="4" fill="#EBDDC1" stroke="#3E1D10" stroke-width="4" />
+    <rect x="12" y="12" width="172" height="264" fill="none" stroke="#B59F7D" stroke-width="2" />
+    <text x="98" y="168" text-anchor="middle" font-family="PingFang SC, Songti SC, serif" font-weight="700" font-size="112" fill="#2D1E14">康</text>
+    <rect x="34" y="218" width="128" height="34" rx="4" fill="#4F5E75" stroke="#3E1D10" stroke-width="2.5" />
+    <text x="98" y="241" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="18" fill="#F2E4C8">DƯƠNG KHANG</text>
+  </g>
+</svg>

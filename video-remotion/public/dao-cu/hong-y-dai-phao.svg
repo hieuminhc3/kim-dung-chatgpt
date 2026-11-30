@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" shape-rendering="geometricPrecision">
+  <!-- Hồng Y Đại Pháo (1626 Ninh Viễn & Pháo hạm Đảo Thần Long — SC-31, SC-35) -->
+  <ellipse cx="268" cy="320" rx="220" ry="22" fill="#2B1B11" opacity="0.26" />
+
+  <!-- Nòng đại bác gang sẫm chĩa sang phải -->
+  <g id="cannon-barrel">
+    <path d="M 96 178 L 478 130 Q 492 128, 496 154 Q 498 182, 482 184 L 106 232 Q 74 234, 70 206 Q 68 180, 96 178 Z"
+          fill="#4A4E59" stroke="#3E1D10" stroke-width="4.5" stroke-linejoin="round" />
+    <!-- Bóng cel nửa dưới nòng pháo -->
+    <path d="M 92 206 L 486 156 L 482 184 L 106 232 Q 78 232, 74 212 Z" fill="#32353D" />
+    <!-- Vòng đai gia cố trên nòng pháo -->
+    <g fill="#5F6573" stroke="#3E1D10" stroke-width="3">
+      <rect x="150" y="168" width="14" height="62" rx="4" transform="rotate(-7 157 199)" />
+      <rect x="262" y="154" width="14" height="58" rx="4" transform="rotate(-7 269 183)" />
+      <rect x="372" y="140" width="14" height="54" rx="4" transform="rotate(-7 379 167)" />
+      <ellipse cx="486" cy="157" rx="10" ry="28" fill="#2A2628" />
+    </g>
+    <!-- Núm đuôi pháo -->
+    <circle cx="62" cy="208" r="14" fill="#4A4E59" stroke="#3E1D10" stroke-width="4" />
+    <!-- Tia lửa ngòi pháo -->
+    <line x1="112" y1="172" x2="104" y2="148" stroke="#3E1D10" stroke-width="3.5" stroke-linecap="round" />
+    <polygon points="104,126 112,142 126,142 114,152 118,166 104,156 90,166 94,152 82,142 96,142"
+             fill="#F89236" stroke="#3E1D10" stroke-width="2" />
+    <circle cx="104" cy="148" r="5" fill="#FFD45C" />
+  </g>
+
+  <!-- Giá pháo gỗ nẹp sắt -->
+  <g id="cannon-carriage">
+    <path d="M 88 264 L 154 202 L 326 202 L 312 276 L 88 294 Z"
+          fill="#7D4932" stroke="#3E1D10" stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M 150 230 L 320 230 L 312 276 L 88 294 L 94 268 Z" fill="#5D3524" />
+    <circle cx="242" cy="204" r="16" fill="#C49A52" stroke="#3E1D10" stroke-width="3.5" />
+  </g>
+
+  <!-- Bánh xe gỗ bọc sắt -->
+  <g id="wheel" transform="translate(278, 256)">
+    <circle cx="0" cy="0" r="62" fill="#6E442B" stroke="#3E1D10" stroke-width="5" />
+    <circle cx="0" cy="0" r="46" fill="#D9C5A3" opacity="0.12" />
+    <g stroke="#3E1D10" stroke-width="4.5" stroke-linecap="round">
+      <line x1="-54" y1="0" x2="54" y2="0" />
+      <line x1="0" y1="-54" x2="0" y2="54" />
+      <line x1="-38" y1="-38" x2="38" y2="38" />
+      <line x1="-38" y1="38" x2="38" y2="-38" />
+    </g>
+    <circle cx="0" cy="0" r="50" fill="none" stroke="#8C5938" stroke-width="10" />
+    <circle cx="0" cy="0" r="56" fill="none" stroke="#3E1D10" stroke-width="4.5" />
+    <circle cx="0" cy="0" r="18" fill="#4A4E59" stroke="#3E1D10" stroke-width="4" />
+    <circle cx="0" cy="0" r="7" fill="#C49A52" />
+  </g>
+
+  <!-- Đạn pháo tròn xếp cạnh -->
+  <g stroke="#3E1D10" stroke-width="3.2" fill="#3C404A">
+    <circle cx="400" cy="302" r="18" />
+    <circle cx="436" cy="302" r="18" />
+    <circle cx="418" cy="274" r="18" />
+  </g>
+</svg>

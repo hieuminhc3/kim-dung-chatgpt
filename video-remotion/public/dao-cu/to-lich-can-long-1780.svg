@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="380" viewBox="0 0 320 380" shape-rendering="geometricPrecision">
+  <!-- Tờ Lịch Rằm Tháng 3 Năm Càn Long 45 (1780 — Đỉnh Tuyết Sơn SC-39) -->
+  <rect x="34" y="34" width="260" height="318" rx="10" fill="#2B1B11" opacity="0.26" />
+  <rect x="24" y="24" width="260" height="318" rx="10" fill="#F2E4C8" stroke="#3E1D10" stroke-width="4.5" />
+  <!-- Thanh gáy treo đỏ phía trên -->
+  <rect x="24" y="24" width="260" height="68" rx="8" fill="#9E3B2E" stroke="#3E1D10" stroke-width="4.5" />
+  <circle cx="90" cy="48" r="7" fill="#C99D52" stroke="#3E1D10" stroke-width="2.5" />
+  <circle cx="218" cy="48" r="7" fill="#C99D52" stroke="#3E1D10" stroke-width="2.5" />
+  <text x="154" y="68" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="22" fill="#F7E8BE">CÀN LONG 45</text>
+
+  <!-- Nội dung ngày rằm -->
+  <text x="154" y="138" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="20" fill="#5D3D28">THÁNG 3 ÂM LỊCH</text>
+  <text x="154" y="232" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="88" fill="#9E3B2E">15</text>
+  <line x1="56" y1="258" x2="252" y2="258" stroke="#8C6E4B" stroke-width="2.5" />
+  <text x="154" y="294" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="24" fill="#2D1E14">NĂM 1780</text>
+  <text x="154" y="322" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="14" fill="#7C2B21">ĐỈNH TUYẾT SƠN</text>
+</svg>

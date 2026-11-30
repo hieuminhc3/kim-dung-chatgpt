@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="420" viewBox="0 0 480 420" shape-rendering="geometricPrecision">
+  <!-- Bó Gai & Mật Đắng (Điển tích Câu Tiễn "Nằm gai nếm mật" — SC-05) -->
+  <!-- Bó củi gai nằm ngang -->
+  <g id="brushwood-bundle">
+    <ellipse cx="240" cy="368" rx="185" ry="18" fill="#2B1B11" opacity="0.22" />
+    <!-- Các cành gai đan chéo -->
+    <g stroke="#3E1D10" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 52 292 L 424 274 L 430 296 L 56 314 Z" fill="#7D5B3E" />
+      <path d="M 44 316 L 418 326 L 416 348 L 42 338 Z" fill="#6B4C32" />
+      <path d="M 62 270 L 410 298 L 404 318 L 58 290 Z" fill="#8C6747" />
+      <path d="M 48 334 L 428 308 L 432 328 L 52 354 Z" fill="#755438" />
+      <!-- Đầu gai nhọn -->
+      <path d="M 110 278 L 96 248 M 176 282 L 190 250 M 292 282 L 278 248 M 360 286 L 378 254" stroke="#5A3D26" stroke-width="3.5" />
+      <path d="M 135 336 L 122 362 M 245 338 L 256 364 M 345 332 L 362 358" stroke="#5A3D26" stroke-width="3.5" />
+      <!-- Dây thừng buộc bó gai -->
+      <rect x="148" y="268" width="22" height="84" rx="6" fill="#C49A52" />
+      <line x1="159" y1="268" x2="159" y2="352" stroke="#8C682E" stroke-width="2.5" />
+      <rect x="308" y="270" width="22" height="82" rx="6" fill="#C49A52" />
+      <line x1="319" y1="270" x2="319" y2="352" stroke="#8C682E" stroke-width="2.5" />
+    </g>
+  </g>
+
+  <!-- Giá gỗ & Mật đắng treo phía trên -->
+  <g id="bitter-gall">
+    <!-- Xà gỗ treo -->
+    <rect x="130" y="28" width="220" height="22" rx="7" fill="#5D3D28" stroke="#3E1D10" stroke-width="4" />
+    <!-- Dây treo -->
+    <line x1="240" y1="50" x2="240" y2="112" stroke="#9E7E4E" stroke-width="4" stroke-linecap="round" />
+    <circle cx="240" cy="112" r="7" fill="#C49A52" stroke="#3E1D10" stroke-width="3" />
+    <!-- Túi mật đắng (màu xanh rêu sẫm + bóng 1 cấp) -->
+    <path d="M 240 118 C 216 122, 194 154, 198 192 C 202 226, 224 242, 240 242 C 256 242, 278 226, 282 192 C 286 154, 264 122, 240 118 Z"
+          fill="#4A6B42" stroke="#3E1D10" stroke-width="4.5" stroke-linejoin="round" />
+    <!-- Cel shadow bên phải -->
+    <path d="M 244 120 C 262 126, 280 156, 278 192 C 276 220, 258 238, 242 240 C 256 222, 260 192, 256 156 C 254 138, 248 126, 244 120 Z"
+          fill="#354F2E" />
+    <!-- Điểm nhấn sáng nhẹ -->
+    <path d="M 214 156 Q 210 182, 216 204" fill="none" stroke="#82A674" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+    <!-- Nhãn nhỏ -->
+    <rect x="172" y="248" width="136" height="28" rx="6" fill="#F2E4C8" stroke="#3E1D10" stroke-width="3" />
+    <text x="240" y="267" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="14" fill="#2D1E14">MẬT ĐẮNG</text>
+  </g>
+</svg>

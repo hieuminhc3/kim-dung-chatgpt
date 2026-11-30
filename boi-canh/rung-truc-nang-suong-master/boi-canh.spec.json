@@ -1,0 +1,36 @@
+{
+  "name": "Rừng Trúc Nắng Sương Giang Nam · Bản duyệt toàn bộ",
+  "slug": "rung-truc-nang-suong-master",
+  "group": "A2_bamboo_forest_sunbeam",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/rung-truc-nang-suong-master/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 2160,
+    "height": 1215,
+    "overscan": true
+  },
+  "stage": {
+    "yHorizon": 824,
+    "yStand": 1030,
+    "leftActorX": 740,
+    "rightActorX": 1400
+  },
+  "fxOverlay": {
+    "type": "bamboo_leaves",
+    "count": 32,
+    "seed": 473
+  },
+  "timeVariants": [
+    "day"
+  ],
+  "artDirection": {
+    "tool": "ImageGen",
+    "brief": "Rừng trúc nhiều lớp, thân và lá mảnh, sân đất sáng",
+    "style": "Nền minh họa võ hiệp 2D 16:9, nét mực nâu mảnh, bóng phẳng một cấp. Giữ phần dưới 35% làm sân trống.",
+    "prompt": "Create an original high-craft illustrated 16:9 wide flat cel-shaded 2D background plate for a classical wuxia chibi animated explainer. FIRST local reference is the specific layout/design to re-illustrate with more craft, second reference is the already-approved production style. Use crisp fine warm brown drawn ink thinner than character outline, controlled muted matte colours, fine detail at edges and middle distance, one-step cel shadow. No blur, no 3D rendering, no typography, no people, no animals, no FX particles; use crisp illustration. Keep the bottom 35% a clean flat stage floor, wall/floor or true horizon at about 64% height across the central 70%. Ground must be usable for multiple characters, with no objects, dark perspective stripes or large shadows. sunlit bamboo grove with elegant richly layered stalks framing the choreography space, fern and stones exclusively at sides, distant atmospheric cream layers of bamboo, warm flat earth in the foreground. Preserve the side framing, add detailed nodes, light on the leaves and shafts in background without haze in foreground.",
+    "references": [
+      "boi-canh/rung-truc-nang-suong/layers/00_illustrated_base_plate.png",
+      "boi-canh/cung-ngo-ch00/layers/00_illustrated_base_plate.png"
+    ]
+  }
+}

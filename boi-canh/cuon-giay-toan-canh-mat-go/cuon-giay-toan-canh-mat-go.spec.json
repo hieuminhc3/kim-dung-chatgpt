@@ -1,0 +1,19 @@
+{
+  "name": "Cuộn Giấy Toàn Cảnh 2.200 Năm Trên Mặt Bàn Gỗ",
+  "slug": "cuon-giay-toan-canh-mat-go",
+  "group": "D2_wood_scroll",
+  "mode": "procedural_vector",
+  "canvas": {
+    "width": 2160,
+    "height": 1215,
+    "overscan": true
+  },
+  "stage": {
+    "yHorizon": 608,
+    "yStand": 608
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

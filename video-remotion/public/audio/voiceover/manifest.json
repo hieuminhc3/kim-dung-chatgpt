@@ -1,0 +1,3189 @@
+{
+  "fps": 30,
+  "sampleRate": 48000,
+  "voice": "Hải Đăng",
+  "totalDurationMs": 1439402.9375,
+  "totalDurationFrames": 43204,
+  "chapters": [
+    {
+      "chapterId": "ch00",
+      "compositionId": "Ch00ColdOpen",
+      "title": "Mở đầu: Nghịch lý 2.200 năm",
+      "scenes": [
+        "SC-01",
+        "SC-02",
+        "SC-03",
+        "SC-04"
+      ],
+      "isGenerated": true,
+      "durationMs": 126239.70833333331,
+      "durationFrames": 3789
+    },
+    {
+      "chapterId": "ch01",
+      "compositionId": "Ch01VietNuKiem",
+      "title": "Chương 1: Bình minh thần thoại — Việt Nữ Kiếm",
+      "scenes": [
+        "SC-05",
+        "SC-06",
+        "SC-07",
+        "SC-08"
+      ],
+      "isGenerated": true,
+      "durationMs": 127974.29166666666,
+      "durationFrames": 3841
+    },
+    {
+      "chapterId": "ch02",
+      "compositionId": "Ch02ThienLong",
+      "title": "Chương 2: Đỉnh cao nội lực Bắc Tống — Thiên Long Bát Bộ",
+      "scenes": [
+        "SC-09",
+        "SC-10",
+        "SC-11",
+        "SC-12",
+        "SC-13"
+      ],
+      "isGenerated": true,
+      "durationMs": 146749.54166666666,
+      "durationFrames": 4404
+    },
+    {
+      "chapterId": "ch03",
+      "compositionId": "Ch03XaDieuThanDieu",
+      "title": "Chương 3: Nam Tống – Mông Cổ & Đêm lửa Tương Dương",
+      "scenes": [
+        "SC-14",
+        "SC-15",
+        "SC-16",
+        "SC-17",
+        "SC-18",
+        "SC-19",
+        "SC-20"
+      ],
+      "isGenerated": true,
+      "durationMs": 191080.9791666667,
+      "durationFrames": 5736
+    },
+    {
+      "chapterId": "ch04",
+      "compositionId": "Ch04YThienTieuNgao",
+      "title": "Chương 4: Bình minh cuối Nguyên & Tà dương Đại Minh",
+      "scenes": [
+        "SC-21",
+        "SC-22",
+        "SC-23",
+        "SC-24",
+        "SC-25",
+        "SC-26"
+      ],
+      "isGenerated": true,
+      "durationMs": 206567.3958333333,
+      "durationFrames": 6199
+    },
+    {
+      "chapterId": "ch05",
+      "compositionId": "Ch05OcDaoGiauNghe",
+      "title": "Chương 5: Nhóm tác phẩm ngoại biên",
+      "scenes": [
+        "SC-27",
+        "SC-28",
+        "SC-29",
+        "SC-30"
+      ],
+      "isGenerated": true,
+      "durationMs": 172166.8333333333,
+      "durationFrames": 5167
+    },
+    {
+      "chapterId": "ch06",
+      "compositionId": "Ch06DaiBacLocDinh",
+      "title": "Chương 6: Đại bác Hồng Y & Lộc Đỉnh Ký",
+      "scenes": [
+        "SC-31",
+        "SC-32",
+        "SC-33",
+        "SC-34",
+        "SC-35"
+      ],
+      "isGenerated": true,
+      "durationMs": 175524.25,
+      "durationFrames": 5269
+    },
+    {
+      "chapterId": "ch07",
+      "compositionId": "Ch07TuyetSonPhiHo",
+      "title": "Chương 7: Khúc vĩ thanh trên đỉnh Tuyết Sơn",
+      "scenes": [
+        "SC-36",
+        "SC-37",
+        "SC-38",
+        "SC-39"
+      ],
+      "isGenerated": true,
+      "durationMs": 141708.5833333333,
+      "durationFrames": 4254
+    },
+    {
+      "chapterId": "ch08",
+      "compositionId": "Ch08TongKet",
+      "title": "Chương 8: Tổng kết 4 quy luật & Chữ Hiệp",
+      "scenes": [
+        "SC-40",
+        "SC-41",
+        "SC-42",
+        "SC-43"
+      ],
+      "isGenerated": true,
+      "durationMs": 151391.3541666667,
+      "durationFrames": 4545
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "SC-01",
+      "isGenerated": true,
+      "eventsHash": "a3829db8024ef66b1225eb65ed507a6da378f55c8c1d60783afe381d40488223",
+      "audioFile": "audio/voiceover/SC-01.wav",
+      "durationMs": 23677.083333333332,
+      "durationFrames": 711,
+      "syllables": 90,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          304
+        ],
+        [
+          314,
+          429
+        ],
+        [
+          459,
+          710
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Năm 473 trước Công nguyên, ngay khi nước Việt vừa diệt xong nước Ngô thời Xuân Thu... tại vương cung nước Ngô ở kinh đô Cô Tô, một cô bé chăn dê mười sáu tuổi tên là A Thanh,",
+          "spokenText": "Năm bốn trăm bảy mươi ba trước Công nguyên, ngay khi nước Việt vừa diệt xong nước Ngô thời Xuân Thu, tại vương cung nước Ngô ở kinh đô Cô Tô, một cô bé chăn dê mười sáu tuổi tên là A Thanh,",
+          "startMs": 0.0,
+          "endMs": 10118.938,
+          "startFrame": 0,
+          "endFrame": 304
+        },
+        {
+          "text": "tay chỉ cầm một nhành trúc xanh bình thường, một mình xông thẳng vào cấm cung.",
+          "spokenText": "tay chỉ cầm một nhành trúc xanh bình thường, một mình xông thẳng vào cấm cung.",
+          "startMs": 10468.938,
+          "endMs": 14287.125,
+          "startFrame": 314,
+          "endFrame": 429
+        },
+        {
+          "text": "Chỉ trong chớp mắt, hai ngàn giáp sĩ và kiếm sĩ tinh nhuệ mặc giáp đồng, cầm binh khí đồng thau đều bị đánh rơi vũ khí mà không ai kịp nhìn thấy bóng trúc.",
+          "spokenText": "Chỉ trong chớp mắt, hai ngàn giáp sĩ và kiếm sĩ tinh nhuệ mặc giáp đồng, cầm binh khí đồng thau đều bị đánh rơi vũ khí mà không ai kịp nhìn thấy bóng trúc.",
+          "startMs": 15287.125,
+          "endMs": 23677.083,
+          "startFrame": 459,
+          "endFrame": 710
+        }
+      ],
+      "chapterId": "ch00"
+    },
+    {
+      "sceneId": "SC-02",
+      "isGenerated": true,
+      "eventsHash": "5e3fae5bfb1d5309e12c71f1e876f1158ea5f36e545e452a3562b26c0a47856d",
+      "audioFile": "audio/voiceover/SC-02.wav",
+      "durationMs": 26797.0625,
+      "durationFrames": 804,
+      "syllables": 98,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          104
+        ],
+        [
+          134,
+          259
+        ],
+        [
+          269,
+          499
+        ],
+        [
+          509,
+          759
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Thế nhưng... hãy tua nhanh dòng thời gian đi hai ngàn hai trăm năm sau.",
+          "spokenText": "Thế nhưng, hãy tua nhanh dòng thời gian đi hai ngàn hai trăm năm sau.",
+          "startMs": 0.0,
+          "endMs": 3474.146,
+          "startFrame": 0,
+          "endFrame": 104
+        },
+        {
+          "text": "Rằm tháng Ba năm Càn Long thứ bốn mươi lăm, tức năm 1780,",
+          "spokenText": "Rằm tháng Ba năm Càn Long thứ bốn mươi lăm, tức năm một nghìn bảy trăm tám mươi,",
+          "startMs": 4474.146,
+          "endMs": 8631.792,
+          "startFrame": 134,
+          "endFrame": 259
+        },
+        {
+          "text": "trên đỉnh Tuyết Sơn lạnh buốt... hai cao thủ đệ nhất thiên hạ đương thời là Hồ Phỉ và Miêu Nhân Phượng đang dốc cạn sinh tử trong từng đường đao, mũi kiếm.",
+          "spokenText": "trên đỉnh Tuyết Sơn lạnh buốt, hai cao thủ đệ nhất thiên hạ đương thời là Hồ Phỉ và Miêu Nhân Phượng đang dốc cạn sinh tử trong từng đường đao, mũi kiếm.",
+          "startMs": 8981.792,
+          "endMs": 16625.646,
+          "startFrame": 269,
+          "endFrame": 499
+        },
+        {
+          "text": "Không còn kiếm khí vô hình phóng xa mười trượng, không còn chưởng lực gầm thét như rồng bay, cũng chẳng còn ai tay không đỡ nổi một loạt súng hỏa mai của triều đình nhà Thanh.",
+          "spokenText": "Không còn kiếm khí vô hình phóng xa mười trượng, không còn chưởng lực gầm thét như rồng bay, cũng chẳng còn ai tay không đỡ nổi một loạt súng hỏa mai của triều đình nhà Thanh.",
+          "startMs": 16975.646,
+          "endMs": 25297.062,
+          "startFrame": 509,
+          "endFrame": 759
+        }
+      ],
+      "chapterId": "ch00"
+    },
+    {
+      "sceneId": "SC-03",
+      "isGenerated": true,
+      "eventsHash": "aa1e5605730e5ea16fdb8760281fbe49b54d397307b3a6479415953671403af3",
+      "audioFile": "audio/voiceover/SC-03.wav",
+      "durationMs": 33076.083333333336,
+      "durationFrames": 993,
+      "syllables": 128,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          247
+        ],
+        [
+          271,
+          495
+        ],
+        [
+          506,
+          638
+        ],
+        [
+          649,
+          750
+        ],
+        [
+          761,
+          962
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Xin chào các bạn! Nếu từng đọc truyện hoặc xem phim kiếm hiệp Kim Dung từ nhỏ đến lớn, hẳn có ít nhất một lần bạn từng thắc mắc một nghịch lý rất kỳ lạ.",
+          "spokenText": "Xin chào các bạn! Nếu từng đọc truyện hoặc xem phim kiếm hiệp Kim Dung từ nhỏ đến lớn, hẳn có ít nhất một lần bạn từng thắc mắc một nghịch lý rất kỳ lạ.",
+          "startMs": 0.0,
+          "endMs": 8232.75,
+          "startFrame": 0,
+          "endFrame": 247
+        },
+        {
+          "text": "Trong thế giới thực của chúng ta, thời gian càng trôi về phía trước thì khoa học, kỹ thuật và sức mạnh quân sự của con người càng phát triển vượt bậc.",
+          "spokenText": "Trong thế giới thực của chúng ta, thời gian càng trôi về phía trước thì khoa học, kỹ thuật và sức mạnh quân sự của con người càng phát triển vượt bậc.",
+          "startMs": 9032.75,
+          "endMs": 16509.896,
+          "startFrame": 271,
+          "endFrame": 495
+        },
+        {
+          "text": "Nhưng trong vũ trụ kiếm hiệp của Kim Dung thì... mọi thứ lại vận hành ngược lại hoàn toàn!",
+          "spokenText": "Nhưng trong vũ trụ kiếm hiệp của Kim Dung thì, mọi thứ lại vận hành ngược lại hoàn toàn!",
+          "startMs": 16859.896,
+          "endMs": 21270.604,
+          "startFrame": 506,
+          "endFrame": 638
+        },
+        {
+          "text": "Triều đại càng lùi về cổ xưa, võ công càng tiệm cận thần thánh.",
+          "spokenText": "Triều đại càng lùi về cổ xưa, võ công càng tiệm cận thần thánh.",
+          "startMs": 21620.604,
+          "endMs": 25015.458,
+          "startFrame": 649,
+          "endFrame": 750
+        },
+        {
+          "text": "Triều đại càng tiến gần hiện đại, tuyệt học càng mai một, nội lực càng teo tóp, và hình tượng đại hiệp lừng lẫy cũng dần biến mất.",
+          "spokenText": "Triều đại càng tiến gần hiện đại, tuyệt học càng mai một, nội lực càng teo tóp, và hình tượng đại hiệp lừng lẫy cũng dần biến mất.",
+          "startMs": 25365.458,
+          "endMs": 32076.083,
+          "startFrame": 761,
+          "endFrame": 962
+        }
+      ],
+      "chapterId": "ch00"
+    },
+    {
+      "sceneId": "SC-04",
+      "isGenerated": true,
+      "eventsHash": "7c99427c7afdc9edc59ba74d2fd5b1aa893c0db7de2fea67f5df90f226d448ce",
+      "audioFile": "audio/voiceover/SC-04.wav",
+      "durationMs": 42689.479166666664,
+      "durationFrames": 1281,
+      "syllables": 152,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          268
+        ],
+        [
+          278,
+          489
+        ],
+        [
+          500,
+          721
+        ],
+        [
+          732,
+          882
+        ],
+        [
+          892,
+          1111
+        ],
+        [
+          1121,
+          1221
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Từ năm 1955 đến năm 1972, nhà văn Kim Dung đã sáng tác tổng cộng mười lăm bộ tiểu thuyết — gồm mười bốn bộ được ghép thành đôi câu đối kinh điển:",
+          "spokenText": "Từ năm một nghìn chín trăm năm mươi lăm đến năm một nghìn chín trăm bảy mươi hai, nhà văn Kim Dung đã sáng tác tổng cộng mười lăm bộ tiểu thuyết, gồm mười bốn bộ được ghép thành đôi câu đối kinh điển:",
+          "startMs": 0.0,
+          "endMs": 8916.938,
+          "startFrame": 0,
+          "endFrame": 268
+        },
+        {
+          "text": "\"Phi Tuyết Liên Thiên Xạ Bạch Lộc, Tiếu Thư Thần Hiệp Ỷ Bích Uyên\", cộng thêm đoản thiên Việt Nữ Kiếm sáng tác năm 1970.",
+          "spokenText": "Phi Tuyết Liên Thiên Xạ Bạch Lộc, Tiếu Thư Thần Hiệp Ỷ Bích Uyên, cộng thêm đoản thiên Việt Nữ Kiếm sáng tác năm một nghìn chín trăm bảy mươi.",
+          "startMs": 9266.938,
+          "endMs": 16302.083,
+          "startFrame": 278,
+          "endFrame": 489
+        },
+        {
+          "text": "Khi xếp mười lăm tác phẩm ấy lên đúng trục lịch sử Trung Hoa, chúng tạo thành một biên niên sử khổng lồ kéo dài suốt 2.200 năm.",
+          "spokenText": "Khi xếp mười lăm tác phẩm ấy lên đúng trục lịch sử Trung Hoa, chúng tạo thành một biên niên sử khổng lồ kéo dài suốt hai ngàn hai trăm năm.",
+          "startMs": 16652.083,
+          "endMs": 24033.625,
+          "startFrame": 500,
+          "endFrame": 721
+        },
+        {
+          "text": "Trong video ngày hôm nay, chúng ta sẽ cùng cuộn mở toàn bộ tấm bản đồ 2.200 năm ấy",
+          "spokenText": "Trong vi-đê-ô ngày hôm nay, chúng ta sẽ cùng cuộn mở toàn bộ tấm bản đồ hai ngàn hai trăm năm ấy",
+          "startMs": 24383.625,
+          "endMs": 29392.188,
+          "startFrame": 732,
+          "endFrame": 882
+        },
+        {
+          "text": "đi xuyên qua đủ mười lăm bộ truyện theo đúng dòng chảy lịch sử, theo dấu những tuyệt học được truyền lại qua từng đời, và giải mã tận gốc câu hỏi:",
+          "spokenText": "đi xuyên qua đủ mười lăm bộ truyện theo đúng dòng chảy lịch sử, theo dấu những tuyệt học được truyền lại qua từng đời, và giải mã tận gốc câu hỏi:",
+          "startMs": 29742.188,
+          "endMs": 37030.5,
+          "startFrame": 892,
+          "endFrame": 1111
+        },
+        {
+          "text": "Rốt cuộc điều gì đã giết chết những môn thần công cái thế của giang hồ?",
+          "spokenText": "Rốt cuộc điều gì đã giết chết những môn thần công cái thế của giang hồ?",
+          "startMs": 37380.5,
+          "endMs": 40689.479,
+          "startFrame": 1121,
+          "endFrame": 1221
+        }
+      ],
+      "chapterId": "ch00"
+    },
+    {
+      "sceneId": "SC-05",
+      "isGenerated": true,
+      "eventsHash": "ebd7051c334647c982c8a909d66e34bd5aa027e543bc7ce4aa8dfc35bd021c14",
+      "audioFile": "audio/voiceover/SC-05.wav",
+      "durationMs": 20261.958333333332,
+      "durationFrames": 608,
+      "syllables": 77,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          158
+        ],
+        [
+          168,
+          441
+        ],
+        [
+          451,
+          584
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Hành trình 2.200 năm bắt đầu vào cuối thời Xuân Thu, trong cuộc chiến sinh tử giữa hai nước Ngô và Việt.",
+          "spokenText": "Hành trình hai ngàn hai trăm năm bắt đầu vào cuối thời Xuân Thu, trong cuộc chiến sinh tử giữa hai nước Ngô và Việt.",
+          "startMs": 0.0,
+          "endMs": 5253.542,
+          "startFrame": 0,
+          "endFrame": 158
+        },
+        {
+          "text": "Sau thất bại năm 494 trước Công nguyên, Việt vương Câu Tiễn mang mối nhục mất nước đã \"nằm gai nếm mật\", cùng đại phu Phạm Lãi tìm mọi cách huấn luyện quân đội phục thù.",
+          "spokenText": "Sau thất bại năm bốn trăm chín mươi tư trước Công nguyên, Việt vương Câu Tiễn mang mối nhục mất nước đã nằm gai nếm mật, cùng đại phu Phạm Lãi tìm mọi cách huấn luyện quân đội phục thù.",
+          "startMs": 5603.542,
+          "endMs": 14696.25,
+          "startFrame": 168,
+          "endFrame": 441
+        },
+        {
+          "text": "Thế nhưng kiếm sĩ nước Ngô quá thiện chiến, binh lính nước Việt cứ giao chiến là bại trận.",
+          "spokenText": "Thế nhưng kiếm sĩ nước Ngô quá thiện chiến, binh lính nước Việt cứ giao chiến là bại trận.",
+          "startMs": 15046.25,
+          "endMs": 19461.958,
+          "startFrame": 451,
+          "endFrame": 584
+        }
+      ],
+      "chapterId": "ch01"
+    },
+    {
+      "sceneId": "SC-06",
+      "isGenerated": true,
+      "eventsHash": "376582508a02a2f9f9f890c0d1ba00e70ec6bc978cd247651edf65b334557051",
+      "audioFile": "audio/voiceover/SC-06.wav",
+      "durationMs": 37985.125,
+      "durationFrames": 1140,
+      "syllables": 147,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          166
+        ],
+        [
+          176,
+          334
+        ],
+        [
+          345,
+          521
+        ],
+        [
+          551,
+          846
+        ],
+        [
+          856,
+          1140
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Giữa lúc Phạm Lãi đang bế tắc, ông tình cờ gặp A Thanh — một thiếu nữ chăn dê ngây thơ bên bờ suối.",
+          "spokenText": "Giữa lúc Phạm Lãi đang bế tắc, ông tình cờ gặp A Thanh, một thiếu nữ chăn dê ngây thơ bên bờ suối.",
+          "startMs": 0.0,
+          "endMs": 5521.625,
+          "startFrame": 0,
+          "endFrame": 166
+        },
+        {
+          "text": "A Thanh chưa từng đọc một trang kiếm phổ, chưa từng biết thế nào là đan điền, kinh mạch hay chiêu thức.",
+          "spokenText": "A Thanh chưa từng đọc một trang kiếm phổ, chưa từng biết thế nào là đan điền, kinh mạch hay chiêu thức.",
+          "startMs": 5871.625,
+          "endMs": 11139.375,
+          "startFrame": 176,
+          "endFrame": 334
+        },
+        {
+          "text": "Hàng ngày, cô chỉ cầm gậy trúc đùa nghịch với một con Bạch Viên — tức vượn trắng già sống lâu năm trong rừng sâu.",
+          "spokenText": "Hàng ngày, cô chỉ cầm gậy trúc đùa nghịch với một con Bạch Viên, tức vượn trắng già sống lâu năm trong rừng sâu.",
+          "startMs": 11489.375,
+          "endMs": 17354.667,
+          "startFrame": 345,
+          "endFrame": 521
+        },
+        {
+          "text": "Chính sự phản xạ hồn nhiên, không suy tính sát phạt ấy lại vô tình chạm tới cảnh giới tối thượng của võ đạo: vô chiêu mà thắng hữu chiêu, tốc độ và trực giác hòa làm một với tự nhiên.",
+          "spokenText": "Chính sự phản xạ hồn nhiên, không suy tính sát phạt ấy lại vô tình chạm tới cảnh giới tối thượng của võ đạo: vô chiêu mà thắng hữu chiêu, tốc độ và trực giác hòa làm một với tự nhiên.",
+          "startMs": 18354.667,
+          "endMs": 28195.375,
+          "startFrame": 551,
+          "endFrame": 846
+        },
+        {
+          "text": "Chỉ bằng vài động tác múa trúc truyền lại phần vạn tinh hoa cho quân Việt, đội kiếm sĩ của Câu Tiễn đã đủ sức đánh bại nước Ngô hùng mạnh vào năm 473 trước Công nguyên.",
+          "spokenText": "Chỉ bằng vài động tác múa trúc truyền lại phần vạn tinh hoa cho quân Việt, đội kiếm sĩ của Câu Tiễn đã đủ sức đánh bại nước Ngô hùng mạnh vào năm bốn trăm bảy mươi ba trước Công nguyên.",
+          "startMs": 28545.375,
+          "endMs": 37985.125,
+          "startFrame": 856,
+          "endFrame": 1140
+        }
+      ],
+      "chapterId": "ch01"
+    },
+    {
+      "sceneId": "SC-07",
+      "isGenerated": true,
+      "eventsHash": "9af532169097151db9699129baeddc5c4e9698d4e5f67bb8e0322beb7ec10696",
+      "audioFile": "audio/voiceover/SC-07.wav",
+      "durationMs": 29419.645833333332,
+      "durationFrames": 883,
+      "syllables": 117,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          127
+        ],
+        [
+          138,
+          329
+        ],
+        [
+          353,
+          538
+        ],
+        [
+          549,
+          847
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Thế nhưng đỉnh cao võ học đầu tiên ấy cũng để lại vết tích đầu tiên của sự thất truyền.",
+          "spokenText": "Thế nhưng đỉnh cao võ học đầu tiên ấy cũng để lại vết tích đầu tiên của sự thất truyền.",
+          "startMs": 0.0,
+          "endMs": 4237.271,
+          "startFrame": 0,
+          "endFrame": 127
+        },
+        {
+          "text": "Khi kinh đô Cô Tô của nước Ngô bị hạ, A Thanh vì yêu thầm Phạm Lãi nên xông thẳng vào cung Ngô định đâm chết nàng Tây Thi.",
+          "spokenText": "Khi kinh đô Cô Tô của nước Ngô bị hạ, A Thanh vì yêu thầm Phạm Lãi nên xông thẳng vào cung Ngô định đâm chết nàng Tây Thi.",
+          "startMs": 4587.271,
+          "endMs": 10955.833,
+          "startFrame": 138,
+          "endFrame": 329
+        },
+        {
+          "text": "Ngay khoảnh khắc vẻ đẹp tuyệt trần của Tây Thi hiện ra, A Thanh sững sờ thu trúc lại rồi bỏ đi mãi mãi.",
+          "spokenText": "Ngay khoảnh khắc vẻ đẹp tuyệt trần của Tây Thi hiện ra, A Thanh sững sờ thu trúc lại rồi bỏ đi mãi mãi.",
+          "startMs": 11755.833,
+          "endMs": 17945.708,
+          "startFrame": 353,
+          "endFrame": 538
+        },
+        {
+          "text": "Tuy nhiên, luồng kiếm khí vô hình từ đầu gậy trúc phóng ra vẫn xuyên qua không khí, chấn thương lồng ngực Tây Thi, tạo nên điển tích \"Tây Tử phủ tâm\" — nàng Tây Thi ôm ngực nhíu mày đẹp nghiêng nước nghiêng thành.",
+          "spokenText": "Tuy nhiên, luồng kiếm khí vô hình từ đầu gậy trúc phóng ra vẫn xuyên qua không khí, chấn thương lồng ngực Tây Thi, tạo nên điển tích Tây Tử phủ tâm, nàng Tây Thi ôm ngực nhíu mày đẹp nghiêng nước nghiêng thành.",
+          "startMs": 18295.708,
+          "endMs": 28219.646,
+          "startFrame": 549,
+          "endFrame": 847
+        }
+      ],
+      "chapterId": "ch01"
+    },
+    {
+      "sceneId": "SC-08",
+      "isGenerated": true,
+      "eventsHash": "e141597b060e9f65c4e2476f86f2ffd8063b2374b9e356407b1959a0316f5e0b",
+      "audioFile": "audio/voiceover/SC-08.wav",
+      "durationMs": 40307.5625,
+      "durationFrames": 1210,
+      "syllables": 156,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          135
+        ],
+        [
+          145,
+          357
+        ],
+        [
+          367,
+          576
+        ],
+        [
+          606,
+          761
+        ],
+        [
+          772,
+          1004
+        ],
+        [
+          1014,
+          1149
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Bạn hãy để ý chi tiết này: A Thanh rời đi mà không viết lại bất kỳ cuốn bí kíp nào.",
+          "spokenText": "Bạn hãy để ý chi tiết này: A Thanh rời đi mà không viết lại bất kỳ cuốn bí kíp nào.",
+          "startMs": 0.0,
+          "endMs": 4496.229,
+          "startFrame": 0,
+          "endFrame": 135
+        },
+        {
+          "text": "Một trong những người lính nước Việt học lỏm được chút bóng dáng kiếm pháp năm xưa, truyền qua hàng chục đời hậu duệ suốt một ngàn năm trăm năm,",
+          "spokenText": "Một trong những người lính nước Việt học lỏm được chút bóng dáng kiếm pháp năm xưa, truyền qua hàng chục đời hậu duệ suốt một ngàn năm trăm năm,",
+          "startMs": 4846.229,
+          "endMs": 11895.021,
+          "startFrame": 145,
+          "endFrame": 357
+        },
+        {
+          "text": "cuối cùng chỉ còn rơi rớt lại thành môn kiếm pháp tầm thường của \"Việt Nữ Kiếm\" Hàn Tiểu Oanh trong nhóm Giang Nam Thất Quái thời Nam Tống!",
+          "spokenText": "cuối cùng chỉ còn rơi rớt lại thành môn kiếm pháp tầm thường của Việt Nữ Kiếm Hàn Tiểu Oanh trong nhóm Giang Nam Thất Quái thời Nam Tống!",
+          "startMs": 12245.021,
+          "endMs": 19200.979,
+          "startFrame": 367,
+          "endFrame": 576
+        },
+        {
+          "text": "Từ thời Xuân Thu sang Hán, Đường rồi Ngũ Đại Thập Quốc, võ học Trung Hoa trải qua một cuộc cách mạng ngầm:",
+          "spokenText": "Từ thời Xuân Thu sang Hán, Đường rồi Ngũ Đại Thập Quốc, võ học Trung Hoa trải qua một cuộc cách mạng ngầm:",
+          "startMs": 20200.979,
+          "endMs": 25369.417,
+          "startFrame": 606,
+          "endFrame": 761
+        },
+        {
+          "text": "khi chiến tranh xe ngựa cổ đại lùi xa, Phật giáo Thiếu Lâm của Bồ Đề Đạt Ma và Đạo gia Tiêu Dao phái bắt đầu khai phá kinh mạch và nội lực.",
+          "spokenText": "khi chiến tranh xe ngựa cổ đại lùi xa, Phật giáo Thiếu Lâm của Bồ Đề Đạt Ma và Đạo gia Tiêu Dao phái bắt đầu khai phá kinh mạch và nội lực.",
+          "startMs": 25719.417,
+          "endMs": 33459.812,
+          "startFrame": 772,
+          "endFrame": 1004
+        },
+        {
+          "text": "Và đó là lúc vũ trụ Kim Dung bước vào kỷ nguyên rực rỡ nhất của mình: Thời Bắc Tống.",
+          "spokenText": "Và đó là lúc vũ trụ Kim Dung bước vào kỷ nguyên rực rỡ nhất của mình: Thời Bắc Tống.",
+          "startMs": 33809.812,
+          "endMs": 38307.562,
+          "startFrame": 1014,
+          "endFrame": 1149
+        }
+      ],
+      "chapterId": "ch01"
+    },
+    {
+      "sceneId": "SC-09",
+      "isGenerated": true,
+      "eventsHash": "0f45237e9181d84dd86c401342e5cb87f99fbe53e148fa6daf0f78f61a0bdebc",
+      "audioFile": "audio/voiceover/SC-09.wav",
+      "durationMs": 17961.958333333332,
+      "durationFrames": 539,
+      "syllables": 70,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          201
+        ],
+        [
+          212,
+          515
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Bước sang thế kỷ thứ mười một dưới triều Bắc Tống, bối cảnh của Thiên Long Bát Bộ mở ra một bức tranh địa chính trị hiếm có:",
+          "spokenText": "Bước sang thế kỷ thứ mười một dưới triều Bắc Tống, bối cảnh của Thiên Long Bát Bộ mở ra một bức tranh địa chính trị hiếm có:",
+          "startMs": 0.0,
+          "endMs": 6700.583,
+          "startFrame": 0,
+          "endFrame": 201
+        },
+        {
+          "text": "Đại Tống giàu có ở trung tâm, Đại Liêu hùng cứ phương Bắc, Đại Lý sùng Phật ở phương Nam, Tây Hạ và Thổ Phồn án ngữ phía Tây, cùng tàn dư Đại Yên Mộ Dung thị nung nấu mộng phục quốc.",
+          "spokenText": "Đại Tống giàu có ở trung tâm, Đại Liêu hùng cứ phương Bắc, Đại Lý sùng Phật ở phương Nam, Tây Hạ và Thổ Phồn án ngữ phía Tây, cùng tàn dư Đại Yên Mộ Dung thị nung nấu mộng phục quốc.",
+          "startMs": 7050.583,
+          "endMs": 17161.958,
+          "startFrame": 212,
+          "endFrame": 515
+        }
+      ],
+      "chapterId": "ch02"
+    },
+    {
+      "sceneId": "SC-10",
+      "isGenerated": true,
+      "eventsHash": "548cbe6c92aa6bc50cf3bb0f329b42b4f4c1cef948ada84e672db2480222b95a",
+      "audioFile": "audio/voiceover/SC-10.wav",
+      "durationMs": 46507.1875,
+      "durationFrames": 1396,
+      "syllables": 186,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          227
+        ],
+        [
+          237,
+          408
+        ],
+        [
+          418,
+          685
+        ],
+        [
+          696,
+          892
+        ],
+        [
+          903,
+          1040
+        ],
+        [
+          1051,
+          1359
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Chính sự cạnh tranh sống còn giữa nhiều vương triều độc lập cùng tôn sùng võ học đã biến Bắc Tống thành \"phòng thí nghiệm\" đỉnh cao nhất của nội công!",
+          "spokenText": "Chính sự cạnh tranh sống còn giữa nhiều vương triều độc lập cùng tôn sùng võ học đã biến Bắc Tống thành phòng thí nghiệm đỉnh cao nhất của nội công!",
+          "startMs": 0.0,
+          "endMs": 7551.792,
+          "startFrame": 0,
+          "endFrame": 227
+        },
+        {
+          "text": "Ở thời đại này, các môn võ không chỉ là kỹ thuật đánh người, mà vận hành gần như những nguồn năng lượng siêu nhiên:",
+          "spokenText": "Ở thời đại này, các môn võ không chỉ là kỹ thuật đánh người, mà vận hành gần như những nguồn năng lượng siêu nhiên:",
+          "startMs": 7901.792,
+          "endMs": 13588.688,
+          "startFrame": 237,
+          "endFrame": 408
+        },
+        {
+          "text": "Hoàng tộc Đại Lý sở hữu Lục Mạch Thần Kiếm — dồn nội lực khổng lồ qua sáu đường kinh mạch ở đầu ngón tay, bắn ra sáu luồng kiếm khí vô hình sắc bén như tia chớp.",
+          "spokenText": "Hoàng tộc Đại Lý sở hữu Lục Mạch Thần Kiếm, dồn nội lực khổng lồ qua sáu đường kinh mạch ở đầu ngón tay, bắn ra sáu luồng kiếm khí vô hình sắc bén như tia chớp.",
+          "startMs": 13938.688,
+          "endMs": 22842.833,
+          "startFrame": 418,
+          "endFrame": 685
+        },
+        {
+          "text": "Phái Tiêu Dao nắm giữ Bắc Minh Thần Công hút trọn nội lực người khác như biển lớn nuốt trăm sông, Tiểu Vô Tướng Công mô phỏng vạn phái,",
+          "spokenText": "Phái Tiêu Dao nắm giữ Bắc Minh Thần Công hút trọn nội lực người khác như biển lớn nuốt trăm sông, Tiểu Vô Tướng Công mô phỏng vạn phái,",
+          "startMs": 23192.833,
+          "endMs": 29734.062,
+          "startFrame": 696,
+          "endFrame": 892
+        },
+        {
+          "text": "và Bát Hoang Lục Hợp Duy Ngã Độc Tôn Công giúp Thiên Sơn Đồng Lão phản lão hoàn đồng.",
+          "spokenText": "và Bát Hoang Lục Hợp Duy Ngã Độc Tôn Công giúp Thiên Sơn Đồng Lão phản lão hoàn đồng.",
+          "startMs": 30084.062,
+          "endMs": 34673.292,
+          "startFrame": 903,
+          "endFrame": 1040
+        },
+        {
+          "text": "Còn tại Tàng Kinh Các chùa Thiếu Lâm, một Vô Danh Thần Tăng quét rác vô danh chỉ phất nhẹ tay áo đã dựng lên một bức tường khí vô hình, hóa giải đòn sấm sét của cả Tiêu Viễn Sơn lẫn Mộ Dung Bác!",
+          "spokenText": "Còn tại Tàng Kinh Các chùa Thiếu Lâm, một Vô Danh Thần Tăng quét rác vô danh chỉ phất nhẹ tay áo đã dựng lên một bức tường khí vô hình, hóa giải đòn sấm sét của cả Tiêu Viễn Sơn lẫn Mộ Dung Bác!",
+          "startMs": 35023.292,
+          "endMs": 45307.188,
+          "startFrame": 1051,
+          "endFrame": 1359
+        }
+      ],
+      "chapterId": "ch02"
+    },
+    {
+      "sceneId": "SC-11",
+      "isGenerated": true,
+      "eventsHash": "5d152af436b7110415ed2e5b9c7bd9981d158c195441182a4c3eb825658ff1eb",
+      "audioFile": "audio/voiceover/SC-11.wav",
+      "durationMs": 23615.75,
+      "durationFrames": 709,
+      "syllables": 93,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          158
+        ],
+        [
+          168,
+          395
+        ],
+        [
+          406,
+          678
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Đứng ở tâm chấn thời đại ấy là ba huynh đệ kết nghĩa: Tiêu Phong (hay Kiều Phong), Đoàn Dự và Hư Trúc.",
+          "spokenText": "Đứng ở tâm chấn thời đại ấy là ba huynh đệ kết nghĩa: Tiêu Phong (hay Kiều Phong), Đoàn Dự và Hư Trúc.",
+          "startMs": 0.0,
+          "endMs": 5262.771,
+          "startFrame": 0,
+          "endFrame": 158
+        },
+        {
+          "text": "Hư Trúc gom trọn hơn hai trăm năm nội lực của ba lão nhân phái Tiêu Dao; Đoàn Dự mang trong mình cả Bắc Minh Thần Công lẫn Lục Mạch Thần Kiếm;",
+          "spokenText": "Hư Trúc gom trọn hơn hai trăm năm nội lực của ba lão nhân phái Tiêu Dao; Đoàn Dự mang trong mình cả Bắc Minh Thần Công lẫn Lục Mạch Thần Kiếm;",
+          "startMs": 5612.771,
+          "endMs": 13171.833,
+          "startFrame": 168,
+          "endFrame": 395
+        },
+        {
+          "text": "còn Tiêu Phong lại là thiên tài chiến đấu bẩm sinh — bất kỳ môn võ nào, đặc biệt là trọn bộ Hàng Long Thập Bát Chưởng, vào tay chàng cũng hóa thành thần kỹ hủy thiên diệt địa.",
+          "spokenText": "còn Tiêu Phong lại là thiên tài chiến đấu bẩm sinh, bất kỳ môn võ nào, đặc biệt là trọn bộ Hàng Long Thập Bát Chưởng, vào tay chàng cũng hóa thành thần kỹ hủy thiên diệt địa.",
+          "startMs": 13521.833,
+          "endMs": 22615.75,
+          "startFrame": 406,
+          "endFrame": 678
+        }
+      ],
+      "chapterId": "ch02"
+    },
+    {
+      "sceneId": "SC-12",
+      "isGenerated": true,
+      "eventsHash": "9b6798d7299c67b416fe2955dc420639ce339fc066cb489f9945be52138ec2cd",
+      "audioFile": "audio/voiceover/SC-12.wav",
+      "durationMs": 22931.333333333332,
+      "durationFrames": 688,
+      "syllables": 88,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          163
+        ],
+        [
+          187,
+          472
+        ],
+        [
+          482,
+          658
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Thế nhưng, ngay trên đỉnh cao chói lọi nhất của Bắc Tống, vết nứt đầu tiên của sự suy tàn đã xuất hiện.",
+          "spokenText": "Thế nhưng, ngay trên đỉnh cao chói lọi nhất của Bắc Tống, vết nứt đầu tiên của sự suy tàn đã xuất hiện.",
+          "startMs": 0.0,
+          "endMs": 5435.229,
+          "startFrame": 0,
+          "endFrame": 163
+        },
+        {
+          "text": "Năm 1093, trước bờ vực chiến tranh Tống – Liêu tại Nhạn Môn Quan, Tiêu Phong dùng mũi tên gãy tự đâm vào ngực mình để đổi lấy mấy mươi năm hòa bình cho bá tánh hai nước.",
+          "spokenText": "Năm một nghìn không trăm chín mươi ba, trước bờ vực chiến tranh Tống, Liêu tại Nhạn Môn Quan, Tiêu Phong dùng mũi tên gãy tự đâm vào ngực mình để đổi lấy mấy mươi năm hòa bình cho bá tánh hai nước.",
+          "startMs": 6235.229,
+          "endMs": 15731.938,
+          "startFrame": 187,
+          "endFrame": 472
+        },
+        {
+          "text": "Cái chết bi tráng của vị đại anh hùng số một Bắc Tống cũng kéo theo sự đứt đoạn của cả một thế hệ võ học cực thịnh.",
+          "spokenText": "Cái chết bi tráng của vị đại anh hùng số một Bắc Tống cũng kéo theo sự đứt đoạn của cả một thế hệ võ học cực thịnh.",
+          "startMs": 16081.937,
+          "endMs": 21931.333,
+          "startFrame": 482,
+          "endFrame": 658
+        }
+      ],
+      "chapterId": "ch02"
+    },
+    {
+      "sceneId": "SC-13",
+      "isGenerated": true,
+      "eventsHash": "a74a5dcd56312f4365be06032963869b64e3669ae43c2e1f5432903f6833ee4d",
+      "audioFile": "audio/voiceover/SC-13.wav",
+      "durationMs": 35733.3125,
+      "durationFrames": 1072,
+      "syllables": 129,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          135
+        ],
+        [
+          145,
+          418
+        ],
+        [
+          428,
+          614
+        ],
+        [
+          625,
+          808
+        ],
+        [
+          819,
+          1012
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Đoàn Dự lên ngôi vua Đại Lý rồi chán ghét sát sinh, về già xuất gia đi tu;",
+          "spokenText": "Đoàn Dự lên ngôi vua Đại Lý rồi chán ghét sát sinh, về già xuất gia đi tu;",
+          "startMs": 0.0,
+          "endMs": 4487.458,
+          "startFrame": 0,
+          "endFrame": 135
+        },
+        {
+          "text": "Lục Mạch Thần Kiếm vì đòi hỏi nội lực quá khủng khiếp nên suốt hàng trăm năm sau không một ai trong hoàng tộc họ Đoàn luyện nổi, đành hạ cấp xuống chỉ còn Nhất Dương Chỉ!",
+          "spokenText": "Lục Mạch Thần Kiếm vì đòi hỏi nội lực quá khủng khiếp nên suốt hàng trăm năm sau không một ai trong hoàng tộc họ Đoàn luyện nổi, đành hạ cấp xuống chỉ còn Nhất Dương Chỉ!",
+          "startMs": 4837.458,
+          "endMs": 13920.125,
+          "startFrame": 145,
+          "endFrame": 418
+        },
+        {
+          "text": "Hư Trúc quy ẩn trên đỉnh Linh Thứu Cung rồi bặt vô âm tín, khiến cả kho tàng Tiêu Dao phái biến mất khỏi Trung Nguyên.",
+          "spokenText": "Hư Trúc quy ẩn trên đỉnh Linh Thứu Cung rồi bặt vô âm tín, khiến cả kho tàng Tiêu Dao phái biến mất khỏi Trung Nguyên.",
+          "startMs": 14270.125,
+          "endMs": 20469.875,
+          "startFrame": 428,
+          "endFrame": 614
+        },
+        {
+          "text": "Và chỉ hơn ba mươi năm sau cái chết của Tiêu Phong, năm 1127, sự kiện Tĩnh Khang chi sỉ nổ ra:",
+          "spokenText": "Và chỉ hơn ba mươi năm sau cái chết của Tiêu Phong, năm một nghìn một trăm hai mươi bảy, sự kiện Tĩnh Khang chi sỉ nổ ra:",
+          "startMs": 20819.875,
+          "endMs": 26938.083,
+          "startFrame": 625,
+          "endFrame": 808
+        },
+        {
+          "text": "quân Kim tràn xuống bắt sống hai vua Bắc Tống, thiêu rụi kinh thành Biện Lương, khép lại vĩnh viễn kỷ nguyên thần thoại nội công!",
+          "spokenText": "quân Kim tràn xuống bắt sống hai vua Bắc Tống, thiêu rụi kinh thành Biện Lương, khép lại vĩnh viễn kỷ nguyên thần thoại nội công!",
+          "startMs": 27288.083,
+          "endMs": 33733.312,
+          "startFrame": 819,
+          "endFrame": 1012
+        }
+      ],
+      "chapterId": "ch02"
+    },
+    {
+      "sceneId": "SC-14",
+      "isGenerated": true,
+      "eventsHash": "6e30a5e0ac28e23069cb43ec5e778615da1a8e6ee6f5985d16d7efda2717804b",
+      "audioFile": "audio/voiceover/SC-14.wav",
+      "durationMs": 14314.9375,
+      "durationFrames": 430,
+      "syllables": 57,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          181
+        ],
+        [
+          192,
+          405
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Gần một thế kỷ sau thời Thiên Long Bát Bộ, nhà Tống bị đẩy lùi về phương Nam, mở ra bối cảnh của Anh Hùng Xạ Điêu.",
+          "spokenText": "Gần một thế kỷ sau thời Thiên Long Bát Bộ, nhà Tống bị đẩy lùi về phương Nam, mở ra bối cảnh của Anh Hùng Xạ Điêu.",
+          "startMs": 0.0,
+          "endMs": 6033.583,
+          "startFrame": 0,
+          "endFrame": 181
+        },
+        {
+          "text": "Lúc này, tên hai chàng thiếu niên Quách Tĩnh và Dương Khang được đạo trưởng Khâu Xứ Cơ đặt chính là để nhắc nhớ mối nhục \"Tĩnh Khang\" chưa rửa.",
+          "spokenText": "Lúc này, tên hai chàng thiếu niên Quách Tĩnh và Dương Khang được đạo trưởng Khâu Xứ Cơ đặt chính là để nhắc nhớ mối nhục Tĩnh Khang chưa rửa.",
+          "startMs": 6383.583,
+          "endMs": 13514.938,
+          "startFrame": 192,
+          "endFrame": 405
+        }
+      ],
+      "chapterId": "ch03"
+    },
+    {
+      "sceneId": "SC-15",
+      "isGenerated": true,
+      "eventsHash": "3c41b56f2f341e17b61d806dc42f360ee0029e8fe2e25c065c60cc7885dd32f3",
+      "audioFile": "audio/voiceover/SC-15.wav",
+      "durationMs": 58636.541666666664,
+      "durationFrames": 1760,
+      "syllables": 232,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          293
+        ],
+        [
+          303,
+          476
+        ],
+        [
+          500,
+          653
+        ],
+        [
+          664,
+          829
+        ],
+        [
+          840,
+          1090
+        ],
+        [
+          1100,
+          1388
+        ],
+        [
+          1399,
+          1723
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Hãy nhìn vào đỉnh cao võ lâm thời Nam Tống trên đỉnh Hoa Sơn: Đông Tà Hoàng Dược Sư, Tây Độc Âu Dương Phong, Nam Đế Đoàn Trí Hưng, Bắc Cái Hồng Thất Công và Trung Thần Thông Vương Trùng Dương.",
+          "spokenText": "Hãy nhìn vào đỉnh cao võ lâm thời Nam Tống trên đỉnh Hoa Sơn: Đông Tà Hoàng Dược Sư, Tây Độc Âu Dương Phong, Nam Đế Đoàn Trí Hưng, Bắc Cái Hồng Thất Công và Trung Thần Thông Vương Trùng Dương.",
+          "startMs": 0.0,
+          "endMs": 9754.083,
+          "startFrame": 0,
+          "endFrame": 293
+        },
+        {
+          "text": "Họ là những bậc đại tông sư kỳ tài, nhưng bạn có nhận ra sự khác biệt rõ rệt về trần sức mạnh không?",
+          "spokenText": "Họ là những bậc đại tông sư kỳ tài, nhưng bạn có nhận ra sự khác biệt rõ rệt về trần sức mạnh không?",
+          "startMs": 10104.083,
+          "endMs": 15875.917,
+          "startFrame": 303,
+          "endFrame": 476
+        },
+        {
+          "text": "Ở thời Bắc Tống, Đoàn Dự phất ngón tay cách cả trượng đã phóng ra sáu luồng kiếm khí xuyên thủng đá cứng;",
+          "spokenText": "Ở thời Bắc Tống, Đoàn Dự phất ngón tay cách cả trượng đã phóng ra sáu luồng kiếm khí xuyên thủng đá cứng;",
+          "startMs": 16675.917,
+          "endMs": 21773.938,
+          "startFrame": 500,
+          "endFrame": 653
+        },
+        {
+          "text": "sang thời Nam Tống, hậu duệ trực hệ của Đoàn Dự là Nam Đế Đoàn Trí Hưng tức Nhất Đăng Đại Sư",
+          "spokenText": "sang thời Nam Tống, hậu duệ trực hệ của Đoàn Dự là Nam Đế Đoàn Trí Hưng tức Nhất Đăng Đại Sư",
+          "startMs": 22123.938,
+          "endMs": 27648.083,
+          "startFrame": 664,
+          "endFrame": 829
+        },
+        {
+          "text": "không còn luyện nổi Lục Mạch Thần Kiếm nữa, chỉ còn giữ lại tuyệt học Nhất Dương Chỉ dù vẫn phóng được chỉ lực nhưng uy lực và tầm sát thương đã suy giảm rõ rệt!",
+          "spokenText": "không còn luyện nổi Lục Mạch Thần Kiếm nữa, chỉ còn giữ lại tuyệt học Nhất Dương Chỉ dù vẫn phóng được chỉ lực nhưng uy lực và tầm sát thương đã suy giảm rõ rệt!",
+          "startMs": 27998.083,
+          "endMs": 36326.021,
+          "startFrame": 840,
+          "endFrame": 1090
+        },
+        {
+          "text": "Bù lại cho sự sụt giảm của những nguồn nội lực \"siêu nhiên\", võ học thời Xạ Điêu đạt đến độ chín muồi về hệ thống lý luận Đạo gia kết tinh trong bộ Cửu Âm Chân Kinh của Hoàng Thường.",
+          "spokenText": "Bù lại cho sự sụt giảm của những nguồn nội lực siêu nhiên, võ học thời Xạ Điêu đạt đến độ chín muồi về hệ thống lý luận Đạo gia kết tinh trong bộ Cửu Âm Chân Kinh của Hoàng Thường.",
+          "startMs": 36676.021,
+          "endMs": 46279.75,
+          "startFrame": 1100,
+          "endFrame": 1388
+        },
+        {
+          "text": "Quách Tĩnh kết hợp Cửu Âm Chân Kinh, Song Thủ Hỗ Bác của Chu Bá Thông với trọn vẹn Hàng Long Thập Bát Chưởng từ Hồng Thất Công, trở thành trụ cột của võ lâm Trung Nguyên: \"Hiệp chi đại giả, vị quốc vị dân\".",
+          "spokenText": "Quách Tĩnh kết hợp Cửu Âm Chân Kinh, Song Thủ Hỗ Bác của Chu Bá Thông với trọn vẹn Hàng Long Thập Bát Chưởng từ Hồng Thất Công, trở thành trụ cột của võ lâm Trung Nguyên: Hiệp chi đại giả, vị quốc vị dân.",
+          "startMs": 46629.75,
+          "endMs": 57436.542,
+          "startFrame": 1399,
+          "endFrame": 1723
+        }
+      ],
+      "chapterId": "ch03"
+    },
+    {
+      "sceneId": "SC-16",
+      "isGenerated": true,
+      "eventsHash": "408b0163508696605069d60299d114caa17c9bcb5ab4baa08b007a4ad76c735b",
+      "audioFile": "audio/voiceover/SC-16.wav",
+      "durationMs": 24789.875,
+      "durationFrames": 744,
+      "syllables": 103,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          244
+        ],
+        [
+          255,
+          479
+        ],
+        [
+          490,
+          714
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Sang đến Thần Điêu Hiệp Lữ, một bóng hình bí ẩn thuộc thế hệ giao thời giữa Bắc Tống và Nam Tống được hé lộ qua ngôi Kiếm Mộ hoang phế: Kiếm Ma Độc Cô Cầu Bại.",
+          "spokenText": "Sang đến Thần Điêu Hiệp Lữ, một bóng hình bí ẩn thuộc thế hệ giao thời giữa Bắc Tống và Nam Tống được hé lộ qua ngôi Kiếm Mộ hoang phế: Kiếm Ma Độc Cô Cầu Bại.",
+          "startMs": 0.0,
+          "endMs": 8147.625,
+          "startFrame": 0,
+          "endFrame": 244
+        },
+        {
+          "text": "Chàng thiếu niên cụt tay Dương Quá, bên cạnh mối tình khắc cốt ghi tâm vượt qua mọi lễ giáo với Tiểu Long Nữ, đã lĩnh ngộ cảnh giới \"Trọng kiếm vô phong,",
+          "spokenText": "Chàng thiếu niên cụt tay Dương Quá, bên cạnh mối tình khắc cốt ghi tâm vượt qua mọi lễ giáo với Tiểu Long Nữ, đã lĩnh ngộ cảnh giới Trọng kiếm vô phong,",
+          "startMs": 8497.625,
+          "endMs": 15973.208,
+          "startFrame": 255,
+          "endFrame": 479
+        },
+        {
+          "text": "đại xảo bất công\" từ thanh Huyền Thiết Trọng Kiếm nặng bảy tám mươi cân và tự sáng tạo ra Ám Nhiên Tiêu Hồn Chưởng từ nỗi đau chia ly mười sáu năm.",
+          "spokenText": "đại xảo bất công từ thanh Huyền Thiết Trọng Kiếm nặng bảy tám mươi cân và tự sáng tạo ra Ám Nhiên Tiêu Hồn Chưởng từ nỗi đau chia ly mười sáu năm.",
+          "startMs": 16323.208,
+          "endMs": 23789.875,
+          "startFrame": 490,
+          "endFrame": 714
+        }
+      ],
+      "chapterId": "ch03"
+    },
+    {
+      "sceneId": "SC-17",
+      "isGenerated": true,
+      "eventsHash": "db058296f4c2c3b79c3d1663e1b8ce84508a66e106444e185d4d8fe4808e85d8",
+      "audioFile": "audio/voiceover/SC-17.wav",
+      "durationMs": 16047.145833333334,
+      "durationFrames": 482,
+      "syllables": 54,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          275
+        ],
+        [
+          285,
+          372
+        ],
+        [
+          382,
+          445
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Năm 1259, dưới chân thành Tương Dương, Dương Quá phi đá giết chết Đại Hãn Mông Kha ngay giữa vạn quân Mông Cổ, giúp Nam Tống có thêm hơn mười năm bình yên.",
+          "spokenText": "Năm một nghìn hai trăm năm mươi chín, dưới chân thành Tương Dương, Dương Quá phi đá giết chết Đại Hãn Mông Kha ngay giữa vạn quân Mông Cổ, giúp Nam Tống có thêm hơn mười năm bình yên.",
+          "startMs": 0.0,
+          "endMs": 9156.729,
+          "startFrame": 0,
+          "endFrame": 275
+        },
+        {
+          "text": "Ngũ Tuyệt thế hệ mới được xác lập trên đỉnh Hoa Sơn.",
+          "spokenText": "Ngũ Tuyệt thế hệ mới được xác lập trên đỉnh Hoa Sơn.",
+          "startMs": 9506.729,
+          "endMs": 12387.271,
+          "startFrame": 285,
+          "endFrame": 372
+        },
+        {
+          "text": "Tất cả tưởng như một cái kết viên mãn...",
+          "spokenText": "Tất cả tưởng như một cái kết viên mãn,",
+          "startMs": 12737.271,
+          "endMs": 14847.146,
+          "startFrame": 382,
+          "endFrame": 445
+        }
+      ],
+      "chapterId": "ch03"
+    },
+    {
+      "sceneId": "SC-18",
+      "isGenerated": true,
+      "eventsHash": "ef6215de0be65ced6598143d1820c8b559144be2b517a3b93ccc07227d6bc312",
+      "audioFile": "audio/voiceover/SC-18.wav",
+      "durationMs": 30111.0625,
+      "durationFrames": 904,
+      "syllables": 115,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          79
+        ],
+        [
+          89,
+          313
+        ],
+        [
+          343,
+          638
+        ],
+        [
+          649,
+          903
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Nhưng lịch sử thật thì không có phép màu của tiểu thuyết.",
+          "spokenText": "Nhưng lịch sử thật thì không có phép màu của tiểu thuyết.",
+          "startMs": 0.0,
+          "endMs": 2626.583,
+          "startFrame": 0,
+          "endFrame": 79
+        },
+        {
+          "text": "Năm 1273, sau hơn ba mươi năm ròng rã chống chọi trước đế chế kỵ binh mạnh nhất thế giới lúc bấy giờ, Thành Tương Dương thất thủ!",
+          "spokenText": "Năm một nghìn hai trăm bảy mươi ba, sau hơn ba mươi năm ròng rã chống chọi trước đế chế kỵ binh mạnh nhất thế giới lúc bấy giờ, Thành Tương Dương thất thủ!",
+          "startMs": 2976.583,
+          "endMs": 10436.292,
+          "startFrame": 89,
+          "endFrame": 313
+        },
+        {
+          "text": "Biết trước ngày thành vỡ không thể tránh khỏi, vợ chồng Quách Tĩnh – Hoàng Dung đã nung chảy thanh Huyền Thiết Trọng Kiếm của Dương Quá để lại cùng tinh thiết Tây Phương, đúc thành hai món thần binh:",
+          "spokenText": "Biết trước ngày thành vỡ không thể tránh khỏi, vợ chồng Quách Tĩnh, Hoàng Dung đã nung chảy thanh Huyền Thiết Trọng Kiếm của Dương Quá để lại cùng tinh thiết Tây Phương, đúc thành hai món thần binh:",
+          "startMs": 11436.292,
+          "endMs": 21272.958,
+          "startFrame": 343,
+          "endFrame": 638
+        },
+        {
+          "text": "Đồ Long Đao và Ỷ Thiên Kiếm, giấu trực tiếp bên trong binh pháp Vũ Mục Di Thư của Nhạc Phi cùng hai bộ tuyệt học Cửu Âm Chân Kinh và Hàng Long Thập Bát Chưởng.",
+          "spokenText": "Đồ Long Đao và Ỷ Thiên Kiếm, giấu trực tiếp bên trong binh pháp Vũ Mục Di Thư của Nhạc Phi cùng hai bộ tuyệt học Cửu Âm Chân Kinh và Hàng Long Thập Bát Chưởng.",
+          "startMs": 21622.958,
+          "endMs": 30111.062,
+          "startFrame": 649,
+          "endFrame": 903
+        }
+      ],
+      "chapterId": "ch03"
+    },
+    {
+      "sceneId": "SC-19",
+      "isGenerated": true,
+      "eventsHash": "e1b228609019ccbac472a14368ff18db120889b284f7fa17221fe4de62320448",
+      "audioFile": "audio/voiceover/SC-19.wav",
+      "durationMs": 27833.145833333332,
+      "durationFrames": 835,
+      "syllables": 100,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          160
+        ],
+        [
+          205,
+          305
+        ],
+        [
+          315,
+          434
+        ],
+        [
+          445,
+          674
+        ],
+        [
+          684,
+          799
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Đêm Tương Dương chìm trong biển lửa, Quách Tĩnh, Hoàng Dung cùng con trai Quách Phá Lỗ tuẫn tiết theo thành!",
+          "spokenText": "Đêm Tương Dương chìm trong biển lửa, Quách Tĩnh, Hoàng Dung cùng con trai Quách Phá Lỗ tuẫn tiết theo thành!",
+          "startMs": 0.0,
+          "endMs": 5348.896,
+          "startFrame": 0,
+          "endFrame": 160
+        },
+        {
+          "text": "Đó là cú đại đứt gãy lớn nhất trong 2.200 năm võ học.",
+          "spokenText": "Đó là cú đại đứt gãy lớn nhất trong hai ngàn hai trăm năm võ học.",
+          "startMs": 6848.896,
+          "endMs": 10152.521,
+          "startFrame": 205,
+          "endFrame": 305
+        },
+        {
+          "text": "Chỉ trong một đêm, tinh hoa võ lâm Nam Tống bị chôn vùi dưới đống tro tàn.",
+          "spokenText": "Chỉ trong một đêm, tinh hoa võ lâm Nam Tống bị chôn vùi dưới đống tro tàn.",
+          "startMs": 10502.521,
+          "endMs": 14479.271,
+          "startFrame": 315,
+          "endFrame": 434
+        },
+        {
+          "text": "Gia Luật Tề — con rể Quách Tĩnh làm bang chủ Cái Bang — vì tư chất và hoàn cảnh không kịp nhạc phụ nên chỉ học được mười bốn trên mười tám chưởng;",
+          "spokenText": "Gia Luật Tề, con rể Quách Tĩnh làm bang chủ Cái Bang, vì tư chất và hoàn cảnh không kịp nhạc phụ nên chỉ học được mười bốn trên mười tám chưởng;",
+          "startMs": 14829.271,
+          "endMs": 22466.188,
+          "startFrame": 445,
+          "endFrame": 674
+        },
+        {
+          "text": "Hàng Long Thập Bát Chưởng của Cái Bang từ đây chính thức rơi vào cảnh tàn khuyết!",
+          "spokenText": "Hàng Long Thập Bát Chưởng của Cái Bang từ đây chính thức rơi vào cảnh tàn khuyết!",
+          "startMs": 22816.188,
+          "endMs": 26633.146,
+          "startFrame": 684,
+          "endFrame": 799
+        }
+      ],
+      "chapterId": "ch03"
+    },
+    {
+      "sceneId": "SC-20",
+      "isGenerated": true,
+      "eventsHash": "e66a7b1be3e355ee6da96c4be7dd26443b35344f0c32ed6dac80081a382a984b",
+      "audioFile": "audio/voiceover/SC-20.wav",
+      "durationMs": 19348.270833333332,
+      "durationFrames": 581,
+      "syllables": 72,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          104
+        ],
+        [
+          115,
+          341
+        ],
+        [
+          352,
+          535
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Hãy dừng lại một nhịp ở cột mốc năm 1273 này nhé.",
+          "spokenText": "Hãy dừng lại một nhịp ở cột mốc năm một nghìn hai trăm bảy mươi ba này nhé.",
+          "startMs": 0.0,
+          "endMs": 3472.896,
+          "startFrame": 0,
+          "endFrame": 104
+        },
+        {
+          "text": "Qua bốn bộ truyện đầu tiên, ta đã thấy nhành trúc của A Thanh, thời hoàng kim nội lực Bắc Tống, rồi những tuyệt học Nam Tống tan tác trong đêm Tương Dương.",
+          "spokenText": "Qua bốn bộ truyện đầu tiên, ta đã thấy nhành trúc của A Thanh, thời hoàng kim nội lực Bắc Tống, rồi những tuyệt học Nam Tống tan tác trong đêm Tương Dương.",
+          "startMs": 3822.896,
+          "endMs": 11382.208,
+          "startFrame": 115,
+          "endFrame": 341
+        },
+        {
+          "text": "Bước sang thời Nguyên và Minh, các môn phái sẽ phải tìm cách giữ lấy phần di sản còn lại giữa một giang hồ đang đổi khác.",
+          "spokenText": "Bước sang thời Nguyên và Minh, các môn phái sẽ phải tìm cách giữ lấy phần di sản còn lại giữa một giang hồ đang đổi khác.",
+          "startMs": 11732.208,
+          "endMs": 17848.271,
+          "startFrame": 352,
+          "endFrame": 535
+        }
+      ],
+      "chapterId": "ch03"
+    },
+    {
+      "sceneId": "SC-21",
+      "isGenerated": true,
+      "eventsHash": "2e4f9560445cb196a3438d0e42bf9bf8d27aac52399f5bb57843537856b52b70",
+      "audioFile": "audio/voiceover/SC-21.wav",
+      "durationMs": 38653.916666666664,
+      "durationFrames": 1160,
+      "syllables": 152,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          186
+        ],
+        [
+          196,
+          364
+        ],
+        [
+          375,
+          528
+        ],
+        [
+          538,
+          788
+        ],
+        [
+          799,
+          1028
+        ],
+        [
+          1038,
+          1130
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Ngược lại khoảng mười năm trước khi Tương Dương thất thủ, sau cuộc chia ly trên đỉnh Hoa Sơn năm 1260,",
+          "spokenText": "Ngược lại khoảng mười năm trước khi Tương Dương thất thủ, sau cuộc chia ly trên đỉnh Hoa Sơn năm một nghìn hai trăm sáu mươi,",
+          "startMs": 0.0,
+          "endMs": 6199.0,
+          "startFrame": 0,
+          "endFrame": 186
+        },
+        {
+          "text": "thiếu nữ mười sáu tuổi Quách Tương đã một mình cưỡi lừa đi khắp thiên hạ suốt hai mươi tư năm để tìm Dương Quá.",
+          "spokenText": "thiếu nữ mười sáu tuổi Quách Tương đã một mình cưỡi lừa đi khắp thiên hạ suốt hai mươi tư năm để tìm Dương Quá.",
+          "startMs": 6549.0,
+          "endMs": 12143.021,
+          "startFrame": 196,
+          "endFrame": 364
+        },
+        {
+          "text": "Năm mười tám tuổi, nàng lên chùa Thiếu Lâm gặp vị hòa thượng Giác Viễn cùng cậu tiểu đồng Trương Quân Bảo.",
+          "spokenText": "Năm mười tám tuổi, nàng lên chùa Thiếu Lâm gặp vị hòa thượng Giác Viễn cùng cậu tiểu đồng Trương Quân Bảo.",
+          "startMs": 12493.021,
+          "endMs": 17586.479,
+          "startFrame": 375,
+          "endFrame": 528
+        },
+        {
+          "text": "Trước lúc Giác Viễn viên tịch vì kiệt sức, cả Quách Tương lẫn Trương Quân Bảo đều nghe lỏm được một phần Cửu Dương Chân Kinh để sau này dựng nên hai đại môn phái mới:",
+          "spokenText": "Trước lúc Giác Viễn viên tịch vì kiệt sức, cả Quách Tương lẫn Trương Quân Bảo đều nghe lỏm được một phần Cửu Dương Chân Kinh để sau này dựng nên hai đại môn phái mới:",
+          "startMs": 17936.479,
+          "endMs": 26267.438,
+          "startFrame": 538,
+          "endFrame": 788
+        },
+        {
+          "text": "Quách Tương tuổi bốn mươi xuất gia lập phái Nga Mi, còn Trương Quân Bảo lên núi Võ Đang, tu luyện suốt gần một thế kỷ để trở thành đại tông sư Trương Tam Phong,",
+          "spokenText": "Quách Tương tuổi bốn mươi xuất gia lập phái Nga Mi, còn Trương Quân Bảo lên núi Võ Đang, tu luyện suốt gần một thế kỷ để trở thành đại tông sư Trương Tam Phong,",
+          "startMs": 26617.438,
+          "endMs": 34254.354,
+          "startFrame": 799,
+          "endFrame": 1028
+        },
+        {
+          "text": "khai sáng Thái Cực Quyền và Thái Cực Kiếm lấy nhu thắng cương.",
+          "spokenText": "khai sáng Thái Cực Quyền và Thái Cực Kiếm lấy nhu thắng cương.",
+          "startMs": 34604.354,
+          "endMs": 37653.917,
+          "startFrame": 1038,
+          "endFrame": 1130
+        }
+      ],
+      "chapterId": "ch04"
+    },
+    {
+      "sceneId": "SC-22",
+      "isGenerated": true,
+      "eventsHash": "643bca5ee63c72eb0c555a3f1cd5d857a0dd2e781181f9ffb0890a5f975da4e7",
+      "audioFile": "audio/voiceover/SC-22.wav",
+      "durationMs": 54452.041666666664,
+      "durationFrames": 1634,
+      "syllables": 223,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          298
+        ],
+        [
+          309,
+          617
+        ],
+        [
+          627,
+          867
+        ],
+        [
+          877,
+          1106
+        ],
+        [
+          1117,
+          1226
+        ],
+        [
+          1237,
+          1604
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Trong bối cảnh cuối thời nhà Nguyên loạn lạc của Ỷ Thiên Đồ Long Ký, chàng trai trẻ Trương Vô Kỵ nhờ cơ duyên kỳ lạ đã luyện thành trọn bộ Cửu Dương Thần Công lẫn Càn Khôn Đại Na Di của Minh Giáo.",
+          "spokenText": "Trong bối cảnh cuối thời nhà Nguyên loạn lạc của Ỷ Thiên Đồ Long Ký, chàng trai trẻ Trương Vô Kỵ nhờ cơ duyên kỳ lạ đã luyện thành trọn bộ Cửu Dương Thần Công lẫn Càn Khôn Đại Na Di của Minh Giáo.",
+          "startMs": 0.0,
+          "endMs": 9933.875,
+          "startFrame": 0,
+          "endFrame": 298
+        },
+        {
+          "text": "Thế nhưng hãy nhìn kỹ bức tranh toàn cục của võ lâm thời kỳ này: Ngoài Trương Tam Phong trăm tuổi và Trương Vô Kỵ gặp kỳ ngộ hiếm có, mặt bằng chung của Lục Đại Môn Phái đã suy yếu rõ rệt!",
+          "spokenText": "Thế nhưng hãy nhìn kỹ bức tranh toàn cục của võ lâm thời kỳ này: Ngoài Trương Tam Phong trăm tuổi và Trương Vô Kỵ gặp kỳ ngộ hiếm có, mặt bằng chung của Lục Đại Môn Phái đã suy yếu rõ rệt!",
+          "startMs": 10283.875,
+          "endMs": 20558.229,
+          "startFrame": 309,
+          "endFrame": 617
+        },
+        {
+          "text": "Bang chủ Cái Bang Sử Hỏa Long lúc này chỉ còn học được mười hai trên mười tám chưởng Hàng Long, và vì cưỡng ép nội lực tập luyện mà mang trọng thương tàn phế.",
+          "spokenText": "Bang chủ Cái Bang Sử Hỏa Long lúc này chỉ còn học được mười hai trên mười tám chưởng Hàng Long, và vì cưỡng ép nội lực tập luyện mà mang trọng thương tàn phế.",
+          "startMs": 20908.229,
+          "endMs": 28891.479,
+          "startFrame": 627,
+          "endFrame": 867
+        },
+        {
+          "text": "Chu Chỉ Nhược vì nôn nóng báo thù nên sau khi đập gãy Đồ Long Đao và Ỷ Thiên Kiếm lấy bí kíp, chỉ luyện phần ngọn tốc thành của Cửu Âm Bạch Cốt Trảo.",
+          "spokenText": "Chu Chỉ Nhược vì nôn nóng báo thù nên sau khi đập gãy Đồ Long Đao và Ỷ Thiên Kiếm lấy bí kíp, chỉ luyện phần ngọn tốc thành của Cửu Âm Bạch Cốt Trảo.",
+          "startMs": 29241.479,
+          "endMs": 36870.875,
+          "startFrame": 877,
+          "endFrame": 1106
+        },
+        {
+          "text": "Phải đến khi Hoàng Sam Nữ Tử hậu nhân bí ẩn nhà họ Dương từ Cổ Mộ",
+          "spokenText": "Phải đến khi Hoàng Sam Nữ Tử hậu nhân bí ẩn nhà họ Dương từ Cổ Mộ",
+          "startMs": 37220.875,
+          "endMs": 40869.938,
+          "startFrame": 1117,
+          "endFrame": 1226
+        },
+        {
+          "text": "xuất hiện với Cửu Âm Chân Kinh chính tông rồi vội vã rời đi kèm câu nói \"Chung Nam sơn hậu, Hoạt Tử Nhân mộ, Thần Điêu Hiệp Lữ, tuyệt tích giang hồ\", những di sản thời Xạ Điêu mới lóe lên lần cuối rồi vĩnh viễn khép lại!",
+          "spokenText": "xuất hiện với Cửu Âm Chân Kinh chính tông rồi vội vã rời đi kèm câu nói Chung Nam sơn hậu, Hoạt Tử Nhân mộ, Thần Điêu Hiệp Lữ, tuyệt tích giang hồ, những di sản thời Xạ Điêu mới lóe lên lần cuối rồi vĩnh viễn khép lại!",
+          "startMs": 41219.938,
+          "endMs": 53452.042,
+          "startFrame": 1237,
+          "endFrame": 1604
+        }
+      ],
+      "chapterId": "ch04"
+    },
+    {
+      "sceneId": "SC-23",
+      "isGenerated": true,
+      "eventsHash": "c3df15a2e21353d4b1158abd3d2f110a8041afdfaa2b97cf06d8e97c335cea8b",
+      "audioFile": "audio/voiceover/SC-23.wav",
+      "durationMs": 20561.75,
+      "durationFrames": 617,
+      "syllables": 79,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          35
+        ],
+        [
+          46,
+          270
+        ],
+        [
+          281,
+          426
+        ],
+        [
+          436,
+          617
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Và đáng buồn hơn cả:",
+          "spokenText": "Và đáng buồn hơn cả:",
+          "startMs": 0.0,
+          "endMs": 1178.417,
+          "startFrame": 0,
+          "endFrame": 35
+        },
+        {
+          "text": "khi Minh Giáo đánh đuổi quân Nguyên thành công, thuộc hạ cũ là Chu Nguyên Chương dùng mưu kế đoạt quyền lập nên nhà Minh năm 1368,",
+          "spokenText": "khi Minh Giáo đánh đuổi quân Nguyên thành công, thuộc hạ cũ là Chu Nguyên Chương dùng mưu kế đoạt quyền lập nên nhà Minh năm một nghìn ba trăm sáu mươi tám,",
+          "startMs": 1528.417,
+          "endMs": 9004.188,
+          "startFrame": 46,
+          "endFrame": 270
+        },
+        {
+          "text": "buộc Trương Vô Kỵ chán nản trao lại binh quyền rồi cùng quận chúa Triệu Mẫn quy ẩn phương xa.",
+          "spokenText": "buộc Trương Vô Kỵ chán nản trao lại binh quyền rồi cùng quận chúa Triệu Mẫn quy ẩn phương xa.",
+          "startMs": 9354.188,
+          "endMs": 14187.854,
+          "startFrame": 281,
+          "endFrame": 426
+        },
+        {
+          "text": "Nhà nước phong kiến trung ương tập quyền của triều Minh bắt đầu coi các môn phái võ lâm là mối đe dọa cần phải kìm kẹp!",
+          "spokenText": "Nhà nước phong kiến trung ương tập quyền của triều Minh bắt đầu coi các môn phái võ lâm là mối đe dọa cần phải kìm kẹp!",
+          "startMs": 14537.854,
+          "endMs": 20561.75,
+          "startFrame": 436,
+          "endFrame": 617
+        }
+      ],
+      "chapterId": "ch04"
+    },
+    {
+      "sceneId": "SC-24",
+      "isGenerated": true,
+      "eventsHash": "24f9eb28ab491bed15a7aeef186a7ae88c96c24a7c322e93e114bfef22d47f3c",
+      "audioFile": "audio/voiceover/SC-24.wav",
+      "durationMs": 19991.75,
+      "durationFrames": 600,
+      "syllables": 79,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          328
+        ],
+        [
+          339,
+          576
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Bước vào giữa triều đại nhà Minh — bối cảnh lịch sử ẩn dụ của Tiếu Ngạo Giang Hồ — sự thoái hóa của võ học thể hiện qua cuộc phân tranh đẫm máu ngay trong nội bộ phái Hoa Sơn giữa Khí tông và Kiếm tông.",
+          "spokenText": "Bước vào giữa triều đại nhà Minh, bối cảnh lịch sử ẩn dụ của Tiếu Ngạo Giang Hồ, sự thoái hóa của võ học thể hiện qua cuộc phân tranh đẫm máu ngay trong nội bộ phái Hoa Sơn giữa Khí tông và Kiếm tông.",
+          "startMs": 0.0,
+          "endMs": 10949.479,
+          "startFrame": 0,
+          "endFrame": 328
+        },
+        {
+          "text": "Vì phương pháp tu luyện nội công thượng thừa ngày càng thất truyền và tốn hàng chục năm khổ luyện, người trong giang hồ bắt đầu đi tìm những con đường tắt cực đoan!",
+          "spokenText": "Vì phương pháp tu luyện nội công thượng thừa ngày càng thất truyền và tốn hàng chục năm khổ luyện, người trong giang hồ bắt đầu đi tìm những con đường tắt cực đoan!",
+          "startMs": 11299.479,
+          "endMs": 19191.75,
+          "startFrame": 339,
+          "endFrame": 576
+        }
+      ],
+      "chapterId": "ch04"
+    },
+    {
+      "sceneId": "SC-25",
+      "isGenerated": true,
+      "eventsHash": "0ae50da25c5ec911141e81807058dd639a071e559915433a6b5a372a9f1d24f5",
+      "audioFile": "audio/voiceover/SC-25.wav",
+      "durationMs": 23292.979166666668,
+      "durationFrames": 699,
+      "syllables": 97,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          242
+        ],
+        [
+          252,
+          520
+        ],
+        [
+          531,
+          699
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Hai đỉnh cao võ học của Tiếu Ngạo Giang Hồ phản chiếu chính xác quy luật ấy: Một bên là Độc Cô Cửu Kiếm do tiền bối Phong Thanh Dương truyền lại cho Lệnh Hồ Xung.",
+          "spokenText": "Hai đỉnh cao võ học của Tiếu Ngạo Giang Hồ phản chiếu chính xác quy luật ấy: Một bên là Độc Cô Cửu Kiếm do tiền bối Phong Thanh Dương truyền lại cho Lệnh Hồ Xung.",
+          "startMs": 0.0,
+          "endMs": 8062.5,
+          "startFrame": 0,
+          "endFrame": 242
+        },
+        {
+          "text": "Khác hẳn nhánh Trọng Kiếm cần nội lực thâm hậu mà Dương Quá từng dùng ba trăm năm trước, Độc Cô Cửu Kiếm là môn kiếm thuật thuần túy tìm sơ hở phá giải mọi chiêu thức",
+          "spokenText": "Khác hẳn nhánh Trọng Kiếm cần nội lực thâm hậu mà Dương Quá từng dùng ba trăm năm trước, Độc Cô Cửu Kiếm là môn kiếm thuật thuần túy tìm sơ hở phá giải mọi chiêu thức",
+          "startMs": 8412.5,
+          "endMs": 17336.542,
+          "startFrame": 252,
+          "endFrame": 520
+        },
+        {
+          "text": "ngay cả lúc Lệnh Hồ Xung mất sạch nội lực vẫn có thể đâm mù mắt mười lăm cao thủ chỉ trong một chiêu!",
+          "spokenText": "ngay cả lúc Lệnh Hồ Xung mất sạch nội lực vẫn có thể đâm mù mắt mười lăm cao thủ chỉ trong một chiêu!",
+          "startMs": 17686.542,
+          "endMs": 23292.979,
+          "startFrame": 531,
+          "endFrame": 699
+        }
+      ],
+      "chapterId": "ch04"
+    },
+    {
+      "sceneId": "SC-26",
+      "isGenerated": true,
+      "eventsHash": "ea2742042b7143654806c6cb43db4b5b0d208e90ba9ea8e1262c8bcf15848b70",
+      "audioFile": "audio/voiceover/SC-26.wav",
+      "durationMs": 49614.958333333336,
+      "durationFrames": 1489,
+      "syllables": 191,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          122
+        ],
+        [
+          132,
+          403
+        ],
+        [
+          433,
+          647
+        ],
+        [
+          657,
+          923
+        ],
+        [
+          933,
+          1124
+        ],
+        [
+          1135,
+          1428
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Bên kia là Quỳ Hoa Bảo Điển và bản sao Tịch Tà Kiếm Phổ trên Hắc Mộc Nhai.",
+          "spokenText": "Bên kia là Quỳ Hoa Bảo Điển và bản sao Tịch Tà Kiếm Phổ trên Hắc Mộc Nhai.",
+          "startMs": 0.0,
+          "endMs": 4061.875,
+          "startFrame": 0,
+          "endFrame": 122
+        },
+        {
+          "text": "Để bù đắp cho giới hạn thể chất và đạt tới tốc độ \"như quỷ như ma\", người luyện phải chấp nhận câu khẩu quyết tàn độc đầu trang sách: \"Dục luyện thần công, dẫn đao tự cung\".",
+          "spokenText": "Để bù đắp cho giới hạn thể chất và đạt tới tốc độ như quỷ như ma, người luyện phải chấp nhận câu khẩu quyết tàn độc đầu trang sách: Dục luyện thần công, dẫn đao tự cung.",
+          "startMs": 4411.875,
+          "endMs": 13426.125,
+          "startFrame": 132,
+          "endFrame": 403
+        },
+        {
+          "text": "Bạn thấy đấy! Ở thời Bắc Tống của Kiều Phong hay Nam Tống của Quách Tĩnh, đại tông sư luyện võ để hoàn thiện bản thân và khai mở thiên địa.",
+          "spokenText": "Bạn thấy đấy! Ở thời Bắc Tống của Kiều Phong hay Nam Tống của Quách Tĩnh, đại tông sư luyện võ để hoàn thiện bản thân và khai mở thiên địa.",
+          "startMs": 14426.125,
+          "endMs": 21563.312,
+          "startFrame": 433,
+          "endFrame": 647
+        },
+        {
+          "text": "Còn đến thời Tiếu Ngạo Giang Hồ, từ giáo chủ Đông Phương Bất Bại cầm cây kim thêu trên Hắc Mộc Nhai, đến gã ngụy quân tử Nhạc Bất Quần hay thiếu gia Lâm Bình Chi,",
+          "spokenText": "Còn đến thời Tiếu Ngạo Giang Hồ, từ giáo chủ Đông Phương Bất Bại cầm cây kim thêu trên Hắc Mộc Nhai, đến gã ngụy quân tử Nhạc Bất Quần hay thiếu gia Lâm Bình Chi,",
+          "startMs": 21913.312,
+          "endMs": 30757.417,
+          "startFrame": 657,
+          "endFrame": 923
+        },
+        {
+          "text": "tất cả đều sẵn sàng tự hủy hoại thân thể và nhân cách chỉ để đổi lấy thứ tốc độ tà dị nhằm thống trị giang hồ!",
+          "spokenText": "tất cả đều sẵn sàng tự hủy hoại thân thể và nhân cách chỉ để đổi lấy thứ tốc độ tà dị nhằm thống trị giang hồ!",
+          "startMs": 31107.417,
+          "endMs": 37481.938,
+          "startFrame": 933,
+          "endFrame": 1124
+        },
+        {
+          "text": "Khi Lệnh Hồ Xung và Nhậm Doanh Doanh tấu khúc Tiếu Ngạo Giang Hồ rồi rửa tay gác kiếm, những môn tuyệt kỹ như Độc Cô Cửu Kiếm hay Hấp Tinh Đại Pháp cũng theo đó mà đứt đoạn truyền nhân.",
+          "spokenText": "Khi Lệnh Hồ Xung và Nhậm Doanh Doanh tấu khúc Tiếu Ngạo Giang Hồ rồi rửa tay gác kiếm, những môn tuyệt kỹ như Độc Cô Cửu Kiếm hay Hấp Tinh Đại Pháp cũng theo đó mà đứt đoạn truyền nhân.",
+          "startMs": 37831.938,
+          "endMs": 47614.958,
+          "startFrame": 1135,
+          "endFrame": 1428
+        }
+      ],
+      "chapterId": "ch04"
+    },
+    {
+      "sceneId": "SC-27",
+      "isGenerated": true,
+      "eventsHash": "5ca9ce03c6f92095f1138b36b94db76efb4acf59449acc63f40eed354d3a0bb1",
+      "audioFile": "audio/voiceover/SC-27.wav",
+      "durationMs": 53994.229166666664,
+      "durationFrames": 1620,
+      "syllables": 217,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          201
+        ],
+        [
+          212,
+          356
+        ],
+        [
+          380,
+          681
+        ],
+        [
+          705,
+          909
+        ],
+        [
+          933,
+          1234
+        ],
+        [
+          1245,
+          1484
+        ],
+        [
+          1494,
+          1596
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Trước khi bước sang tiếng đại bác cuối thời nhà Minh, ta cần dừng lại ở ba tác phẩm ngoại biên không gắn niên hiệu cố định của Kim Dung",
+          "spokenText": "Trước khi bước sang tiếng đại bác cuối thời nhà Minh, ta cần dừng lại ở ba tác phẩm ngoại biên không gắn niên hiệu cố định của Kim Dung",
+          "startMs": 0.0,
+          "endMs": 6700.583,
+          "startFrame": 0,
+          "endFrame": 201
+        },
+        {
+          "text": "bởi chúng giữ chiếc chìa khóa giải thích vì sao võ học đất liền lại tự suy tàn từ bên trong.",
+          "spokenText": "bởi chúng giữ chiếc chìa khóa giải thích vì sao võ học đất liền lại tự suy tàn từ bên trong.",
+          "startMs": 7050.583,
+          "endMs": 11878.542,
+          "startFrame": 212,
+          "endFrame": 356
+        },
+        {
+          "text": "Có một câu hỏi rất thú vị thường được người hâm mộ đặt ra: \"Nếu võ công càng về sau càng yếu, vậy tại sao Thạch Phá Thiên trong Hiệp Khách Hành lại mạnh chẳng kém gì thời Thiên Long Bát Bộ?\"",
+          "spokenText": "Có một câu hỏi rất thú vị thường được người hâm mộ đặt ra: Nếu võ công càng về sau càng yếu, vậy tại sao Thạch Phá Thiên trong Hiệp Khách Hành lại mạnh chẳng kém gì thời Thiên Long Bát Bộ?",
+          "startMs": 12678.542,
+          "endMs": 22704.5,
+          "startFrame": 380,
+          "endFrame": 681
+        },
+        {
+          "text": "Câu trả lời của Kim Dung cực kỳ tinh tế: Bởi vì Đảo Hiệp Khách là một \"ốc đảo hóa thạch\" tách biệt hoàn toàn khỏi đất liền Trung Nguyên!",
+          "spokenText": "Câu trả lời của Kim Dung cực kỳ tinh tế: Bởi vì Đảo Hiệp Khách là một ốc đảo hóa thạch tách biệt hoàn toàn khỏi đất liền Trung Nguyên!",
+          "startMs": 23504.5,
+          "endMs": 30299.729,
+          "startFrame": 705,
+          "endFrame": 909
+        },
+        {
+          "text": "Trên hòn đảo ngoài khơi xa ấy, hai vị Long – Mộc Đảo Chủ lưu giữ hai mươi tư gian thạch thất khắc bài thơ cổ Hiệp Khách Hành của Lý Bạch từ thời nhà Đường — tức là còn xưa hơn cả Bắc Tống!",
+          "spokenText": "Trên hòn đảo ngoài khơi xa ấy, hai vị Long, Mộc Đảo Chủ lưu giữ hai mươi tư gian thạch thất khắc bài thơ cổ Hiệp Khách Hành của Lý Bạch từ thời nhà Đường, tức là còn xưa hơn cả Bắc Tống!",
+          "startMs": 31099.729,
+          "endMs": 41135.146,
+          "startFrame": 933,
+          "endFrame": 1234
+        },
+        {
+          "text": "Suốt mấy chục năm, hàng trăm chưởng môn tinh hoa nhất của Trung Nguyên như Bạch Tự Tại tự xưng \"vô địch thiên hạ\" bị mời ra đảo, dán mắt vào từng chữ Hán,",
+          "spokenText": "Suốt mấy chục năm, hàng trăm chưởng môn tinh hoa nhất của Trung Nguyên như Bạch Tự Tại tự xưng vô địch thiên hạ bị mời ra đảo, dán mắt vào từng chữ Hán,",
+          "startMs": 41485.146,
+          "endMs": 49453.771,
+          "startFrame": 1245,
+          "endFrame": 1484
+        },
+        {
+          "text": "từng lời chú giải triết lý cao siêu trên vách đá mà không một ai giải nổi.",
+          "spokenText": "từng lời chú giải triết lý cao siêu trên vách đá mà không một ai giải nổi.",
+          "startMs": 49803.771,
+          "endMs": 53194.229,
+          "startFrame": 1494,
+          "endFrame": 1596
+        }
+      ],
+      "chapterId": "ch05"
+    },
+    {
+      "sceneId": "SC-28",
+      "isGenerated": true,
+      "eventsHash": "93689c96731871aeaede6d23ddafa796aa7231b13176d47742494a54593eebe5",
+      "audioFile": "audio/voiceover/SC-28.wav",
+      "durationMs": 28775.520833333332,
+      "durationFrames": 864,
+      "syllables": 119,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          143
+        ],
+        [
+          153,
+          439
+        ],
+        [
+          469,
+          636
+        ],
+        [
+          647,
+          863
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Cuối cùng, chỉ có cậu thanh niên chất phác Thạch Phá Thiên vì không biết một chữ bẻ đôi",
+          "spokenText": "Cuối cùng, chỉ có cậu thanh niên chất phác Thạch Phá Thiên vì không biết một chữ bẻ đôi",
+          "startMs": 0.0,
+          "endMs": 4753.75,
+          "startFrame": 0,
+          "endFrame": 143
+        },
+        {
+          "text": "nên nhìn nét bút chữ Hán thành hình những con nòng nọc và đường kinh mạch chạy trên tường, từ đó vô tình luyện thành tuyệt thế thần công Thái Huyền Kinh trước khi toàn bộ thạch thất nổ tung chìm xuống đáy biển!",
+          "spokenText": "nên nhìn nét bút chữ Hán thành hình những con nòng nọc và đường kinh mạch chạy trên tường, từ đó vô tình luyện thành tuyệt thế thần công Thái Huyền Kinh trước khi toàn bộ thạch thất nổ tung chìm xuống đáy biển!",
+          "startMs": 5103.75,
+          "endMs": 14620.188,
+          "startFrame": 153,
+          "endFrame": 439
+        },
+        {
+          "text": "Chi tiết này chính là lời giải thích sâu cay nhất của Kim Dung: Võ học cổ đại không hề biến mất ngẫu nhiên;",
+          "spokenText": "Chi tiết này chính là lời giải thích sâu cay nhất của Kim Dung: Võ học cổ đại không hề biến mất ngẫu nhiên;",
+          "startMs": 15620.188,
+          "endMs": 21214.208,
+          "startFrame": 469,
+          "endFrame": 636
+        },
+        {
+          "text": "chính sự giáo điều, bám chấp câu chữ và những bản chú giải sai lệch qua nhiều thế hệ ở Trung Nguyên đã bóp nghẹt tinh thần nguyên bản của võ đạo!",
+          "spokenText": "chính sự giáo điều, bám chấp câu chữ và những bản chú giải sai lệch qua nhiều thế hệ ở Trung Nguyên đã bóp nghẹt tinh thần nguyên bản của võ đạo!",
+          "startMs": 21564.208,
+          "endMs": 28775.521,
+          "startFrame": 647,
+          "endFrame": 863
+        }
+      ],
+      "chapterId": "ch05"
+    },
+    {
+      "sceneId": "SC-29",
+      "isGenerated": true,
+      "eventsHash": "ba075e926b84b41fdcced03a9227fc155efeb66aa9fc9ed31c959ba2deb36c15",
+      "audioFile": "audio/voiceover/SC-29.wav",
+      "durationMs": 56956.854166666664,
+      "durationFrames": 1709,
+      "syllables": 224,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          280
+        ],
+        [
+          291,
+          364
+        ],
+        [
+          375,
+          638
+        ],
+        [
+          648,
+          773
+        ],
+        [
+          783,
+          893
+        ],
+        [
+          903,
+          1232
+        ],
+        [
+          1242,
+          1296
+        ],
+        [
+          1307,
+          1439
+        ],
+        [
+          1449,
+          1679
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Nếu Hiệp Khách Hành nói về sự sai lệch nhận thức, thì Liên Thành Quyết — tác phẩm mang đậm màu sắc giao thời Minh – Thanh — lại phơi bày mặt tối tàn nhẫn nhất khiến võ công thất truyền:",
+          "spokenText": "Nếu Hiệp Khách Hành nói về sự sai lệch nhận thức, thì Liên Thành Quyết, tác phẩm mang đậm màu sắc giao thời Minh, Thanh, lại phơi bày mặt tối tàn nhẫn nhất khiến võ công thất truyền:",
+          "startMs": 0.0,
+          "endMs": 9344.646,
+          "startFrame": 0,
+          "endFrame": 280
+        },
+        {
+          "text": "thầy giấu nghề trò, đồng môn tàn sát lẫn nhau.",
+          "spokenText": "thầy giấu nghề trò, đồng môn tàn sát lẫn nhau.",
+          "startMs": 9694.646,
+          "endMs": 12146.542,
+          "startFrame": 291,
+          "endFrame": 364
+        },
+        {
+          "text": "Sư phụ Mai Niệm Sinh sáng tạo ra môn Liên Thành Kiếm Pháp (còn gọi là Đường Thi Kiếm Pháp lấy ý từ thơ Đường), nhưng vì đề phòng ba gã đệ tử bất lương là Vạn Chấn Sơn,",
+          "spokenText": "Sư phụ Mai Niệm Sinh sáng tạo ra môn Liên Thành Kiếm Pháp (còn gọi là Đường Thi Kiếm Pháp lấy ý từ thơ Đường), nhưng vì đề phòng ba gã đệ tử bất lương là Vạn Chấn Sơn,",
+          "startMs": 12496.542,
+          "endMs": 21254.146,
+          "startFrame": 375,
+          "endFrame": 638
+        },
+        {
+          "text": "Ngôn Đạt Bình và Thích Trường Phát nên giấu kín tuyệt kỹ nội công Thần Chiếu Kinh.",
+          "spokenText": "Ngôn Đạt Bình và Thích Trường Phát nên giấu kín tuyệt kỹ nội công Thần Chiếu Kinh.",
+          "startMs": 21604.146,
+          "endMs": 25763.188,
+          "startFrame": 648,
+          "endFrame": 773
+        },
+        {
+          "text": "Ba gã đệ tử liền ra tay đâm chết thầy để cướp bí mật kho báu;",
+          "spokenText": "Ba gã đệ tử liền ra tay đâm chết thầy để cướp bí mật kho báu;",
+          "startMs": 26113.188,
+          "endMs": 29761.021,
+          "startFrame": 783,
+          "endFrame": 893
+        },
+        {
+          "text": "tệ hơn nữa, Thích Trường Phát vì ích kỷ đề phòng thiên hạ lẫn chính đồ đệ ruột là Địch Vân, nên cố tình xuyên tạc Đường Thi Kiếm Pháp thanh nhã thành cái tên gớm ghiếc \"Thảng Thi Kiếm Pháp\" tức kiếm pháp nằm xác",
+          "spokenText": "tệ hơn nữa, Thích Trường Phát vì ích kỷ đề phòng thiên hạ lẫn chính đồ đệ ruột là Địch Vân, nên cố tình xuyên tạc Đường Thi Kiếm Pháp thanh nhã thành cái tên gớm ghiếc Thảng Thi Kiếm Pháp tức kiếm pháp nằm xác",
+          "startMs": 30111.021,
+          "endMs": 41066.333,
+          "startFrame": 903,
+          "endFrame": 1232
+        },
+        {
+          "text": "rồi dạy toàn chiêu thức sai lệch!",
+          "spokenText": "rồi dạy toàn chiêu thức sai lệch!",
+          "startMs": 41416.333,
+          "endMs": 43200.417,
+          "startFrame": 1242,
+          "endFrame": 1296
+        },
+        {
+          "text": "Kết quả là đồng môn gài bẫy nhau, bôi kịch độc lên từng thỏi vàng trong kho báu;",
+          "spokenText": "Kết quả là đồng môn gài bẫy nhau, bôi kịch độc lên từng thỏi vàng trong kho báu;",
+          "startMs": 43550.417,
+          "endMs": 47958.917,
+          "startFrame": 1307,
+          "endFrame": 1439
+        },
+        {
+          "text": "chàng trai lương thiện Địch Vân sau khi nếm đủ ngục tù oan khuất chỉ biết trốn về thung lũng tuyết trắng biên thùy, chẳng bao giờ truyền võ cho người đời nữa.",
+          "spokenText": "chàng trai lương thiện Địch Vân sau khi nếm đủ ngục tù oan khuất chỉ biết trốn về thung lũng tuyết trắng biên thùy, chẳng bao giờ truyền võ cho người đời nữa.",
+          "startMs": 48308.917,
+          "endMs": 55956.854,
+          "startFrame": 1449,
+          "endFrame": 1679
+        }
+      ],
+      "chapterId": "ch05"
+    },
+    {
+      "sceneId": "SC-30",
+      "isGenerated": true,
+      "eventsHash": "4c5ef4de2069339d3106fa61983a5919199d9314de9c82163f8cad2577e6ec31",
+      "audioFile": "audio/voiceover/SC-30.wav",
+      "durationMs": 32440.229166666668,
+      "durationFrames": 974,
+      "syllables": 127,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          209
+        ],
+        [
+          219,
+          495
+        ],
+        [
+          505,
+          763
+        ],
+        [
+          773,
+          913
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Còn nơi sa mạc cát vàng Tây Vực trong Bạch Mã Khiếu Tây Phong lấy bối cảnh hậu thế thời nhà Thanh nhưng truy tìm di tích cổ từ thời Đường",
+          "spokenText": "Còn nơi sa mạc cát vàng Tây Vực trong Bạch Mã Khiếu Tây Phong lấy bối cảnh hậu thế thời nhà Thanh nhưng truy tìm di tích cổ từ thời Đường",
+          "startMs": 0.0,
+          "endMs": 6966.292,
+          "startFrame": 0,
+          "endFrame": 209
+        },
+        {
+          "text": "các cao thủ Trung Nguyên lặn lội sang tận vùng thảo nguyên Cáp Tát Khắc tranh đoạt tấm bản đồ Mê cung Cao Xương, giết chóc đẫm máu vì tưởng bên trong chứa bí kíp vô địch thiên hạ.",
+          "spokenText": "các cao thủ Trung Nguyên lặn lội sang tận vùng thảo nguyên Cáp Tát Khắc tranh đoạt tấm bản đồ Mê cung Cao Xương, giết chóc đẫm máu vì tưởng bên trong chứa bí kíp vô địch thiên hạ.",
+          "startMs": 7316.292,
+          "endMs": 16488.667,
+          "startFrame": 219,
+          "endFrame": 495
+        },
+        {
+          "text": "Nhưng khi thiếu nữ Lý Văn Tú bước vào mật thất, \"kho báu\" ấy hóa ra chỉ là những cuốn sách văn hóa, nhạc phổ, cờ vây bình thường của người Hán từ nhiều thế kỷ trước!",
+          "spokenText": "Nhưng khi thiếu nữ Lý Văn Tú bước vào mật thất, kho báu ấy hóa ra chỉ là những cuốn sách văn hóa, nhạc phổ, cờ vây bình thường của người Hán từ nhiều thế kỷ trước!",
+          "startMs": 16838.667,
+          "endMs": 25422.333,
+          "startFrame": 505,
+          "endFrame": 763
+        },
+        {
+          "text": "Giấc mộng \"mở hầm lấy bí kíp thành thần\" của giang hồ đến đây chính thức tan thành mây khói.",
+          "spokenText": "Giấc mộng mở hầm lấy bí kíp thành thần của giang hồ đến đây chính thức tan thành mây khói.",
+          "startMs": 25772.333,
+          "endMs": 30440.229,
+          "startFrame": 773,
+          "endFrame": 913
+        }
+      ],
+      "chapterId": "ch05"
+    },
+    {
+      "sceneId": "SC-31",
+      "isGenerated": true,
+      "eventsHash": "6c4673ce4fa72bc0742a91a39bce6ca71493ee254ac926878476a0fc38f280e9",
+      "audioFile": "audio/voiceover/SC-31.wav",
+      "durationMs": 45814.104166666664,
+      "durationFrames": 1375,
+      "syllables": 181,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          97
+        ],
+        [
+          107,
+          367
+        ],
+        [
+          378,
+          663
+        ],
+        [
+          687,
+          917
+        ],
+        [
+          927,
+          1031
+        ],
+        [
+          1042,
+          1350
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Thế kỷ mười bảy gõ cửa bằng tiếng gầm của thuốc súng phương Tây.",
+          "spokenText": "Thế kỷ mười bảy gõ cửa bằng tiếng gầm của thuốc súng phương Tây.",
+          "startMs": 0.0,
+          "endMs": 3222.229,
+          "startFrame": 0,
+          "endFrame": 97
+        },
+        {
+          "text": "Trong Bích Huyết Kiếm, danh tướng Viên Sùng Hoán trấn thủ biên ải Ninh Viễn rồi Ninh Cẩm, liên tiếp đẩy lùi kỵ binh Bát Kỳ của Nỗ Nhĩ Cáp Xích và sau đó là Hoàng Thái Cực.",
+          "spokenText": "Trong Bích Huyết Kiếm, danh tướng Viên Sùng Hoán trấn thủ biên ải Ninh Viễn rồi Ninh Cẩm, liên tiếp đẩy lùi kỵ binh Bát Kỳ của Nỗ Nhĩ Cáp Xích và sau đó là Hoàng Thái Cực.",
+          "startMs": 3572.229,
+          "endMs": 12240.062,
+          "startFrame": 107,
+          "endFrame": 367
+        },
+        {
+          "text": "Thứ chặn đứng đại quân Mãn Châu năm ấy không phải là một vị đại hiệp giống Quách Tĩnh hay Dương Quá, mà chính là những khẩu Hồng Y Đại Pháo đúc theo kỹ thuật Bồ Đào Nha – Hà Lan!",
+          "spokenText": "Thứ chặn đứng đại quân Mãn Châu năm ấy không phải là một vị đại hiệp giống Quách Tĩnh hay Dương Quá, mà chính là những khẩu Hồng Y Đại Pháo đúc theo kỹ thuật Bồ Đào Nha, Hà Lan!",
+          "startMs": 12590.062,
+          "endMs": 22104.542,
+          "startFrame": 378,
+          "endFrame": 663
+        },
+        {
+          "text": "Thế nhưng vua Sùng Trinh đa nghi đã mắc mưu phản gián của Hoàng Thái Cực, xử lăng trì Viên Sùng Hoán ngay giữa chợ Bắc Kinh năm 1630,",
+          "spokenText": "Thế nhưng vua Sùng Trinh đa nghi đã mắc mưu phản gián của Hoàng Thái Cực, xử lăng trì Viên Sùng Hoán ngay giữa chợ Bắc Kinh năm một nghìn sáu trăm ba mươi,",
+          "startMs": 22904.542,
+          "endMs": 30559.625,
+          "startFrame": 687,
+          "endFrame": 917
+        },
+        {
+          "text": "để người dân mù quáng tranh nhau ăn thịt vị trung thần bảo vệ họ.",
+          "spokenText": "để người dân mù quáng tranh nhau ăn thịt vị trung thần bảo vệ họ.",
+          "startMs": 30909.625,
+          "endMs": 34382.583,
+          "startFrame": 927,
+          "endFrame": 1031
+        },
+        {
+          "text": "Con trai ông là Viên Thừa Chí được Thần Kiếm Tiên Viên Mục Nhân Thanh nuôi dạy trên núi Hoa Sơn, lại học thêm kiếm pháp quỷ dị của Kim Xà Lang Quân Hạ Tuyết Nghi để trở thành Minh chủ bảy tỉnh võ lâm.",
+          "spokenText": "Con trai ông là Viên Thừa Chí được Thần Kiếm Tiên Viên Mục Nhân Thanh nuôi dạy trên núi Hoa Sơn, lại học thêm kiếm pháp quỷ dị của Kim Xà Lang Quân Hạ Tuyết Nghi để trở thành Minh chủ bảy tỉnh võ lâm.",
+          "startMs": 34732.583,
+          "endMs": 45014.104,
+          "startFrame": 1042,
+          "endFrame": 1350
+        }
+      ],
+      "chapterId": "ch06"
+    },
+    {
+      "sceneId": "SC-32",
+      "isGenerated": true,
+      "eventsHash": "de42bc01671016a80ea98725efa01a4c651333b914eb8f1c11962b2100fcfbef",
+      "audioFile": "audio/voiceover/SC-32.wav",
+      "durationMs": 26611.854166666668,
+      "durationFrames": 799,
+      "syllables": 96,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          117
+        ],
+        [
+          128,
+          413
+        ],
+        [
+          424,
+          574
+        ],
+        [
+          584,
+          762
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Nhưng một Minh chủ võ lâm vào năm 1644 thì làm được gì?",
+          "spokenText": "Nhưng một Minh chủ võ lâm vào năm một nghìn sáu trăm bốn mươi tư thì làm được gì?",
+          "startMs": 0.0,
+          "endMs": 3908.021,
+          "startFrame": 0,
+          "endFrame": 117
+        },
+        {
+          "text": "Khi quân khởi nghĩa Lý Tự Thành đánh chiếm Bắc Kinh rồi nhanh chóng sa đọa, vua Sùng Trinh chặt đứt cánh tay con gái là Công chúa Trường Bình rồi treo cổ tự vẫn trên núi Cảnh Sơn;",
+          "spokenText": "Khi quân khởi nghĩa Lý Tự Thành đánh chiếm Bắc Kinh rồi nhanh chóng sa đọa, vua Sùng Trinh chặt đứt cánh tay con gái là Công chúa Trường Bình rồi treo cổ tự vẫn trên núi Cảnh Sơn;",
+          "startMs": 4258.021,
+          "endMs": 13779.167,
+          "startFrame": 128,
+          "endFrame": 413
+        },
+        {
+          "text": "ngay sau đó Ngô Tam Quế mở cửa Sơn Hải Quan rước quân Mãn Thanh tràn vào thống trị Trung Hoa.",
+          "spokenText": "ngay sau đó Ngô Tam Quế mở cửa Sơn Hải Quan rước quân Mãn Thanh tràn vào thống trị Trung Hoa.",
+          "startMs": 14129.167,
+          "endMs": 19127.354,
+          "startFrame": 424,
+          "endFrame": 574
+        },
+        {
+          "text": "Viên Thừa Chí dù võ công trác tuyệt cũng đành bất lực giương buồm ra khơi sang đảo hoang Nam Dương lánh đời!",
+          "spokenText": "Viên Thừa Chí dù võ công trác tuyệt cũng đành bất lực giương buồm ra khơi sang đảo hoang Nam Dương lánh đời!",
+          "startMs": 19477.354,
+          "endMs": 25411.854,
+          "startFrame": 584,
+          "endFrame": 762
+        }
+      ],
+      "chapterId": "ch06"
+    },
+    {
+      "sceneId": "SC-33",
+      "isGenerated": true,
+      "eventsHash": "77824207fb1616f03d9614fa3874648eaae60e00fcc2ebd137f2e8d2c5475f59",
+      "audioFile": "audio/voiceover/SC-33.wav",
+      "durationMs": 21638.291666666668,
+      "durationFrames": 650,
+      "syllables": 85,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          150
+        ],
+        [
+          161,
+          425
+        ],
+        [
+          436,
+          535
+        ],
+        [
+          546,
+          619
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Bước sang triều đại nhà Thanh, đoản thiên Uyên Ương Đao giống như một nụ cười nhẹ nhàng của Kim Dung:",
+          "spokenText": "Bước sang triều đại nhà Thanh, đoản thiên Uyên Ương Đao giống như một nụ cười nhẹ nhàng của Kim Dung:",
+          "startMs": 0.0,
+          "endMs": 5010.438,
+          "startFrame": 0,
+          "endFrame": 150
+        },
+        {
+          "text": "Cả giang hồ tranh cướp cặp đao báu tương truyền ẩn giấu bí quyết vô địch thiên hạ của hoàng cung, để rồi khi ghép hai thanh đao lại, trên thân đao chỉ khắc vỏn vẹn bốn chữ đạo lý:",
+          "spokenText": "Cả giang hồ tranh cướp cặp đao báu tương truyền ẩn giấu bí quyết vô địch thiên hạ của hoàng cung, để rồi khi ghép hai thanh đao lại, trên thân đao chỉ khắc vỏn vẹn bốn chữ đạo lý:",
+          "startMs": 5360.438,
+          "endMs": 14178.417,
+          "startFrame": 161,
+          "endFrame": 425
+        },
+        {
+          "text": "\"Nhân giả vô địch\" — Người có lòng nhân từ mới không có kẻ thù!",
+          "spokenText": "Nhân giả vô địch, Người có lòng nhân từ mới không có kẻ thù!",
+          "startMs": 14528.417,
+          "endMs": 17836.188,
+          "startFrame": 436,
+          "endFrame": 535
+        },
+        {
+          "text": "Chẳng còn cuốn chân kinh thần diệu nào nữa cả.",
+          "spokenText": "Chẳng còn cuốn chân kinh thần diệu nào nữa cả.",
+          "startMs": 18186.188,
+          "endMs": 20638.292,
+          "startFrame": 546,
+          "endFrame": 619
+        }
+      ],
+      "chapterId": "ch06"
+    },
+    {
+      "sceneId": "SC-34",
+      "isGenerated": true,
+      "eventsHash": "97f2eeab53aa1dfdecf9b5ab0cba236cfe3912c3d2602ab0c150931035b90cc5",
+      "audioFile": "audio/voiceover/SC-34.wav",
+      "durationMs": 32635.104166666668,
+      "durationFrames": 980,
+      "syllables": 123,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          262
+        ],
+        [
+          286,
+          633
+        ],
+        [
+          644,
+          748
+        ],
+        [
+          758,
+          949
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Và rồi đến năm 1669, dưới triều vua Khang Hy, nhân vật kỳ quặc nhất lịch sử kiếm hiệp bước ra trong tác phẩm gác bút Lộc Đỉnh Ký: Vi Tiểu Bảo!",
+          "spokenText": "Và rồi đến năm một nghìn sáu trăm sáu mươi chín, dưới triều vua Khang Hy, nhân vật kỳ quặc nhất lịch sử kiếm hiệp bước ra trong tác phẩm gác bút Lộc Đỉnh Ký: Vi Tiểu Bảo!",
+          "startMs": 0.0,
+          "endMs": 8748.896,
+          "startFrame": 0,
+          "endFrame": 262
+        },
+        {
+          "text": "Xuất thân từ kỹ viện Lệ Xuân Viện ở Dương Châu, mù chữ gần như hoàn toàn, Vi Tiểu Bảo có hàng tá cơ hội học võ công thượng thừa từ Tổng đà chủ Thiên Địa Hội Trần Cận Nam lẫn độc thủ thần ni Cửu Nạn Sư Thái",
+          "spokenText": "Xuất thân từ kỹ viện Lệ Xuân Viện ở Dương Châu, mù chữ gần như hoàn toàn, Vi Tiểu Bảo có hàng tá cơ hội học võ công thượng thừa từ Tổng đà chủ Thiên Địa Hội Trần Cận Nam lẫn độc thủ thần ni Cửu Nạn Sư Thái",
+          "startMs": 9548.896,
+          "endMs": 21100.042,
+          "startFrame": 286,
+          "endFrame": 633
+        },
+        {
+          "text": "tức nàng Công chúa Trường Bình cụt tay năm xưa của Bích Huyết Kiếm!",
+          "spokenText": "tức nàng Công chúa Trường Bình cụt tay năm xưa của Bích Huyết Kiếm!",
+          "startMs": 21450.042,
+          "endMs": 24925.0,
+          "startFrame": 644,
+          "endFrame": 748
+        },
+        {
+          "text": "Thế nhưng gã lười tập võ đến mức chỉ học chăm mỗi môn khinh công Thần Hành Bách Biến... chuyên dùng để chạy trốn khi gặp nguy hiểm!",
+          "spokenText": "Thế nhưng gã lười tập võ đến mức chỉ học chăm mỗi môn khinh công Thần Hành Bách Biến, chuyên dùng để chạy trốn khi gặp nguy hiểm!",
+          "startMs": 25275.0,
+          "endMs": 31635.104,
+          "startFrame": 758,
+          "endFrame": 949
+        }
+      ],
+      "chapterId": "ch06"
+    },
+    {
+      "sceneId": "SC-35",
+      "isGenerated": true,
+      "eventsHash": "9a72516a1dcd644574637ddce3ae5a4a6571a79854fe144bc5e16d0b03019cae",
+      "audioFile": "audio/voiceover/SC-35.wav",
+      "durationMs": 48824.895833333336,
+      "durationFrames": 1465,
+      "syllables": 192,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          231
+        ],
+        [
+          242,
+          413
+        ],
+        [
+          437,
+          546
+        ],
+        [
+          556,
+          839
+        ],
+        [
+          849,
+          1129
+        ],
+        [
+          1140,
+          1247
+        ],
+        [
+          1257,
+          1405
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Vậy bằng cách nào một kẻ \"vô học, vô võ\" như Vi Tiểu Bảo lại bắt sống quyền thần Ngao Bái, làm Hương chủ Thiên Địa Hội, dẹp tan Thần Long Giáo,",
+          "spokenText": "Vậy bằng cách nào một kẻ vô học, vô võ như Vi Tiểu Bảo lại bắt sống quyền thần Ngao Bái, làm Hương chủ Thiên Địa Hội, dẹp tan Thần Long Giáo,",
+          "startMs": 0.0,
+          "endMs": 7715.375,
+          "startFrame": 0,
+          "endFrame": 231
+        },
+        {
+          "text": "ký Hiệp ước Nerchinsk với nước Nga Sa hoàng bằng nét vẽ chữ \"Tiểu\" nguệch ngoạc và cưới liền bảy cô vợ đẹp?",
+          "spokenText": "ký Hiệp ước Nơ-chin-xcơ với nước Nga Sa hoàng bằng nét vẽ chữ Tiểu nguệch ngoạc và cưới liền bảy cô vợ đẹp?",
+          "startMs": 8065.375,
+          "endMs": 13759.854,
+          "startFrame": 242,
+          "endFrame": 413
+        },
+        {
+          "text": "Câu trả lời nằm gọn trong bộ đồ nghề \"bất chấp quy luật võ lâm\" của gã:",
+          "spokenText": "Câu trả lời nằm gọn trong bộ đồ nghề bất chấp quy luật võ lâm của gã:",
+          "startMs": 14559.854,
+          "endMs": 18196.125,
+          "startFrame": 437,
+          "endFrame": 546
+        },
+        {
+          "text": "Chiếc Bảo y đao thương bất nhập, thanh chủy thủ chém sắt như bùn, bột Hóa Thi Phấn cùng thuốc mê Mông Hãn Dược — và lợi hại nhất là cả một hạm đội Đại bác Hồng Y của triều đình Khang Hy!",
+          "spokenText": "Chiếc Bảo y đao thương bất nhập, thanh chủy thủ chém sắt như bùn, bột Hóa Thi Phấn cùng thuốc mê Mông Hãn Dược, và lợi hại nhất là cả một hạm đội Đại bác Hồng Y của triều đình Khang Hy!",
+          "startMs": 18546.125,
+          "endMs": 27958.917,
+          "startFrame": 556,
+          "endFrame": 839
+        },
+        {
+          "text": "Giáo chủ Hồng An Thông của Thần Long Giáo luyện võ suốt bảy tám mươi năm, xưng hùng xưng bá một cõi, nhưng khi Vi Tiểu Bảo hạ lệnh cho đội pháo binh nã đạn san phẳng đảo Thần Long,",
+          "spokenText": "Giáo chủ Hồng An Thông của Thần Long Giáo luyện võ suốt bảy tám mươi năm, xưng hùng xưng bá một cõi, nhưng khi Vi Tiểu Bảo hạ lệnh cho đội pháo binh nã đạn san phẳng đảo Thần Long,",
+          "startMs": 28308.917,
+          "endMs": 37634.875,
+          "startFrame": 849,
+          "endFrame": 1129
+        },
+        {
+          "text": "mọi chưởng lực cao siêu đều biến thành trò trẻ con trước khói thuốc súng!",
+          "spokenText": "mọi chưởng lực cao siêu đều biến thành trò trẻ con trước khói thuốc súng!",
+          "startMs": 37984.875,
+          "endMs": 41550.771,
+          "startFrame": 1140,
+          "endFrame": 1247
+        },
+        {
+          "text": "Lộc Đỉnh Ký chính là bản cáo phó chính thức mà Kim Dung viết cho thời đại anh hùng kiếm hiệp cổ điển.",
+          "spokenText": "Lộc Đỉnh Ký chính là bản cáo phó chính thức mà Kim Dung viết cho thời đại anh hùng kiếm hiệp cổ điển.",
+          "startMs": 41900.771,
+          "endMs": 46824.896,
+          "startFrame": 1257,
+          "endFrame": 1405
+        }
+      ],
+      "chapterId": "ch06"
+    },
+    {
+      "sceneId": "SC-36",
+      "isGenerated": true,
+      "eventsHash": "c7f8fa9da9af74d3ec1be0f80b681bd4d44d5a1eb5883fe128cd146a2c00c9b0",
+      "audioFile": "audio/voiceover/SC-36.wav",
+      "durationMs": 37015.5,
+      "durationFrames": 1111,
+      "syllables": 143,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          158
+        ],
+        [
+          169,
+          304
+        ],
+        [
+          314,
+          579
+        ],
+        [
+          589,
+          722
+        ],
+        [
+          732,
+          1005
+        ],
+        [
+          1015,
+          1086
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Hơn bảy mươi năm sau thời Khang Hy – Vi Tiểu Bảo, nhà Thanh bước vào thời thịnh trị của hoàng đế Càn Long.",
+          "spokenText": "Hơn bảy mươi năm sau thời Khang Hy, Vi Tiểu Bảo, nhà Thanh bước vào thời thịnh trị của hoàng đế Càn Long.",
+          "startMs": 0.0,
+          "endMs": 5267.646,
+          "startFrame": 0,
+          "endFrame": 158
+        },
+        {
+          "text": "Trong bộ tiểu thuyết đầu tay Thư Kiếm Ân Cừu Lục (khoảng năm 1758),",
+          "spokenText": "Trong bộ tiểu thuyết đầu tay Thư Kiếm Ân Cừu Lục (khoảng năm một nghìn bảy trăm năm mươi tám),",
+          "startMs": 5617.646,
+          "endMs": 10117.708,
+          "startFrame": 169,
+          "endFrame": 304
+        },
+        {
+          "text": "tổng đà chủ Hồng Hoa Hội Trần Gia Lạc mưu tính lật đổ nhà Thanh dựa trên bí mật thân thế kinh động cung đình Hải Ninh rằng Càn Long thực chất mang dòng máu người Hán họ Trần.",
+          "spokenText": "tổng đà chủ Hồng Hoa Hội Trần Gia Lạc mưu tính lật đổ nhà Thanh dựa trên bí mật thân thế kinh động cung đình Hải Ninh rằng Càn Long thực chất mang dòng máu người Hán họ Trần.",
+          "startMs": 10467.708,
+          "endMs": 19287.854,
+          "startFrame": 314,
+          "endFrame": 579
+        },
+        {
+          "text": "Nhưng võ công thời kỳ này đã lột xác hoàn toàn sang quyền cước cận chiến trần trụi:",
+          "spokenText": "Nhưng võ công thời kỳ này đã lột xác hoàn toàn sang quyền cước cận chiến trần trụi:",
+          "startMs": 19637.854,
+          "endMs": 24051.646,
+          "startFrame": 589,
+          "endFrame": 722
+        },
+        {
+          "text": "không còn chưởng phong dời non lấp bể, mười bốn vị đương gia Hồng Hoa Hội dù võ nghệ tinh thông vẫn bị kỵ binh, cung thủ và súng kíp vây khốn ngay trong Hoàng cung Bắc Kinh,",
+          "spokenText": "không còn chưởng phong dời non lấp bể, mười bốn vị đương gia Hồng Hoa Hội dù võ nghệ tinh thông vẫn bị kỵ binh, cung thủ và súng kíp vây khốn ngay trong Hoàng cung Bắc Kinh,",
+          "startMs": 24401.646,
+          "endMs": 33494.229,
+          "startFrame": 732,
+          "endFrame": 1005
+        },
+        {
+          "text": "cuối cùng đành ngậm ngùi dạt ra sa mạc Hồi Cương.",
+          "spokenText": "cuối cùng đành ngậm ngùi dạt ra sa mạc Hồi Cương.",
+          "startMs": 33844.229,
+          "endMs": 36215.5,
+          "startFrame": 1015,
+          "endFrame": 1086
+        }
+      ],
+      "chapterId": "ch07"
+    },
+    {
+      "sceneId": "SC-37",
+      "isGenerated": true,
+      "eventsHash": "d1ba7e177418385f46fbe0b6b943d7c22e9615d8d50ad2226b741962b994699d",
+      "audioFile": "audio/voiceover/SC-37.wav",
+      "durationMs": 26850.375,
+      "durationFrames": 806,
+      "syllables": 104,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          209
+        ],
+        [
+          219,
+          339
+        ],
+        [
+          349,
+          607
+        ],
+        [
+          617,
+          806
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Đến Phi Hồ Ngoại Truyện (khoảng năm 1770), sự suy đồi của giới võ lâm dưới bàn tay thao túng của triều đình càng lộ rõ.",
+          "spokenText": "Đến Phi Hồ Ngoại Truyện (khoảng năm một nghìn bảy trăm bảy mươi), sự suy đồi của giới võ lâm dưới bàn tay thao túng của triều đình càng lộ rõ.",
+          "startMs": 0.0,
+          "endMs": 6955.958,
+          "startFrame": 0,
+          "endFrame": 209
+        },
+        {
+          "text": "Đại thần Phúc Khang An tổ chức \"Đại hội Chưởng môn Thiên hạ\" ngay tại Bắc Kinh",
+          "spokenText": "Đại thần Phúc Khang An tổ chức Đại hội Chưởng môn Thiên hạ ngay tại Bắc Kinh",
+          "startMs": 7305.958,
+          "endMs": 11291.979,
+          "startFrame": 219,
+          "endFrame": 339
+        },
+        {
+          "text": "biến hàng chục chưởng môn danh phái thành những con rối tranh giành chiếc cốc ngọc, tự cắn xé lẫn nhau trên lôi đài dưới ánh cười khinh miệt của quan quân nhà Thanh.",
+          "spokenText": "biến hàng chục chưởng môn danh phái thành những con rối tranh giành chiếc cốc ngọc, tự cắn xé lẫn nhau trên lôi đài dưới ánh cười khinh miệt của quan quân nhà Thanh.",
+          "startMs": 11641.979,
+          "endMs": 20225.396,
+          "startFrame": 349,
+          "endFrame": 607
+        },
+        {
+          "text": "Chỉ một chàng thiếu niên gan góc là Hồ Phỉ đứng ra đại náo hội trường, giữ lại chút khí phách cuối cùng của người hiệp khách!",
+          "spokenText": "Chỉ một chàng thiếu niên gan góc là Hồ Phỉ đứng ra đại náo hội trường, giữ lại chút khí phách cuối cùng của người hiệp khách!",
+          "startMs": 20575.396,
+          "endMs": 26850.375,
+          "startFrame": 617,
+          "endFrame": 806
+        }
+      ],
+      "chapterId": "ch07"
+    },
+    {
+      "sceneId": "SC-38",
+      "isGenerated": true,
+      "eventsHash": "77e1bb265930819141834a25811a18dfa85ed2ffbee8f220a107b00882bacd6d",
+      "audioFile": "audio/voiceover/SC-38.wav",
+      "durationMs": 35070.291666666664,
+      "durationFrames": 1053,
+      "syllables": 133,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          288
+        ],
+        [
+          312,
+          452
+        ],
+        [
+          462,
+          763
+        ],
+        [
+          773,
+          1028
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Và rồi tất cả dừng lại ở cột mốc cuối cùng trên trục thời gian: Ngày rằm tháng Ba năm Càn Long thứ bốn mươi lăm — năm 1780, trên đỉnh núi tuyết hiểm trở của Tuyết Sơn Phi Hồ.",
+          "spokenText": "Và rồi tất cả dừng lại ở cột mốc cuối cùng trên trục thời gian: Ngày rằm tháng Ba năm Càn Long thứ bốn mươi lăm, năm một nghìn bảy trăm tám mươi, trên đỉnh núi tuyết hiểm trở của Tuyết Sơn Phi Hồ.",
+          "startMs": 0.0,
+          "endMs": 9583.812,
+          "startFrame": 0,
+          "endFrame": 288
+        },
+        {
+          "text": "Hai mươi bảy năm trước, tức năm 1753, cũng giữa trời tuyết trắng xóa,",
+          "spokenText": "Hai mươi bảy năm trước, tức năm một nghìn bảy trăm năm mươi ba, cũng giữa trời tuyết trắng xóa,",
+          "startMs": 10383.812,
+          "endMs": 15052.125,
+          "startFrame": 312,
+          "endFrame": 452
+        },
+        {
+          "text": "hai bậc kỳ tài trọng nghĩa khinh sinh là \"Liêu Đông Đại Hiệp\" Hồ Nhất Đao và \"Đánh khắp thiên hạ vô địch thủ\" Miêu Nhân Phượng từng tỉ thí suốt năm ngày năm đêm bằng Hồ Gia Đao Pháp và Miêu Gia Kiếm Pháp.",
+          "spokenText": "hai bậc kỳ tài trọng nghĩa khinh sinh là Liêu Đông Đại Hiệp Hồ Nhất Đao và Đánh khắp thiên hạ vô địch thủ Miêu Nhân Phượng từng tỉ thí suốt năm ngày năm đêm bằng Hồ Gia Đao Pháp và Miêu Gia Kiếm Pháp.",
+          "startMs": 15402.125,
+          "endMs": 25432.188,
+          "startFrame": 462,
+          "endFrame": 763
+        },
+        {
+          "text": "Họ kính trọng nhau như tri kỷ sinh tử, chỉ vì lưỡi binh khí bị kẻ tiểu nhân lén bôi thuốc độc mà Hồ Nhất Đao ngã xuống, mở đầu mối oan nghiệt hai đời.",
+          "spokenText": "Họ kính trọng nhau như tri kỷ sinh tử, chỉ vì lưỡi binh khí bị kẻ tiểu nhân lén bôi thuốc độc mà Hồ Nhất Đao ngã xuống, mở đầu mối oan nghiệt hai đời.",
+          "startMs": 25782.188,
+          "endMs": 34270.292,
+          "startFrame": 773,
+          "endFrame": 1028
+        }
+      ],
+      "chapterId": "ch07"
+    },
+    {
+      "sceneId": "SC-39",
+      "isGenerated": true,
+      "eventsHash": "985de7510d2c3b3d19d2a09e255d51d2bb9973d04d4a79d5670722a2f31df810",
+      "audioFile": "audio/voiceover/SC-39.wav",
+      "durationMs": 42772.416666666664,
+      "durationFrames": 1284,
+      "syllables": 152,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          255
+        ],
+        [
+          265,
+          398
+        ],
+        [
+          408,
+          670
+        ],
+        [
+          700,
+          879
+        ],
+        [
+          889,
+          960
+        ],
+        [
+          971,
+          1223
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Hai mươi bảy năm sau, năm 1780, Hồ Phỉ con trai Hồ Nhất Đao, người đang yêu tha thiết nàng Miêu Nhược Lan (con gái của Miêu Nhân Phượng)",
+          "spokenText": "Hai mươi bảy năm sau, năm một nghìn bảy trăm tám mươi, Hồ Phỉ con trai Hồ Nhất Đao, người đang yêu tha thiết nàng Miêu Nhược Lan (con gái của Miêu Nhân Phượng)",
+          "startMs": 0.0,
+          "endMs": 8498.458,
+          "startFrame": 0,
+          "endFrame": 255
+        },
+        {
+          "text": "lại đối mặt chính Miêu Nhân Phượng trên mỏm đá chênh vênh giữa vực sâu vạn trượng.",
+          "spokenText": "lại đối mặt chính Miêu Nhân Phượng trên mỏm đá chênh vênh giữa vực sâu vạn trượng.",
+          "startMs": 8848.458,
+          "endMs": 13265.583,
+          "startFrame": 265,
+          "endFrame": 398
+        },
+        {
+          "text": "Đúng khoảnh khắc Miêu Nhân Phượng lộ sơ hở duy nhất: chém đao xuống thì báo được thù cha nhưng giết cha người yêu; thu đao lại thì chính Hồ Phỉ sẽ mất mạng dưới lưỡi kiếm phản đòn!",
+          "spokenText": "Đúng khoảnh khắc Miêu Nhân Phượng lộ sơ hở duy nhất: chém đao xuống thì báo được thù cha nhưng giết cha người yêu; thu đao lại thì chính Hồ Phỉ sẽ mất mạng dưới lưỡi kiếm phản đòn!",
+          "startMs": 13615.583,
+          "endMs": 22348.958,
+          "startFrame": 408,
+          "endFrame": 670
+        },
+        {
+          "text": "Lưỡi đao của Hồ Phỉ vung lên giữa trời tuyết năm 1780... và Kim Dung đặt dấu chấm hết ngay tại đó!",
+          "spokenText": "Lưỡi đao của Hồ Phỉ vung lên giữa trời tuyết năm một nghìn bảy trăm tám mươi, và Kim Dung đặt dấu chấm hết ngay tại đó!",
+          "startMs": 23348.958,
+          "endMs": 29290.562,
+          "startFrame": 700,
+          "endFrame": 879
+        },
+        {
+          "text": "Không ai biết nhát đao ấy có chém xuống hay không.",
+          "spokenText": "Không ai biết nhát đao ấy có chém xuống hay không.",
+          "startMs": 29640.562,
+          "endMs": 32015.875,
+          "startFrame": 889,
+          "endFrame": 960
+        },
+        {
+          "text": "Hành trình 2.200 năm võ học khép lại không phải bằng một vụ nổ kinh thiên động địa, mà bằng một sự giằng xé nhân tính rất con người giữa lưng chừng núi tuyết.",
+          "spokenText": "Hành trình hai ngàn hai trăm năm võ học khép lại không phải bằng một vụ nổ kinh thiên động địa, mà bằng một sự giằng xé nhân tính rất con người giữa lưng chừng núi tuyết.",
+          "startMs": 32365.875,
+          "endMs": 40772.417,
+          "startFrame": 971,
+          "endFrame": 1223
+        }
+      ],
+      "chapterId": "ch07"
+    },
+    {
+      "sceneId": "SC-40",
+      "isGenerated": true,
+      "eventsHash": "7196f9dd7713fcdcd217425e7d511b72d04cbe83029ee3559edcf43224b591c8",
+      "audioFile": "audio/voiceover/SC-40.wav",
+      "durationMs": 14903.354166666666,
+      "durationFrames": 448,
+      "syllables": 61,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          194
+        ],
+        [
+          204,
+          423
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Trở lại phòng làm việc ngày hôm nay, khi đặt toàn bộ cuộn giấy hai ngàn hai trăm năm từ thời Xuân Thu đến thời Càn Long trước mắt,",
+          "spokenText": "Trở lại phòng làm việc ngày hôm nay, khi đặt toàn bộ cuộn giấy hai ngàn hai trăm năm từ thời Xuân Thu đến thời Càn Long trước mắt,",
+          "startMs": 0.0,
+          "endMs": 6452.208,
+          "startFrame": 0,
+          "endFrame": 194
+        },
+        {
+          "text": "chúng ta thấy rõ sự suy tàn của võ công trong truyện Kim Dung không hề là lỗ hổng logic, mà được vận hành bởi bốn quy luật lịch sử chặt chẽ:",
+          "spokenText": "chúng ta thấy rõ sự suy tàn của võ công trong truyện Kim Dung không hề là lỗ hổng lô-gích, mà được vận hành bởi bốn quy luật lịch sử chặt chẽ:",
+          "startMs": 6802.208,
+          "endMs": 14103.354,
+          "startFrame": 204,
+          "endFrame": 423
+        }
+      ],
+      "chapterId": "ch08"
+    },
+    {
+      "sceneId": "SC-41",
+      "isGenerated": true,
+      "eventsHash": "3c2697ff00df9e3ecf739c918794af1929e7b311cbcbfc2630e12b7249c7180e",
+      "audioFile": "audio/voiceover/SC-41.wav",
+      "durationMs": 75406.91666666667,
+      "durationFrames": 2263,
+      "syllables": 284,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          176
+        ],
+        [
+          186,
+          372
+        ],
+        [
+          383,
+          607
+        ],
+        [
+          617,
+          755
+        ],
+        [
+          765,
+          844
+        ],
+        [
+          855,
+          1012
+        ],
+        [
+          1023,
+          1285
+        ],
+        [
+          1296,
+          1537
+        ],
+        [
+          1548,
+          1792
+        ],
+        [
+          1803,
+          1905
+        ],
+        [
+          1915,
+          2226
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Thứ nhất — Hiệu ứng \"Phễu rò rỉ\" của truyền thừa: Võ học phương Đông truyền khẩu và phụ thuộc ngộ tính cá nhân.",
+          "spokenText": "Thứ nhất, Hiệu ứng Phễu rò rỉ của truyền thừa: Võ học phương Đông truyền khẩu và phụ thuộc ngộ tính cá nhân.",
+          "startMs": 0.0,
+          "endMs": 5863.583,
+          "startFrame": 0,
+          "endFrame": 176
+        },
+        {
+          "text": "Người thầy thường giữ lại hai phần phòng thân, học trò chỉ lĩnh hội được bảy phần, gặp biến cố lại khuyết mất ba phần.",
+          "spokenText": "Người thầy thường giữ lại hai phần phòng thân, học trò chỉ lĩnh hội được bảy phần, gặp biến cố lại khuyết mất ba phần.",
+          "startMs": 6213.583,
+          "endMs": 12403.458,
+          "startFrame": 186,
+          "endFrame": 372
+        },
+        {
+          "text": "Trọn vẹn mười tám chưởng Hàng Long của Kiều Phong và Quách Tĩnh sang đời Gia Luật Tề chỉ còn mười bốn, đến Sử Hỏa Long chỉ còn mười hai;",
+          "spokenText": "Trọn vẹn mười tám chưởng Hàng Long của Kiều Phong và Quách Tĩnh sang đời Gia Luật Tề chỉ còn mười bốn, đến Sử Hỏa Long chỉ còn mười hai;",
+          "startMs": 12753.458,
+          "endMs": 20227.229,
+          "startFrame": 383,
+          "endFrame": 607
+        },
+        {
+          "text": "từ Lục Mạch Thần Kiếm tụt xuống Nhất Dương Chỉ — mỗi thế kỷ đi qua là một tầng tinh hoa rơi rụng!",
+          "spokenText": "từ Lục Mạch Thần Kiếm tụt xuống Nhất Dương Chỉ, mỗi thế kỷ đi qua là một tầng tinh hoa rơi rụng!",
+          "startMs": 20577.229,
+          "endMs": 25163.25,
+          "startFrame": 617,
+          "endFrame": 755
+        },
+        {
+          "text": "Thứ hai — Những đại thảm họa đứt gãy văn minh:",
+          "spokenText": "Thứ hai, Những đại thảm họa đứt gãy văn minh:",
+          "startMs": 25513.25,
+          "endMs": 28139.771,
+          "startFrame": 765,
+          "endFrame": 844
+        },
+        {
+          "text": "Họa Tĩnh Khang năm 1127, đêm Tương Dương rực lửa năm 1273,",
+          "spokenText": "Họa Tĩnh Khang năm một nghìn một trăm hai mươi bảy, đêm Tương Dương rực lửa năm một nghìn hai trăm bảy mươi ba,",
+          "startMs": 28489.771,
+          "endMs": 33749.062,
+          "startFrame": 855,
+          "endFrame": 1012
+        },
+        {
+          "text": "và biến cố Giáp Thân năm 1644 đã chôn vùi cả những thế hệ đại tông sư ưu tú nhất cùng kho tàng bí kíp của họ dưới gót sắt chiến tranh.",
+          "spokenText": "và biến cố Giáp Thân năm một nghìn sáu trăm bốn mươi tư đã chôn vùi cả những thế hệ đại tông sư ưu tú nhất cùng kho tàng bí kíp của họ dưới gót sắt chiến tranh.",
+          "startMs": 34099.062,
+          "endMs": 42842.521,
+          "startFrame": 1023,
+          "endFrame": 1285
+        },
+        {
+          "text": "Thứ ba — Bàn tay sắt của Hoàng quyền tập trung: Càng về thời Minh – Thanh, bộ máy nhà nước trung ương càng hoàn thiện và tinh vi trong việc kiểm soát xã hội:",
+          "spokenText": "Thứ ba, Bàn tay sắt của Hoàng quyền tập trung: Càng về thời Minh, Thanh, bộ máy nhà nước trung ương càng hoàn thiện và tinh vi trong việc kiểm soát xã hội:",
+          "startMs": 43192.521,
+          "endMs": 51246.958,
+          "startFrame": 1296,
+          "endFrame": 1537
+        },
+        {
+          "text": "từ việc Chu Nguyên Chương thanh trừng công thần Minh Giáo đến Đại hội Chưởng môn giả tạo của triều Càn Long, giang hồ bị chia nhỏ, mua chuộc và thuần hóa từ bên trong.",
+          "spokenText": "từ việc Chu Nguyên Chương thanh trừng công thần Minh Giáo đến Đại hội Chưởng môn giả tạo của triều Càn Long, giang hồ bị chia nhỏ, mua chuộc và thuần hóa từ bên trong.",
+          "startMs": 51596.958,
+          "endMs": 59744.583,
+          "startFrame": 1548,
+          "endFrame": 1792
+        },
+        {
+          "text": "Và thứ tư — Sự lên ngôi tất yếu của Hỏa khí và Khoa học cận đại:",
+          "spokenText": "Và thứ tư, Sự lên ngôi tất yếu của Hỏa khí và Khoa học cận đại:",
+          "startMs": 60094.583,
+          "endMs": 63483.812,
+          "startFrame": 1803,
+          "endFrame": 1905
+        },
+        {
+          "text": "Trước Hồng Y Đại Pháo ở Ninh Viễn hay hạm đội pháo binh của Vi Tiểu Bảo ở đảo Thần Long, bốn mươi năm tu luyện chân khí trong thâm sơn cùng cốc không còn thắng nổi một viên đạn đồng trên chiến trường hiện đại!",
+          "spokenText": "Trước Hồng Y Đại Pháo ở Ninh Viễn hay hạm đội pháo binh của Vi Tiểu Bảo ở đảo Thần Long, bốn mươi năm tu luyện chân khí trong thâm sơn cùng cốc không còn thắng nổi một viên đạn đồng trên chiến trường hiện đại!",
+          "startMs": 63833.812,
+          "endMs": 74206.917,
+          "startFrame": 1915,
+          "endFrame": 2226
+        }
+      ],
+      "chapterId": "ch08"
+    },
+    {
+      "sceneId": "SC-42",
+      "isGenerated": true,
+      "eventsHash": "0bfea2b586cea9d078a6552ed3c16c8bbf77837b1f35d96bf955716c7718a239",
+      "audioFile": "audio/voiceover/SC-42.wav",
+      "durationMs": 43378.895833333336,
+      "durationFrames": 1302,
+      "syllables": 167,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          178
+        ],
+        [
+          202,
+          381
+        ],
+        [
+          391,
+          616
+        ],
+        [
+          626,
+          764
+        ],
+        [
+          788,
+          1080
+        ],
+        [
+          1091,
+          1256
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Nhưng nghĩ cho cùng, có lẽ chính sự \"suy tàn của phép màu võ học\" ấy lại là điều vĩ đại nhất trong ngòi bút của Kim Dung.",
+          "spokenText": "Nhưng nghĩ cho cùng, có lẽ chính sự suy tàn của phép màu võ học ấy lại là điều vĩ đại nhất trong ngòi bút của Kim Dung.",
+          "startMs": 0.0,
+          "endMs": 5946.062,
+          "startFrame": 0,
+          "endFrame": 178
+        },
+        {
+          "text": "Thuở ban đầu với Việt Nữ Kiếm hay Thiên Long Bát Bộ, người anh hùng giống như những vị bán thần bước ra từ huyền sử.",
+          "spokenText": "Thuở ban đầu với Việt Nữ Kiếm hay Thiên Long Bát Bộ, người anh hùng giống như những vị bán thần bước ra từ huyền sử.",
+          "startMs": 6746.062,
+          "endMs": 12691.333,
+          "startFrame": 202,
+          "endFrame": 381
+        },
+        {
+          "text": "Càng đi về cuối chặng đường 2.200 năm, lớp áo choàng siêu năng lực dần được cởi bỏ, để lộ ra những con người bằng xương bằng thịt",
+          "spokenText": "Càng đi về cuối chặng đường hai ngàn hai trăm năm, lớp áo choàng siêu năng lực dần được cởi bỏ, để lộ ra những con người bằng xương bằng thịt",
+          "startMs": 13041.333,
+          "endMs": 20520.792,
+          "startFrame": 391,
+          "endFrame": 616
+        },
+        {
+          "text": "biết đau, biết sợ, biết lầm lỡ và giằng xé như Lệnh Hồ Xung, Vi Tiểu Bảo hay Hồ Phỉ.",
+          "spokenText": "biết đau, biết sợ, biết lầm lỡ và giằng xé như Lệnh Hồ Xung, Vi Tiểu Bảo hay Hồ Phỉ.",
+          "startMs": 20870.792,
+          "endMs": 25456.229,
+          "startFrame": 626,
+          "endFrame": 764
+        },
+        {
+          "text": "Võ công có thể thất truyền theo khói lửa triều đại, đao kiếm có thể gãy vụn trước đại bác thời đại mới... nhưng tinh thần trọng nghĩa khinh sinh, lòng trắc ẩn trước kẻ yếu và khát vọng tự do",
+          "spokenText": "Võ công có thể thất truyền theo khói lửa triều đại, đao kiếm có thể gãy vụn trước đại bác thời đại mới, nhưng tinh thần trọng nghĩa khinh sinh, lòng trắc ẩn trước kẻ yếu và khát vọng tự do",
+          "startMs": 26256.229,
+          "endMs": 36010.146,
+          "startFrame": 788,
+          "endFrame": 1080
+        },
+        {
+          "text": "thứ làm nên linh hồn của hai chữ \"Kiếm Hiệp\" thì suốt hai ngàn hai trăm năm qua vẫn chưa bao giờ suy tàn!",
+          "spokenText": "thứ làm nên linh hồn của hai chữ Kiếm Hiệp thì suốt hai ngàn hai trăm năm qua vẫn chưa bao giờ suy tàn!",
+          "startMs": 36360.146,
+          "endMs": 41878.896,
+          "startFrame": 1091,
+          "endFrame": 1256
+        }
+      ],
+      "chapterId": "ch08"
+    },
+    {
+      "sceneId": "SC-43",
+      "isGenerated": true,
+      "eventsHash": "5857e1898cafa084bf979eb5280b55568a475e0a7a53055b4cb0593e3d4a0538",
+      "audioFile": "audio/voiceover/SC-43.wav",
+      "durationMs": 17702.1875,
+      "durationFrames": 532,
+      "syllables": 65,
+      "tempo": 0.94,
+      "speechIntervals": [
+        [
+          0,
+          137
+        ],
+        [
+          148,
+          306
+        ],
+        [
+          316,
+          471
+        ]
+      ],
+      "utterances": [
+        {
+          "text": "Cảm ơn bạn đã đồng hành trọn vẹn hành trình 2.200 năm vũ trụ Kim Dung ngày hôm nay.",
+          "spokenText": "Cảm ơn bạn đã đồng hành trọn vẹn hành trình hai ngàn hai trăm năm vũ trụ Kim Dung ngày hôm nay.",
+          "startMs": 0.0,
+          "endMs": 4580.208,
+          "startFrame": 0,
+          "endFrame": 137
+        },
+        {
+          "text": "Trong mười lăm bộ truyện và hàng trăm nhân vật vừa đi qua, thời đại nào để lại trong bạn nhiều tiếc nuối nhất?",
+          "spokenText": "Trong mười lăm bộ truyện và hàng trăm nhân vật vừa đi qua, thời đại nào để lại trong bạn nhiều tiếc nuối nhất?",
+          "startMs": 4930.208,
+          "endMs": 10183.75,
+          "startFrame": 148,
+          "endFrame": 306
+        },
+        {
+          "text": "Hãy để lại bình luận bên dưới, và hẹn gặp lại các bạn trong những video giải mã kiếm hiệp tiếp theo!",
+          "spokenText": "Hãy để lại bình luận bên dưới, và hẹn gặp lại các bạn trong những vi-đê-ô giải mã kiếm hiệp tiếp theo!",
+          "startMs": 10533.75,
+          "endMs": 15702.188,
+          "startFrame": 316,
+          "endFrame": 471
+        }
+      ],
+      "chapterId": "ch08"
+    }
+  ]
+}

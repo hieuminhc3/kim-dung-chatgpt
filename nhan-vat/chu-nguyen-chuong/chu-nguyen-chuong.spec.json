@@ -1,0 +1,39 @@
+{
+  "name": "Chu Ng. Chương",
+  "slug": "chu-nguyen-chuong",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E3AF95",
+    "skinShadow": "#C7947C",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#8F362E",
+    "robeShadow": "#6B241E",
+    "lapel": "#C99A48",
+    "innerCollar": "#EEE6D1",
+    "belt": "#C99A48",
+    "beltShadow": "#9E7630",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "goatee",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "scholar_hat"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "angry"
+  }
+}

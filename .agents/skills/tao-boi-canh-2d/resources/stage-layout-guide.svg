@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <!--
+    KIM DUNG 2D BACKGROUND STAGE LAYOUT TEMPLATE (1920 x 1080 px @ 1080p)
+    Synchronized with Character Rig Artboard (512 x 640 px, y_hem = 564, y_shadow = 575):
+    - Safe Title/Badge Margin: inset 96 x 64 px
+    - Host Clean Wall Zone (Group C): x = 680..1240, y = 270..753 (100% empty behind host head)
+    - Host Desk Top Rear Edge (Group C): y = 753 px (69.7% H)
+    - Standard Horizon / Wall-Floor Band (Groups A & B): y = 648..735 px (60.0%..68.0% H, median 682 px)
+    - Timeline Main Axis (Group D2): y = 736 px (68.2% H, height 14 px) + Dynasty Strip y = 751..787 px (36 px)
+    - Flat Stage Floor Zone: y = 682..1006 px (low clutter, dL <= 12%, zero sharp vertical obstacles)
+    - Default Primary Actors Standing Baseline: Y_stand = 948 px (87.8% H -> Character 512x640 top = 384 px)
+      * Left Actor Center: X = 620 px (512x640 left = 364 px, facing right)
+      * Right Actor Center: X = 1300 px (512x640 left = 1044 px, flipped scaleX(-1) facing left)
+    - Optional Foreground Rim Strip: y = 1006..1080 px (height 74 px)
+  -->
+  <rect width="1920" height="1080" fill="#F4EFE4" />
+
+  <!-- Safe Margin (96 x 64) -->
+  <rect x="96" y="64" width="1728" height="952" fill="none" stroke="#8C8275" stroke-width="1.5" stroke-dasharray="8 6" />
+
+  <!-- Horizon Band (648..735 px) -->
+  <rect x="0" y="648" width="1920" height="87" fill="#D9822B" opacity="0.14" />
+  <line x1="0" y1="682" x2="1920" y2="682" stroke="#C95B2B" stroke-width="3" />
+
+  <!-- Flat Stage Floor (682..1006 px) -->
+  <rect x="0" y="682" width="1920" height="324" fill="#7CA87C" opacity="0.12" />
+
+  <!-- Optional Foreground Rim Strip (1006..1080 px) -->
+  <rect x="0" y="1006" width="1920" height="74" fill="#5A4A3F" opacity="0.18" />
+  <line x1="0" y1="1006" x2="1920" y2="1006" stroke="#5A4A3F" stroke-width="2" stroke-dasharray="10 5" />
+
+  <!-- Host Clean Center Zone (680..1240, 270..753) -->
+  <rect x="680" y="270" width="560" height="483" fill="none" stroke="#2B7AC9" stroke-width="2" stroke-dasharray="6 6" />
+
+  <!-- Left & Right 512x640 Character Artboard Placement Boxes (Y_stand = 948 -> top = 384) -->
+  <g stroke="#B83227" stroke-width="2" fill="none">
+    <rect x="364" y="384" width="512" height="640" stroke-dasharray="6 4" />
+    <line x1="480" y1="948" x2="760" y2="948" stroke-width="4" />
+    <rect x="1044" y="384" width="512" height="640" stroke-dasharray="6 4" />
+    <line x1="1160" y1="948" x2="1440" y2="948" stroke-width="4" />
+  </g>
+</svg>

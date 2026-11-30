@@ -1,0 +1,38 @@
+{
+  "name": "Mộ Dung Phục",
+  "slug": "mo-dung-phuc",
+  "archetype": "male",
+  "palette": {
+    "skin": "#F0C6B2",
+    "skinShadow": "#D4A995",
+    "hair": "#342D2F",
+    "hairShadow": "#221D1E",
+    "robe": "#C7BEAC",
+    "robeShadow": "#A89E8B",
+    "lapel": "#6D7E91",
+    "innerCollar": "#EEE6D1",
+    "belt": "#4D5F75",
+    "beltShadow": "#384657",
+    "blush": "#DE8578"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "folding_fan",
+    "actionExpression": "angry"
+  }
+}

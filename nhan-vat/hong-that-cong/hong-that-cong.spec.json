@@ -1,0 +1,39 @@
+{
+  "name": "Hồng Thất Công",
+  "slug": "hong-that-cong",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#E6B49A",
+    "skinShadow": "#CA987F",
+    "hair": "#C8C6C2",
+    "hairShadow": "#A8A5A1",
+    "beard": "#C8C6C2",
+    "robe": "#6E5A4C",
+    "robeShadow": "#524237",
+    "lapel": "#856E5E",
+    "innerCollar": "#DDD4BE",
+    "belt": "#9C846C",
+    "beltShadow": "#7A6550",
+    "blush": "#DF8272"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "curly_short"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "rope_belt"
+  },
+  "prop": {
+    "type": "bamboo_staff",
+    "actionExpression": "happy"
+  }
+}

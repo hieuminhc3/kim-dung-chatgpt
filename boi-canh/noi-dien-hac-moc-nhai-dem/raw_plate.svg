@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" shape-rendering="geometricPrecision">
+  <defs>
+    <radialGradient id="lantern-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F48128" stop-opacity="0.58" />
+      <stop offset="60%" stop-color="#B84B2A" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#B84B2A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="throne-shadow" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#4A273B" />
+      <stop offset="100%" stop-color="#2F1829" />
+    </radialGradient>
+  </defs>
+  <!-- Nội Điện Hắc Mộc Nhai Ban Đêm (B4, 1-point perspective, Y_horizon=650, tối #2F1829, rèm tím #5E3848, sàn #543936) -->
+  <!-- Hậu cảnh tối -->
+  <rect x="0" y="0" width="1920" height="650" fill="url(#throne-shadow)" />
+
+  <!-- Sàn ván gỗ tối (Y=650..1080) -->
+  <rect x="0" y="650" width="1920" height="430" fill="#543936" stroke="#2D1B17" stroke-width="3.5" />
+  <rect x="0" y="1030" width="1920" height="50" fill="#3D2927" />
+  <!-- Thảm đỏ tím dẫn vào ngai trung tâm -->
+  <polygon points="790,650 1130,650 1280,1080 640,1080" fill="#6E2E3B" stroke="#3A281C" stroke-width="2.8" />
+  <polygon points="824,650 1096,650 1216,1080 704,1080" fill="none" stroke="#B88848" stroke-width="2.5" opacity="0.6" />
+  <!-- Khe ván gỗ hội tụ VP=(960, 500) -->
+  <g stroke="#3F2926" stroke-width="2.2" opacity="0.72">
+    <line x1="480" y1="650" x2="120" y2="1080" />
+    <line x1="630" y1="650" x2="390" y2="1080" />
+    <line x1="1290" y1="650" x2="1530" y2="1080" />
+    <line x1="1440" y1="650" x2="1800" y2="1080" />
+    <line x1="0" y1="775" x2="1920" y2="775" />
+    <line x1="0" y1="910" x2="1920" y2="910" />
+  </g>
+
+  <!-- Tường hậu phẳng & Rèm lụa tím đỏ xếp nếp -->
+  <rect x="240" y="110" width="1440" height="540" fill="#3B1E2E" stroke="#2D1B17" stroke-width="3.2" />
+  <!-- Rèm lụa tím #5E3848 & bóng #411C27 hai bên -->
+  <g id="purple-drapes">
+    <path d="M 240 110 L 660 110 L 620 650 L 240 650 Z" fill="#5E3848" stroke="#2D1B17" stroke-width="3" />
+    <path d="M 330 110 L 390 110 L 370 650 L 310 650 Z" fill="#411C27" />
+    <path d="M 480 110 L 540 110 L 520 650 L 460 650 Z" fill="#411C27" />
+    <path d="M 1260 110 L 1680 110 L 1680 650 L 1300 650 Z" fill="#5E3848" stroke="#2D1B17" stroke-width="3" />
+    <path d="M 1380 110 L 1440 110 L 1460 650 L 1400 650 Z" fill="#411C27" />
+    <path d="M 1530 110 L 1590 110 L 1610 650 L 1550 650 Z" fill="#411C27" />
+  </g>
+
+  <!-- Ngai Giáo chủ trên bệ cao hậu cảnh (X=760..1160, Y=350..650) -->
+  <g id="sect-throne">
+    <rect x="740" y="570" width="440" height="80" fill="#4A2724" stroke="#2D1B17" stroke-width="3.2" />
+    <rect x="780" y="534" width="360" height="36" fill="#5E332E" stroke="#2D1B17" stroke-width="3" />
+    <!-- Bức bình phong thêu hoa mẫu đơn đỏ sau ngai -->
+    <rect x="820" y="250" width="280" height="284" rx="8" fill="#542939" stroke="#C99D52" stroke-width="4" />
+    <circle cx="960" cy="360" r="56" fill="#8C364A" opacity="0.68" />
+    <circle cx="960" cy="360" r="28" fill="#C96A5B" opacity="0.58" />
+    <!-- Ghế ngai sơn son -->
+    <rect x="896" y="420" width="128" height="114" rx="6" fill="#6E2E26" stroke="#2D1B17" stroke-width="3.4" />
+    <rect x="884" y="492" width="152" height="42" rx="4" fill="#8C3A2B" stroke="#2D1B17" stroke-width="3.2" />
+  </g>
+
+  <!-- Tường bên 1 điểm tụ & Hàng cột gỗ tối (#5A2818) -->
+  <polygon points="0,0 240,110 240,650 0,880" fill="#321A24" stroke="#2D1B17" stroke-width="3.6" />
+  <polygon points="1920,0 1680,110 1680,650 1920,880" fill="#321A24" stroke="#2D1B17" stroke-width="3.6" />
+  <polygon points="0,0 1920,0 1680,110 240,110" fill="#2A1620" stroke="#2D1B17" stroke-width="3.4" />
+
+  <!-- 4 cột gỗ đỏ thẫm -->
+  <g fill="#5A2818" stroke="#2D1B17" stroke-width="3.6">
+    <rect x="190" y="74" width="56" height="584" />
+    <rect x="446" y="110" width="44" height="540" />
+    <rect x="1430" y="110" width="44" height="540" />
+    <rect x="1674" y="74" width="56" height="584" />
+  </g>
+
+  <!-- Đèn lồng giấy cam đỏ (#F48128 / tâm #FFE07D) treo dọc 2 hàng cột -->
+  <g id="lanterns">
+    <ellipse cx="330" cy="230" rx="180" ry="160" fill="url(#lantern-glow)" />
+    <ellipse cx="1590" cy="230" rx="180" ry="160" fill="url(#lantern-glow)" />
+    <!-- Đèn trái -->
+    <line x1="330" y1="60" x2="330" y2="165" stroke="#2D1B17" stroke-width="3.5" />
+    <ellipse cx="330" cy="224" rx="44" ry="58" fill="#F48128" stroke="#3A281C" stroke-width="3.5" />
+    <ellipse cx="330" cy="224" rx="22" ry="38" fill="#FFE07D" />
+    <rect x="308" y="162" width="44" height="12" rx="3" fill="#4A2218" stroke="#2D1B17" stroke-width="2.5" />
+    <rect x="308" y="276" width="44" height="12" rx="3" fill="#4A2218" stroke="#2D1B17" stroke-width="2.5" />
+    <line x1="330" y1="288" x2="330" y2="336" stroke="#C94232" stroke-width="4" />
+    <!-- Đèn phải -->
+    <line x1="1590" y1="60" x2="1590" y2="165" stroke="#2D1B17" stroke-width="3.5" />
+    <ellipse cx="1590" cy="224" rx="44" ry="58" fill="#F48128" stroke="#3A281C" stroke-width="3.5" />
+    <ellipse cx="1590" cy="224" rx="22" ry="38" fill="#FFE07D" />
+    <rect x="1568" y="162" width="44" height="12" rx="3" fill="#4A2218" stroke="#2D1B17" stroke-width="2.5" />
+    <rect x="1568" y="276" width="44" height="12" rx="3" fill="#4A2218" stroke="#2D1B17" stroke-width="2.5" />
+    <line x1="1590" y1="288" x2="1590" y2="336" stroke="#C94232" stroke-width="4" />
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "name": "Lính Nước Việt",
+  "slug": "linh-nuoc-viet",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E5B09A",
+    "skinShadow": "#CC9D8B",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#6b7761",
+    "robeShadow": "#476052",
+    "lapel": "#8C6E54",
+    "innerCollar": "#DDD2BC",
+    "belt": "#8F3B30",
+    "beltShadow": "#6B2A21",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "headband",
+    "accessoryColor": "#63836d",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "bamboo_staff",
+    "actionExpression": "fearful"
+  }
+}

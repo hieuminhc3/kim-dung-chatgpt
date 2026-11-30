@@ -1,0 +1,40 @@
+{
+  "name": "Đ.P. Bất Bại",
+  "slug": "dong-phuong-bat-bai",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#F2C8BC",
+    "skinShadow": "#D8AA9E",
+    "hair": "#2E2628",
+    "hairShadow": "#1D1719",
+    "hairRibbon": "#C23B4E",
+    "robe": "#8C344C",
+    "robeShadow": "#692336",
+    "lapel": "#C98E52",
+    "innerCollar": "#EDE3CE",
+    "belt": "#3D232E",
+    "beltShadow": "#29161E",
+    "blush": "#E88B8C"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "embroidery_needle",
+    "customPropSvg": "<g transform=\"rotate(28)\"><path d=\"M -2 -26 L -1.5 -140 L 0 -164 L 1.5 -140 L 2 -26 Z\" fill=\"#E8EEF4\" stroke=\"#3E1D10\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"-132\" r=\"2.4\" fill=\"#3E1D10\"/><path d=\"M 0 -132 C 26 -110, -28 -68, 18 -34 C 34 -22, 10 18, -14 48\" fill=\"none\" stroke=\"#C93630\" stroke-width=\"3.6\" stroke-linecap=\"round\"/></g>",
+    "actionExpression": "angry"
+  }
+}

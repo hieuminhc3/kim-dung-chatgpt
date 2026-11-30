@@ -1,0 +1,24 @@
+{
+  "name": "Nội Điện Hắc Mộc Nhai Ban Đêm",
+  "slug": "noi-dien-hac-moc-nhai-dem",
+  "group": "B4_night_sect_hall",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/noi-dien-hac-moc-nhai-dem/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 650,
+    "yStand": 950,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

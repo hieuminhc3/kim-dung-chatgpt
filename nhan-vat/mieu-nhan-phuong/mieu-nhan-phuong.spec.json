@@ -1,0 +1,39 @@
+{
+  "name": "Miêu Nhân Phượng",
+  "slug": "mieu-nhan-phuong",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E6B89A",
+    "skinShadow": "#C99B7E",
+    "hair": "#3D3638",
+    "hairShadow": "#282224",
+    "beard": "#3D3638",
+    "robe": "#94784B",
+    "robeShadow": "#735C38",
+    "lapel": "#AD8F5E",
+    "innerCollar": "#EAE2CE",
+    "belt": "#4D3D33",
+    "beltShadow": "#362A22",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "goatee",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "neutral"
+  }
+}

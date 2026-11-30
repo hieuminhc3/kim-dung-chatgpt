@@ -1,0 +1,251 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <!-- Soft subtle ambient cavern vignette (clamped safely above 12% luminance) -->
+    <radialGradient id="torch-wall-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2B86B" stop-opacity="0.72" />
+      <stop offset="48%" stop-color="#C9884B" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#C9884B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="stele-ambient" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#AED8D4" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#8FA9A6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#8FA9A6" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="floor-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B8B09E" />
+      <stop offset="35%" stop-color="#C6BDA9" />
+      <stop offset="100%" stop-color="#B9AF9B" />
+    </linearGradient>
+    <linearGradient id="wall-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#575350" />
+      <stop offset="55%" stop-color="#6B6660" />
+      <stop offset="100%" stop-color="#76716A" />
+    </linearGradient>
+  </defs>
+
+  <!-- 1. BACK STONE WALL (Flat parallel to camera, Y = 0..692) -->
+  <rect x="0" y="0" width="1920" height="692" fill="url(#wall-grad)" />
+  <line x1="250" y1="165" x2="1670" y2="165" stroke="#595550" stroke-width="2.0" opacity="0.55" /><line x1="310" y1="165" x2="310" y2="255" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="480" y1="165" x2="480" y2="255" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="650" y1="165" x2="650" y2="255" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1330" y1="165" x2="1330" y2="255" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1500" y1="165" x2="1500" y2="255" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="250" y1="255" x2="1670" y2="255" stroke="#595550" stroke-width="2.0" opacity="0.55" /><line x1="395" y1="255" x2="395" y2="345" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="565" y1="255" x2="565" y2="345" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1415" y1="255" x2="1415" y2="345" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1585" y1="255" x2="1585" y2="345" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="250" y1="345" x2="1670" y2="345" stroke="#595550" stroke-width="2.0" opacity="0.55" /><line x1="310" y1="345" x2="310" y2="435" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="480" y1="345" x2="480" y2="435" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="650" y1="345" x2="650" y2="435" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1330" y1="345" x2="1330" y2="435" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1500" y1="345" x2="1500" y2="435" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="250" y1="435" x2="1670" y2="435" stroke="#595550" stroke-width="2.0" opacity="0.55" /><line x1="395" y1="435" x2="395" y2="525" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="565" y1="435" x2="565" y2="525" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1415" y1="435" x2="1415" y2="525" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1585" y1="435" x2="1585" y2="525" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="250" y1="525" x2="1670" y2="525" stroke="#595550" stroke-width="2.0" opacity="0.55" /><line x1="310" y1="525" x2="310" y2="610" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="480" y1="525" x2="480" y2="610" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="650" y1="525" x2="650" y2="610" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1330" y1="525" x2="1330" y2="610" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1500" y1="525" x2="1500" y2="610" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="250" y1="610" x2="1670" y2="610" stroke="#595550" stroke-width="2.0" opacity="0.55" /><line x1="395" y1="610" x2="395" y2="692" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="565" y1="610" x2="565" y2="692" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1415" y1="610" x2="1415" y2="692" stroke="#595550" stroke-width="2.0" opacity="0.48" /><line x1="1585" y1="610" x2="1585" y2="692" stroke="#595550" stroke-width="2.0" opacity="0.48" />
+
+  <!-- Subtle recessed back alcove framing behind the stele -->
+  <path d="M 600 692 L 600 185 Q 600 72, 960 72 Q 1320 72, 1320 185 L 1320 692 Z"
+    fill="#5D5954" stroke="#3A281C" stroke-width="3.6" />
+  <path d="M 624 692 L 624 195 Q 624 98, 960 98 Q 1296 98, 1296 195 L 1296 692 Z"
+    fill="#524E4A" stroke="#3A281C" stroke-width="2.6" />
+  <!-- Mystical jade-mist ambiance inside alcove -->
+  <ellipse cx="960" cy="370" rx="340" ry="260" fill="url(#stele-ambient)" />
+
+  <!-- 2. SYMMETRICAL 1-POINT PERSPECTIVE SIDE WALLS -->
+  <!-- Left converging stone wall -->
+  <polygon points="0,0 268,125 268,692 0,940" fill="#635D57" stroke="#3A281C" stroke-width="3.8" stroke-linejoin="round" />
+  <polygon points="0,0 268,125 268,168 0,68" fill="#514C48" />
+  <!-- Warm torch wash on left wall -->
+  <polygon points="0,240 268,280 268,610 0,720" fill="#8C6D52" opacity="0.28" />
+  <!-- Side stone horizontal seams left -->
+  <line x1="0" y1="220" x2="268" y2="270" stroke="#4D4844" stroke-width="2.2" opacity="0.6" />
+  <line x1="0" y1="440" x2="268" y2="445" stroke="#4D4844" stroke-width="2.2" opacity="0.6" />
+  <line x1="0" y1="670" x2="268" y2="590" stroke="#4D4844" stroke-width="2.2" opacity="0.6" />
+
+  <!-- Right converging stone wall -->
+  <polygon points="1920,0 1652,125 1652,692 1920,940" fill="#635D57" stroke="#3A281C" stroke-width="3.8" stroke-linejoin="round" />
+  <polygon points="1920,0 1652,125 1652,168 1920,68" fill="#514C48" />
+  <!-- Warm torch wash on right wall -->
+  <polygon points="1920,240 1652,280 1652,610 1920,720" fill="#8C6D52" opacity="0.28" />
+  <!-- Side stone horizontal seams right -->
+  <line x1="1920" y1="220" x2="1652" y2="270" stroke="#4D4844" stroke-width="2.2" opacity="0.6" />
+  <line x1="1920" y1="440" x2="1652" y2="445" stroke="#4D4844" stroke-width="2.2" opacity="0.6" />
+  <line x1="1920" y1="670" x2="1652" y2="590" stroke="#4D4844" stroke-width="2.2" opacity="0.6" />
+
+  <!-- 3. ARCHED STONE CEILING & CAVERN RIBS (Top 0..150px) -->
+  <polygon points="0,0 1920,0 1652,125 268,125" fill="#4C4845" stroke="#3A281C" stroke-width="3.6" />
+  <!-- Stone lintel beam across back wall -->
+  <rect x="242" y="108" width="1436" height="36" fill="#6B655E" stroke="#3A281C" stroke-width="3.6" />
+  <rect x="242" y="132" width="1436" height="12" fill="#544F4A" />
+  <!-- Ceiling perspective ribs -->
+  <line x1="460" y1="0" x2="540" y2="108" stroke="#3A281C" stroke-width="3.2" />
+  <line x1="1460" y1="0" x2="1380" y2="108" stroke="#3A281C" stroke-width="3.2" />
+
+  <!-- 4. GRAND ANCIENT CARVED NINE YIN STONE STELE (Center X=686..1234, Y=128..692) -->
+  <g id="nine-yin-stele">
+    <!-- Stele low stone plinth flush with back wall (never intruding onto floor) -->
+    <rect x="654" y="646" width="612" height="46" rx="4" fill="#8D867B" stroke="#3A281C" stroke-width="3.8" />
+    <rect x="654" y="672" width="612" height="20" fill="#736D63" />
+
+    <!-- Main monolithic arched stone stele body -->
+    <path d="M 692 646 L 692 224 Q 692 132, 960 132 Q 1228 132, 1228 224 L 1228 646 Z"
+      fill="#8D877D" stroke="#3A281C" stroke-width="4.0" stroke-linejoin="round" />
+    <!-- 1-step cel shadow on right bevel of stele -->
+    <path d="M 1192 184 Q 1228 205, 1228 230 L 1228 646 L 1198 646 L 1198 224 Q 1198 202, 1192 184 Z"
+      fill="#757067" />
+    <!-- Inner carved tablet face -->
+    <path d="M 720 622 L 720 232 Q 720 160, 960 160 Q 1200 160, 1200 232 L 1200 622 Z"
+      fill="#7C776E" stroke="#3A281C" stroke-width="3.0" />
+    <!-- Subtle inner border frame -->
+    <path d="M 734 608 L 734 238 Q 734 176, 960 176 Q 1186 176, 1186 238 L 1186 608 Z"
+      fill="none" stroke="#9D968A" stroke-width="2.0" />
+
+    <!-- Top engraved Ancient Tai Chi / Nine Yin Lotus Crest -->
+    <circle cx="960" cy="236" r="38" fill="#6F6B64" stroke="#C5D4CC" stroke-width="2.8" opacity="0.88" />
+    <path d="M 960 198 A 38 38 0 0 1 960 274 A 19 19 0 0 1 960 236 A 19 19 0 0 0 960 198 Z"
+      fill="#A8BAB2" opacity="0.62" />
+    <circle cx="960" cy="217" r="5.5" fill="#6F6B64" />
+    <circle cx="960" cy="255" r="5.5" fill="#D5CCB0" />
+
+    <!-- Flanking cloud-scroll corner ornaments -->
+    <path d="M 852 236 Q 878 214, 906 230 M 1068 236 Q 1042 214, 1014 230"
+      fill="none" stroke="#C7BEB0" stroke-width="2.6" stroke-linecap="round" opacity="0.72" />
+
+    <!-- Central engraved vertical spine & Eight Trigrams (Bagua) tick marks -->
+    <rect x="928" y="294" width="64" height="284" rx="4" fill="#706B63" stroke="#999286" stroke-width="2.0" />
+    <g stroke="#D6CEB2" stroke-width="3.0" stroke-linecap="round" opacity="0.82">
+      <!-- Stylized trigram bar sets along central pillar -->
+      <line x1="944" y1="320" x2="976" y2="320" />
+      <line x1="944" y1="331" x2="957" y2="331" /><line x1="963" y1="331" x2="976" y2="331" />
+      <line x1="944" y1="342" x2="976" y2="342" />
+
+      <line x1="944" y1="382" x2="957" y2="382" /><line x1="963" y1="382" x2="976" y2="382" />
+      <line x1="944" y1="393" x2="976" y2="393" />
+      <line x1="944" y1="404" x2="957" y2="404" /><line x1="963" y1="404" x2="976" y2="404" />
+
+      <line x1="944" y1="444" x2="976" y2="444" />
+      <line x1="944" y1="455" x2="976" y2="455" />
+      <line x1="944" y1="466" x2="957" y2="466" /><line x1="963" y1="466" x2="976" y2="466" />
+
+      <line x1="944" y1="506" x2="957" y2="506" /><line x1="963" y1="506" x2="976" y2="506" />
+      <line x1="944" y1="517" x2="957" y2="517" /><line x1="963" y1="517" x2="976" y2="517" />
+      <line x1="944" y1="528" x2="976" y2="528" />
+    </g>
+
+    <!-- Ornamental ancient carved seal-script columns -->
+    <line x1="738" y1="265" x2="738" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 751 282 H 769 M 760 276 V 292 M 753 289 H 767" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 752 308 C 758 306, 766 310, 768 317 M 754 318 L 766 311 M 752 322 H 768" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 753 339 V 352 M 767 339 V 352 M 753 344 H 767 M 756 339 H 764" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 752 371 H 768 V 382 H 752 Z M 760 371 V 382" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 760 399 L 752 412 M 760 399 L 768 412 M 755 408 H 765 M 753 415 H 767" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 751 437 H 769 M 760 431 V 447 M 753 444 H 767" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 752 463 C 758 461, 766 465, 768 472 M 754 473 L 766 466 M 752 477 H 768" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 753 494 V 507 M 767 494 V 507 M 753 499 H 767 M 756 494 H 764" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 752 526 H 768 V 537 H 752 Z M 760 526 V 537" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><line x1="782" y1="265" x2="782" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 804 275 L 796 288 M 804 275 L 812 288 M 799 284 H 809 M 797 291 H 811" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 795 313 H 813 M 804 307 V 323 M 797 320 H 811" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 796 339 C 802 337, 810 341, 812 348 M 798 349 L 810 342 M 796 353 H 812" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 797 370 V 383 M 811 370 V 383 M 797 375 H 811 M 800 370 H 808" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 796 402 H 812 V 413 H 796 Z M 804 402 V 413" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 804 430 L 796 443 M 804 430 L 812 443 M 799 439 H 809 M 797 446 H 811" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 795 468 H 813 M 804 462 V 478 M 797 475 H 811" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 796 494 C 802 492, 810 496, 812 503 M 798 504 L 810 497 M 796 508 H 812" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 797 525 V 538 M 811 525 V 538 M 797 530 H 811 M 800 525 H 808" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><line x1="826" y1="265" x2="826" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 840 278 H 856 V 289 H 840 Z M 848 278 V 289" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 848 306 L 840 319 M 848 306 L 856 319 M 843 315 H 853 M 841 322 H 855" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 839 344 H 857 M 848 338 V 354 M 841 351 H 855" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 840 370 C 846 368, 854 372, 856 379 M 842 380 L 854 373 M 840 384 H 856" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 841 401 V 414 M 855 401 V 414 M 841 406 H 855 M 844 401 H 852" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 840 433 H 856 V 444 H 840 Z M 848 433 V 444" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 848 461 L 840 474 M 848 461 L 856 474 M 843 470 H 853 M 841 477 H 855" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 839 499 H 857 M 848 493 V 509 M 841 506 H 855" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 840 525 C 846 523, 854 527, 856 534 M 842 535 L 854 528 M 840 539 H 856" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><line x1="870" y1="265" x2="870" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 885 277 V 290 M 899 277 V 290 M 885 282 H 899 M 888 277 H 896" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 884 309 H 900 V 320 H 884 Z M 892 309 V 320" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 892 337 L 884 350 M 892 337 L 900 350 M 887 346 H 897 M 885 353 H 899" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 883 375 H 901 M 892 369 V 385 M 885 382 H 899" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 884 401 C 890 399, 898 403, 900 410 M 886 411 L 898 404 M 884 415 H 900" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 885 432 V 445 M 899 432 V 445 M 885 437 H 899 M 888 432 H 896" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 884 464 H 900 V 475 H 884 Z M 892 464 V 475" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 892 492 L 884 505 M 892 492 L 900 505 M 887 501 H 897 M 885 508 H 899" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 883 530 H 901 M 892 524 V 540 M 885 537 H 899" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><line x1="1006" y1="265" x2="1006" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 1020 277 C 1026 275, 1034 279, 1036 286 M 1022 287 L 1034 280 M 1020 291 H 1036" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 1021 308 V 321 M 1035 308 V 321 M 1021 313 H 1035 M 1024 308 H 1032" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 1020 340 H 1036 V 351 H 1020 Z M 1028 340 V 351" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 1028 368 L 1020 381 M 1028 368 L 1036 381 M 1023 377 H 1033 M 1021 384 H 1035" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 1019 406 H 1037 M 1028 400 V 416 M 1021 413 H 1035" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 1020 432 C 1026 430, 1034 434, 1036 441 M 1022 442 L 1034 435 M 1020 446 H 1036" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 1021 463 V 476 M 1035 463 V 476 M 1021 468 H 1035 M 1024 463 H 1032" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 1020 495 H 1036 V 506 H 1020 Z M 1028 495 V 506" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 1028 523 L 1020 536 M 1028 523 L 1036 536 M 1023 532 H 1033 M 1021 539 H 1035" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><line x1="1050" y1="265" x2="1050" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 1063 282 H 1081 M 1072 276 V 292 M 1065 289 H 1079" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 1064 308 C 1070 306, 1078 310, 1080 317 M 1066 318 L 1078 311 M 1064 322 H 1080" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 1065 339 V 352 M 1079 339 V 352 M 1065 344 H 1079 M 1068 339 H 1076" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 1064 371 H 1080 V 382 H 1064 Z M 1072 371 V 382" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 1072 399 L 1064 412 M 1072 399 L 1080 412 M 1067 408 H 1077 M 1065 415 H 1079" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 1063 437 H 1081 M 1072 431 V 447 M 1065 444 H 1079" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 1064 463 C 1070 461, 1078 465, 1080 472 M 1066 473 L 1078 466 M 1064 477 H 1080" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 1065 494 V 507 M 1079 494 V 507 M 1065 499 H 1079 M 1068 494 H 1076" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 1064 526 H 1080 V 537 H 1064 Z M 1072 526 V 537" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><line x1="1094" y1="265" x2="1094" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 1116 275 L 1108 288 M 1116 275 L 1124 288 M 1111 284 H 1121 M 1109 291 H 1123" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 1107 313 H 1125 M 1116 307 V 323 M 1109 320 H 1123" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 1108 339 C 1114 337, 1122 341, 1124 348 M 1110 349 L 1122 342 M 1108 353 H 1124" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 1109 370 V 383 M 1123 370 V 383 M 1109 375 H 1123 M 1112 370 H 1120" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 1108 402 H 1124 V 413 H 1108 Z M 1116 402 V 413" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 1116 430 L 1108 443 M 1116 430 L 1124 443 M 1111 439 H 1121 M 1109 446 H 1123" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 1107 468 H 1125 M 1116 462 V 478 M 1109 475 H 1123" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 1108 494 C 1114 492, 1122 496, 1124 503 M 1110 504 L 1122 497 M 1108 508 H 1124" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 1109 525 V 538 M 1123 525 V 538 M 1109 530 H 1123 M 1112 525 H 1120" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><line x1="1138" y1="265" x2="1138" y2="575" stroke="#6E6B64" stroke-width="1.5" opacity="0.55" /><path d="M 1152 278 H 1168 V 289 H 1152 Z M 1160 278 V 289" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 1160 306 L 1152 319 M 1160 306 L 1168 319 M 1155 315 H 1165 M 1153 322 H 1167" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 1151 344 H 1169 M 1160 338 V 354 M 1153 351 H 1167" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 1152 370 C 1158 368, 1166 372, 1168 379 M 1154 380 L 1166 373 M 1152 384 H 1168" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" /><path d="M 1153 401 V 414 M 1167 401 V 414 M 1153 406 H 1167 M 1156 401 H 1164" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.75" /><path d="M 1152 433 H 1168 V 444 H 1152 Z M 1160 433 V 444" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" /><path d="M 1160 461 L 1152 474 M 1160 461 L 1168 474 M 1155 470 H 1165 M 1153 477 H 1167" fill="none" stroke="#D1C7A8" stroke-width="2.3" stroke-linecap="round" opacity="0.72" /><path d="M 1151 499 H 1169 M 1160 493 V 509 M 1153 506 H 1167" fill="none" stroke="#C7D6CE" stroke-width="2.4" stroke-linecap="round" opacity="0.78" /><path d="M 1152 525 C 1158 523, 1166 527, 1168 534 M 1154 535 L 1166 528 M 1152 539 H 1168" fill="none" stroke="#C7D6CE" stroke-width="2.3" stroke-linecap="round" opacity="0.74" />
+
+    <!-- Subtle ancient hairline stone crack on upper-left stele corner -->
+    <path d="M 702 278 L 732 296 L 722 318 L 740 330" fill="none" stroke="#3A281C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+  </g>
+
+  <!-- 5. FLANKING MASSIVE ANCIENT STONE PILLARS (framing left & right edges, leaving X=400..1520 wide open) -->
+  <!-- Left Inner Pillar -->
+  <g id="pillar-left">
+    <rect x="242" y="136" width="96" height="556" fill="#7A736A" stroke="#3A281C" stroke-width="3.8" />
+    <rect x="308" y="136" width="30" height="556" fill="#645E57" />
+    <!-- Warm edge rim highlight from left torch -->
+    <rect x="245" y="210" width="16" height="390" fill="#B58D64" opacity="0.45" />
+    <!-- Pillar capital & base -->
+    <rect x="228" y="136" width="124" height="34" rx="3" fill="#8C8479" stroke="#3A281C" stroke-width="3.6" />
+    <rect x="226" y="648" width="128" height="44" rx="3" fill="#8C8479" stroke="#3A281C" stroke-width="3.6" />
+    <rect x="226" y="674" width="128" height="18" fill="#706960" />
+  </g>
+
+  <!-- Right Inner Pillar -->
+  <g id="pillar-right">
+    <rect x="1582" y="136" width="96" height="556" fill="#7A736A" stroke="#3A281C" stroke-width="3.8" />
+    <rect x="1582" y="136" width="30" height="556" fill="#645E57" />
+    <!-- Warm edge rim highlight from right torch -->
+    <rect x="1659" y="210" width="16" height="390" fill="#B58D64" opacity="0.45" />
+    <!-- Pillar capital & base -->
+    <rect x="1568" y="136" width="124" height="34" rx="3" fill="#8C8479" stroke="#3A281C" stroke-width="3.6" />
+    <rect x="1566" y="648" width="128" height="44" rx="3" fill="#8C8479" stroke="#3A281C" stroke-width="3.6" />
+    <rect x="1566" y="674" width="128" height="18" fill="#706960" />
+  </g>
+
+  <!-- Subtle Ancient Stone Incense Braziers flanking the stele (low & tucked near wall base so they never overlap characters) -->
+  <g id="brazier-left" transform="translate(465, 650)">
+    <ellipse cx="0" cy="40" rx="40" ry="9" fill="#59534B" opacity="0.45" />
+    <path d="M -26 6 L 26 6 L 20 34 L -20 34 Z" fill="#6F675E" stroke="#3A281C" stroke-width="3.2" stroke-linejoin="round" />
+    <rect x="-32" y="-4" width="64" height="12" rx="4" fill="#82796E" stroke="#3A281C" stroke-width="3.2" />
+    <ellipse cx="0" cy="-4" rx="22" ry="5" fill="#C78A52" opacity="0.55" />
+  </g>
+  <g id="brazier-right" transform="translate(1455, 650)">
+    <ellipse cx="0" cy="40" rx="40" ry="9" fill="#59534B" opacity="0.45" />
+    <path d="M -26 6 L 26 6 L 20 34 L -20 34 Z" fill="#6F675E" stroke="#3A281C" stroke-width="3.2" stroke-linejoin="round" />
+    <rect x="-32" y="-4" width="64" height="12" rx="4" fill="#82796E" stroke="#3A281C" stroke-width="3.2" />
+    <ellipse cx="0" cy="-4" rx="22" ry="5" fill="#C78A52" opacity="0.55" />
+  </g>
+
+  <!-- 6. MANDATORY FLAT CLEAN STONE STAGE FLOOR (Y = 692..1080, 35.9% H) -->
+  <polygon points="0,692 1920,692 1920,1080 0,1080" fill="url(#floor-grad)" />
+  <!-- Left & right side-wall cast shadows (1-step cel shading) -->
+  <polygon points="0,692 268,692 0,940" fill="#9D9482" />
+  <polygon points="1920,692 1652,692 1920,940" fill="#9D9482" />
+  <!-- Subtle ambient shadow strip along back wall base -->
+  <rect x="268" y="692" width="1384" height="22" fill="#A59C8A" opacity="0.72" />
+  <!-- Perspective stone slab seams (low-contrast, zero dark grids) -->
+  <line x1="536.1" y1="692" x2="-420" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="634.4" y1="692" x2="-100" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="720.4" y1="692" x2="180" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="800.3" y1="692" x2="440" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="880.1" y1="692" x2="700" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="960.0" y1="692" x2="960" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="1039.9" y1="692" x2="1220" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="1119.7" y1="692" x2="1480" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="1199.6" y1="692" x2="1740" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="1285.6" y1="692" x2="2020" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="1383.9" y1="692" x2="2340" y2="1080" stroke="#A19886" stroke-width="2.2" opacity="0.65" /><line x1="0" y1="748" x2="1920" y2="748" stroke="#A19886" stroke-width="2.0" opacity="0.58" /><line x1="0" y1="822" x2="1920" y2="822" stroke="#A19886" stroke-width="2.0" opacity="0.58" /><line x1="0" y1="912" x2="1920" y2="912" stroke="#A19886" stroke-width="2.0" opacity="0.58" /><line x1="0" y1="1018" x2="1920" y2="1018" stroke="#A19886" stroke-width="2.0" opacity="0.58" />
+  <!-- Crisp wall-to-floor horizon line -->
+  <line x1="268" y1="692" x2="1652" y2="692" stroke="#3A281C" stroke-width="3.8" />
+  <line x1="0" y1="940" x2="268" y2="692" stroke="#3A281C" stroke-width="3.8" />
+  <line x1="1920" y1="940" x2="1652" y2="692" stroke="#3A281C" stroke-width="3.8" />
+
+  <!-- Subtle carved circular stone meditation inlay on floor center (very low contrast so it stays calm under characters) -->
+  <ellipse cx="960" cy="872" rx="370" ry="86" fill="none" stroke="#A69C88" stroke-width="2.6" opacity="0.55" />
+  <ellipse cx="960" cy="872" rx="346" ry="76" fill="none" stroke="#ACA38F" stroke-width="1.8" opacity="0.45" />
+
+  <!-- Subtle foreground rim strip along bottom 5% edge -->
+  <rect x="0" y="1028" width="1920" height="52" fill="#A69D8B" opacity="0.65" />
+  <!-- 3 tiny flat pebbles far out at floor edges (never near actor standing positions) -->
+  <ellipse cx="145" cy="988" rx="14" ry="5" fill="#928978" stroke="#3A281C" stroke-width="2.2" />
+  <ellipse cx="176" cy="996" rx="8" ry="3.5" fill="#8A8171" stroke="#3A281C" stroke-width="2.0" />
+  <ellipse cx="1765" cy="992" rx="15" ry="5.5" fill="#928978" stroke="#3A281C" stroke-width="2.2" />
+
+  <!-- 7. PRACTICAL FLANKING WALL TORCHES (Far left X=148, Far right X=1772, Y=390) -->
+  
+  <g id="torch-left">
+    <!-- Warm localized practical light pool on stone wall -->
+    <circle cx="148" cy="372" r="185" fill="url(#torch-wall-glow)" opacity="0.72" />
+    <!-- Iron wall bracket -->
+    <path d="M 106 442 L 140 434 L 140 468 L 106 478 Z"
+      fill="#4D433E" stroke="#3A281C" stroke-width="3.4" stroke-linejoin="round" />
+    <!-- Torch handle & iron brazier cup -->
+    <path d="M 136 416 L 160 416 L 155 496 L 141 496 Z"
+      fill="#5C493C" stroke="#3A281C" stroke-width="3.4" stroke-linejoin="round" />
+    <path d="M 120 392 L 176 392 L 168 420 L 128 420 Z"
+      fill="#524946" stroke="#3A281C" stroke-width="3.6" stroke-linejoin="round" />
+    <path d="M 120 392 L 176 392 L 173 402 L 123 402 Z"
+      fill="#6B605B" stroke="#3A281C" stroke-width="2.6" stroke-linejoin="round" />
+    <!-- 3-band flat cel-shaded S-curve licking flame (#F46830 outer, #F89236 middle, #FFD45C core) -->
+    <path d="M 126 392
+             C 116 366, 134 336, 144 304
+             C 152 284, 160 276, 154 264
+             C 172 292, 182 332, 174 368
+             C 172 380, 171 388, 170 392 Z"
+      fill="#F46830" stroke="#3A281C" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 133 392
+             C 128 372, 140 346, 150 318
+             C 160 336, 168 366, 163 392 Z"
+      fill="#F89236" />
+    <path d="M 140 392
+             C 138 378, 144 362, 149 346
+             C 156 360, 158 378, 156 392 Z"
+      fill="#FFD45C" />
+  </g>
+  
+  <g id="torch-right">
+    <!-- Warm localized practical light pool on stone wall -->
+    <circle cx="1772" cy="372" r="185" fill="url(#torch-wall-glow)" opacity="0.72" />
+    <!-- Iron wall bracket -->
+    <path d="M 1814 442 L 1780 434 L 1780 468 L 1814 478 Z"
+      fill="#4D433E" stroke="#3A281C" stroke-width="3.4" stroke-linejoin="round" />
+    <!-- Torch handle & iron brazier cup -->
+    <path d="M 1760 416 L 1784 416 L 1779 496 L 1765 496 Z"
+      fill="#5C493C" stroke="#3A281C" stroke-width="3.4" stroke-linejoin="round" />
+    <path d="M 1744 392 L 1800 392 L 1792 420 L 1752 420 Z"
+      fill="#524946" stroke="#3A281C" stroke-width="3.6" stroke-linejoin="round" />
+    <path d="M 1744 392 L 1800 392 L 1797 402 L 1747 402 Z"
+      fill="#6B605B" stroke="#3A281C" stroke-width="2.6" stroke-linejoin="round" />
+    <!-- 3-band flat cel-shaded S-curve licking flame (#F46830 outer, #F89236 middle, #FFD45C core) -->
+    <path d="M 1750 392
+             C 1740 366, 1758 336, 1768 304
+             C 1776 284, 1784 276, 1778 264
+             C 1796 292, 1806 332, 1798 368
+             C 1796 380, 1795 388, 1794 392 Z"
+      fill="#F46830" stroke="#3A281C" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 1757 392
+             C 1752 372, 1764 346, 1774 318
+             C 1784 336, 1792 366, 1787 392 Z"
+      fill="#F89236" />
+    <path d="M 1764 392
+             C 1762 378, 1768 362, 1773 346
+             C 1780 360, 1782 378, 1780 392 Z"
+      fill="#FFD45C" />
+  </g>
+</svg>

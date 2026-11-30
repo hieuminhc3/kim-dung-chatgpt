@@ -1,0 +1,39 @@
+{
+  "name": "Âu Dương Phong",
+  "slug": "au-duong-phong",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E3AE94",
+    "skinShadow": "#C7937A",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#e7d9b8",
+    "robeShadow": "#a89a7b",
+    "lapel": "#695A54",
+    "innerCollar": "#E6DEC8",
+    "belt": "#784434",
+    "beltShadow": "#593024",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "wavy_mullet",
+    "frontStyle": "wavy_warrior"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "happy"
+  }
+}

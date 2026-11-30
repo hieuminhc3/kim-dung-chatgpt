@@ -1,0 +1,24 @@
+{
+  "name": "Nội Thất Nhà Gỗ Đêm Tuyết",
+  "slug": "noi-that-nha-go-dem-tuyet",
+  "group": "B1_interior_wood_snow",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/noi-that-nha-go-dem-tuyet/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 728,
+    "yStand": 950,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Triệu Mẫn",
+  "slug": "trieu-man",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F4C8B8",
+    "skinShadow": "#DFB0A0",
+    "hair": "#342A2C",
+    "hairShadow": "#231B1D",
+    "hairRibbon": "#D4A44A",
+    "robe": "#437568",
+    "robeShadow": "#2F574D",
+    "lapel": "#D4A44A",
+    "innerCollar": "#EEE6D1",
+    "belt": "#A84638",
+    "beltShadow": "#823226",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "folding_fan",
+    "actionExpression": "happy"
+  }
+}

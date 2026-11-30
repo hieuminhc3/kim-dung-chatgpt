@@ -1,0 +1,23 @@
+{
+  "name": "Thạch Thất Cổ Mộ — Bia Đá Cửu Âm Chân Kinh",
+  "slug": "co-mo-thach-that-cuu-am",
+  "group": "B3_interior_stone_chamber",
+  "mode": "illustrated_plate",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 718,
+    "yStand": 925,
+    "leftActorX": 630,
+    "rightActorX": 1290
+  },
+  "fxOverlay": {
+    "type": "embers",
+    "count": 48,
+    "seed": 1259
+  },
+  "timeVariants": []
+}

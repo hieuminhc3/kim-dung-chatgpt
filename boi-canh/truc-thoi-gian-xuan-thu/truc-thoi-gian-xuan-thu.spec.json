@@ -1,0 +1,39 @@
+{
+  "name": "Trục Thời Gian Xuân Thu – Ngũ Đại",
+  "slug": "truc-thoi-gian-xuan-thu",
+  "group": "D2_timeline_scroll",
+  "mode": "procedural_vector",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 736,
+    "yStand": 736
+  },
+  "timeline": {
+    "parchmentCenter": "#EBDDC1",
+    "parchmentCorner": "#C2B59E",
+    "axisY": 736,
+    "axisHeight": 14,
+    "dynasties": [
+      { "label": "Xuân Thu", "startX": 0, "endX": 640, "color": "#8C6D46" },
+      { "label": "Hán – Đường", "startX": 648, "endX": 1440, "color": "#6E7F6E" },
+      { "label": "Ngũ Đại", "startX": 1448, "endX": 1920, "color": "#7A6855" }
+    ],
+    "bookSpans": [
+      { "title": "Việt Nữ Kiếm", "startX": 140, "endX": 540, "color": "#9E4B3B" }
+    ],
+    "milestones": [
+      { "year": "494 TCN", "x": 160, "tagY": 540, "caption": "Ngô – Việt giao tranh" },
+      { "year": "473 TCN", "x": 520, "tagY": 380, "caption": "A Thanh – Cung Ngô" },
+      { "year": "~618", "x": 1040, "tagY": 500, "caption": "Hán – Đường: Kinh mạch" },
+      { "year": "907", "x": 1680, "tagY": 540, "caption": "Ngũ Đại Thập Quốc" }
+    ]
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

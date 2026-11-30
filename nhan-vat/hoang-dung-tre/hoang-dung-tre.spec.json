@@ -1,0 +1,39 @@
+{
+  "name": "Hoàng Dung (Trẻ)",
+  "slug": "hoang-dung-tre",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F4C8B8",
+    "skinShadow": "#DFB0A0",
+    "hair": "#342A2C",
+    "hairShadow": "#231B1D",
+    "hairRibbon": "#D4A44A",
+    "robe": "#518688",
+    "robeShadow": "#3B6668",
+    "lapel": "#EDE5D0",
+    "innerCollar": "#DFB0A0",
+    "belt": "#D4A44A",
+    "beltShadow": "#A87E32",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "twin_buns",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "bamboo_staff",
+    "actionExpression": "happy"
+  }
+}

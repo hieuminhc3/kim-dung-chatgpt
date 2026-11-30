@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="sky-desert" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9D0D4" />
+      <stop offset="100%" stop-color="#F0DEC2" />
+    </linearGradient>
+    <linearGradient id="sand-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6BB7C" />
+      <stop offset="100%" stop-color="#F8D091" />
+    </linearGradient>
+  </defs>
+  <!-- Thành Cổ Sa Mạc Tây Vực — Mê Cung Cao Xương (A5, Y_horizon=725, cát #F8D091/#E6BB7C, thành đất #F7B46D) -->
+  <rect width="1920" height="725" fill="url(#sky-desert)" />
+
+  <!-- Cồn cát xa -->
+  <path d="M 0 560 Q 340 460, 740 535 Q 1180 615, 1620 495 Q 1800 450, 1920 490 L 1920 725 L 0 725 Z" fill="#DEC497" />
+  <path d="M 0 600 Q 420 530, 920 595 Q 1420 655, 1920 560 L 1920 725 L 0 725 Z" fill="#D4B582" />
+
+  <!-- Thành đất nung Cao Xương cổ ở hậu cảnh (X=420..1500, Y=350..725) -->
+  <g id="gaochang-ruins">
+    <!-- Tường thành chính bị phong hóa -->
+    <path d="M 410 725 L 430 470 L 660 470 L 675 430 L 820 430 L 840 470 L 1080 470 L 1100 420 L 1250 420 L 1270 470 L 1490 470 L 1510 725 Z"
+          fill="#E5A25D" stroke="#3A281C" stroke-width="3.4" stroke-linejoin="round" />
+    <!-- Bóng cel 1 cấp sườn tường -->
+    <polygon points="1240,420 1250,420 1270,470 1490,470 1510,725 1380,725 1360,470" fill="#C48345" />
+    <!-- Tháp canh đổ bên trái & phải -->
+    <polygon points="480,470 500,340 610,360 620,470" fill="#E5A25D" stroke="#3A281C" stroke-width="3.2" stroke-linejoin="round" />
+    <polygon points="1290,470 1310,330 1420,330 1440,470" fill="#E5A25D" stroke="#3A281C" stroke-width="3.2" stroke-linejoin="round" />
+    <polygon points="1380,330 1420,330 1440,470 1390,470" fill="#C48345" />
+    <!-- Cổng vòm dẫn vào mê cung Cao Xương -->
+    <path d="M 885 725 L 885 570 Q 885 504, 960 504 Q 1035 504, 1035 570 L 1035 725 Z"
+          fill="#3E2A1E" stroke="#3A281C" stroke-width="3.8" />
+    <path d="M 905 725 L 905 576 Q 905 524, 960 524 Q 1015 524, 1015 576 L 1015 725 Z" fill="#2A1D15" />
+    <!-- Đường vân gạch đất nung -->
+    <g stroke="#B8783D" stroke-width="2" opacity="0.65">
+      <line x1="440" y1="540" x2="870" y2="540" />
+      <line x1="1050" y1="540" x2="1480" y2="540" />
+      <line x1="430" y1="620" x2="870" y2="620" />
+      <line x1="1050" y1="620" x2="1495" y2="620" />
+    </g>
+  </g>
+
+  <!-- Cồn cát hai bên tiền cảnh -->
+  <path d="M 0 650 Q 170 675, 310 725 L 0 725 Z" fill="#E6BB7C" stroke="#3A281C" stroke-width="2.8" />
+  <path d="M 1920 650 Q 1750 675, 1610 725 L 1920 725 Z" fill="#E6BB7C" stroke="#3A281C" stroke-width="2.8" />
+
+  <!-- Bãi cát phẳng sân khấu (Y=725..1080) -->
+  <rect x="0" y="725" width="1920" height="355" fill="url(#sand-floor)" stroke="#3A281C" stroke-width="3.2" />
+  <rect x="0" y="1032" width="1920" height="48" fill="#D4A66A" />
+  <g stroke="#B88E54" stroke-width="2.2" stroke-linecap="round">
+    <line x1="160" y1="805" x2="480" y2="805" />
+    <line x1="1380" y1="825" x2="1740" y2="825" />
+    <line x1="520" y1="935" x2="1080" y2="935" />
+  </g>
+  <ellipse cx="260" cy="965" rx="14" ry="7" fill="#A6825A" stroke="#3A281C" stroke-width="2" />
+  <ellipse cx="1640" cy="920" rx="12" ry="6" fill="#A6825A" stroke="#3A281C" stroke-width="2" />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="620" viewBox="0 0 220 620" shape-rendering="geometricPrecision">
+  <!-- Đồ Long Đao dựng dọc (SC-18) -->
+  <!-- Hào quang đen vàng nhẹ -->
+  <ellipse cx="110" cy="240" rx="54" ry="185" fill="#B86B35" opacity="0.18" />
+
+  <!-- Lưỡi đao Huyền Thiết bản rộng cong mũi -->
+  <path d="M 96 420 L 92 140 Q 92 78, 134 26 Q 144 96, 136 168 L 128 420 Z"
+        fill="#4A4E59" stroke="#3E1D10" stroke-width="4.5" stroke-linejoin="round" />
+  <!-- Sống đao cel highlight -->
+  <path d="M 100 416 L 96 144 Q 98 92, 130 38 L 114 148 L 112 416 Z" fill="#6D7382" />
+  <!-- Mép lưỡi sắc cel sáng -->
+  <path d="M 134 26 Q 144 96, 136 168 L 128 420 L 120 420 L 127 166 Q 134 102, 130 42 Z" fill="#AEB6C2" />
+  <!-- Khắc rãnh huyết tào & văn long -->
+  <line x1="108" y1="150" x2="108" y2="392" stroke="#2D3038" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Đốc hộ thủ đầu rồng vàng đồng -->
+  <path d="M 64 414 L 158 414 L 148 442 L 74 442 Z" fill="#C99D52" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+  <circle cx="111" cy="428" r="9" fill="#9E3B2E" stroke="#3E1D10" stroke-width="2.5" />
+
+  <!-- Tay cầm quấn dây đỏ sẫm -->
+  <rect x="97" y="442" width="28" height="122" rx="6" fill="#7C2E24" stroke="#3E1D10" stroke-width="4" />
+  <g stroke="#3E1D10" stroke-width="2.6">
+    <line x1="97" y1="464" x2="125" y2="474" />
+    <line x1="97" y1="486" x2="125" y2="496" />
+    <line x1="97" y1="508" x2="125" y2="518" />
+    <line x1="97" y1="530" x2="125" y2="540" />
+  </g>
+  <!-- Chuôi tròn -->
+  <circle cx="111" cy="576" r="18" fill="#C99D52" stroke="#3E1D10" stroke-width="4" />
+  <circle cx="111" cy="576" r="7" fill="#5D3D28" />
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  
+      <ellipse cx="258" cy="311" rx="16.6" ry="18.6" fill="#F9F7F1" stroke="#3E1D10" stroke-width="4.0"/>
+      <ellipse cx="260" cy="312" rx="6.0" ry="7.2" fill="#2B1412"/>
+      <ellipse cx="332" cy="313" rx="13.6" ry="17.0" fill="#F9F7F1" stroke="#3E1D10" stroke-width="3.8"/>
+      <ellipse cx="331" cy="314" rx="5.2" ry="6.4" fill="#2B1412"/>
+      <path d="M 243 328 C 253 324, 265 324, 273 328" fill="none" stroke="#4D2719" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M 319 329 C 327 326, 337 326, 344 329" fill="none" stroke="#4D2719" stroke-width="2.4" stroke-linecap="round"/>
+    
+</svg>

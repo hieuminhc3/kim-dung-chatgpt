@@ -1,0 +1,38 @@
+{
+  "name": "Địch Vân",
+  "slug": "dich-van",
+  "archetype": "youth",
+  "palette": {
+    "skin": "#ECC0A6",
+    "skinShadow": "#CFA087",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#6D767E",
+    "robeShadow": "#50585E",
+    "lapel": "#DDD4BE",
+    "innerCollar": "#CFA087",
+    "belt": "#4A3F37",
+    "beltShadow": "#332B25",
+    "blush": "#DF8274"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "wavy_mullet",
+    "frontStyle": "wavy_warrior"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "rope_belt"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "sad"
+  }
+}

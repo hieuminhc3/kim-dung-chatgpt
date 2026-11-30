@@ -1,0 +1,25 @@
+{
+  "name": "Nền Tối Trưng Bày Bảo Khí & Tuyệt Kỹ",
+  "slug": "nen-toi-trung-bay-bao-khi",
+  "group": "E1_dark_studio",
+  "mode": "procedural_vector",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 720,
+    "yStand": 948,
+    "leftActorX": 560,
+    "rightActorX": 1360
+  },
+  "studio": {
+    "leftGlow": "#B86B35",
+    "rightGlow": "#6D8FB5"
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

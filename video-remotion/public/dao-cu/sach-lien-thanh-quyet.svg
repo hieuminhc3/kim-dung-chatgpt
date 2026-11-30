@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="310" viewBox="0 0 240 310" shape-rendering="geometricPrecision">
+  <!-- Sách Liên Thành Quyết (Bìa cũ rách góc — SC-29) -->
+  <rect x="34" y="34" width="176" height="248" rx="6" fill="#2B1B11" opacity="0.25" />
+  <rect x="26" y="24" width="176" height="248" rx="6" fill="#7D6854" stroke="#3E1D10" stroke-width="4" />
+  <rect x="174" y="26" width="26" height="244" rx="4" fill="#5E4D3D" />
+  <!-- Chỉ khâu gáy sách -->
+  <g stroke="#EBDDC1" stroke-width="2.2">
+    <line x1="40" y1="24" x2="40" y2="272" />
+    <line x1="26" y1="74" x2="40" y2="74" />
+    <line x1="26" y1="128" x2="40" y2="128" />
+    <line x1="26" y1="182" x2="40" y2="182" />
+    <line x1="26" y1="234" x2="40" y2="234" />
+  </g>
+  <!-- Khung nhãn giấy ngà -->
+  <rect x="62" y="50" width="98" height="178" rx="4" fill="#EBDDC1" stroke="#3E1D10" stroke-width="2.8" />
+  <text x="111" y="96" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="18" fill="#2D1E14">LIÊN</text>
+  <text x="111" y="124" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="18" fill="#2D1E14">THÀNH</text>
+  <text x="111" y="152" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="18" fill="#8C3A2B">QUYẾT</text>
+  <line x1="78" y1="174" x2="144" y2="174" stroke="#9E4B3B" stroke-width="2" />
+  <text x="111" y="198" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="12" fill="#5D3D28">Đường Thi Kiếm</text>
+</svg>

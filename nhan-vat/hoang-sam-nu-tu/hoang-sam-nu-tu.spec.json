@@ -1,0 +1,39 @@
+{
+  "name": "Hoàng Sam Nữ Tử",
+  "slug": "hoang-sam-nu-tu",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F5CBB9",
+    "skinShadow": "#DFB2A0",
+    "hair": "#32282A",
+    "hairShadow": "#21191B",
+    "hairRibbon": "#D4AE58",
+    "robe": "#D8B65E",
+    "robeShadow": "#B59342",
+    "lapel": "#F2EAD6",
+    "innerCollar": "#DFB2A0",
+    "belt": "#A68436",
+    "beltShadow": "#826524",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

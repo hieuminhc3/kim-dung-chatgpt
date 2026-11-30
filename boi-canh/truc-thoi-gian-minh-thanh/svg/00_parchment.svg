@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" shape-rendering="geometricPrecision">
+  <defs>
+    <radialGradient id="parchment-vig" cx="50%" cy="48%" r="74%">
+      <stop offset="0%" stop-color="#EBDDC1" />
+      <stop offset="68%" stop-color="#E1D3B8" />
+      <stop offset="100%" stop-color="#C2B59E" />
+    </radialGradient>
+    <linearGradient id="ink-mtn-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFD2B8" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#EBDDC1" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ink-mtn-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D5C7AD" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#DFD2B8" stop-opacity="0.1" />
+    </linearGradient></defs>
+  <rect width="1920" height="1080" fill="url(#parchment-vig)" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g id="hair_back"><g transform="translate(270, 277) scale(0.88, 0.97) translate(-269.5, -279)">
+        <path d="M 166 310 C 142 355, 132 415, 126 478 C 134 484, 146 482, 152 472 C 156 420, 166 365, 184 325 Z"
+              fill="#393234" stroke="#3E1D10" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M 148 355 L 166 365 M 140 390 L 158 400 M 134 425 L 152 435" stroke="#221614" stroke-width="3" stroke-linecap="round"/>
+      </g></g>
+</svg>

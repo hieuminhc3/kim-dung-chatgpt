@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="440" viewBox="0 0 260 440" shape-rendering="geometricPrecision">
+  <!-- Cờ Phái Minh Giáo (SC-23, SC-42) -->
+  <rect x="44" y="42" width="12" height="384" rx="5" fill="#5D3B25" stroke="#3E1D10" stroke-width="3.8" />
+  <polygon points="50,12 62,46 38,46" fill="#C99D52" stroke="#3E1D10" stroke-width="3.2" stroke-linejoin="round" />
+  <line x1="56" y1="62" x2="224" y2="62" stroke="#5D3B25" stroke-width="8" stroke-linecap="round" />
+  <path d="M 68 64 L 214 64 L 214 316 L 141 286 L 68 316 Z" fill="#9E3B2E" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 190 66 L 212 66 L 212 314 L 190 305 Z" fill="#7A2B21" />
+  <path d="M 80 76 L 202 76 L 202 296 L 141 271 L 80 296 Z" fill="none" stroke="#F89236" stroke-width="3.5" />
+  <!-- Thánh Hỏa Lệnh -->
+  <g transform="translate(141, 148)">
+    <path d="M 0 -36 Q 24 -8, 18 18 Q 10 34, 0 34 Q -12 34, -18 18 Q -24 -8, 0 -36 Z"
+          fill="#F89236" stroke="#3E1D10" stroke-width="3.5" stroke-linejoin="round" />
+    <path d="M 0 -16 Q 12 4, 8 18 Q 4 26, 0 26 Q -4 26, -8 18 Q -12 4, 0 -16 Z"
+          fill="#FFD45C" />
+  </g>
+  <text x="141" y="218" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" font-size="20" fill="#F7E8BE">MINH GIÁO</text>
+  <text x="141" y="244" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="13" fill="#FFD45C">THÁNH HỎA</text>
+</svg>

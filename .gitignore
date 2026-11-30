@@ -1,0 +1,19 @@
+# macOS / OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Remotion build & render outputs
+video-remotion/out/
+video-remotion/cache_tts/
+video-remotion/.remotion/
+
+# Python / env / logs
+.venv/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*

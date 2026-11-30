@@ -1,0 +1,38 @@
+{
+  "name": "Đoàn Dự",
+  "slug": "doan-du",
+  "archetype": "youth",
+  "palette": {
+    "skin": "#F4CBB8",
+    "skinShadow": "#DCB09D",
+    "hair": "#342C2E",
+    "hairShadow": "#221C1E",
+    "robe": "#6D8BA6",
+    "robeShadow": "#516D87",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#E2D9C5",
+    "belt": "#C4A056",
+    "beltShadow": "#9E7E3E",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "folding_fan",
+    "actionExpression": "happy"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g id="hand_front_grip" transform="translate(390, 456) rotate(28)">
+    <rect x="-20" y="-19" width="40" height="38" rx="18"
+          fill="#F4C9B8" stroke="#3E1D10" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M -16 6 C -8 16, 8 16, 16 6 C 14 15, 6 17, 0 17 C -8 17, -14 14, -16 6 Z" fill="#DFB0A0"/>
+    <path d="M -6 -9 C 4 -10, 12 -5, 10 2" fill="none" stroke="#4D2719" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "name": "Cửu Nạn Sư Thái",
+  "slug": "cuu-nan-su-thai",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F5CBB9",
+    "skinShadow": "#DFB2A0",
+    "hair": "#32282A",
+    "hairShadow": "#21191B",
+    "hairRibbon": "#778392",
+    "robe": "#778392",
+    "robeShadow": "#535c6c",
+    "lapel": "#dddcd3",
+    "innerCollar": "#DFB2A0",
+    "belt": "#5b6879",
+    "beltShadow": "#414c5d",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "sad"
+  }
+}
