@@ -322,6 +322,15 @@ export const ParallaxStage: React.FC<ParallaxStageProps> = ({
   const fxForegroundShiftX = panX * 1.25 + shakeX + fxDriftX;
   const fxForegroundShiftY = panY * 1.25 + shakeY + fxDriftY;
 
+  const hasBaseTransform =
+    Math.abs(panX + shakeX) > 0.01 ||
+    Math.abs(panY + shakeY) > 0.01 ||
+    Math.abs(effectiveZoom - 1) > 0.0005;
+  const hasFxTransform =
+    Math.abs(fxForegroundShiftX) > 0.01 ||
+    Math.abs(fxForegroundShiftY) > 0.01 ||
+    Math.abs(effectiveZoom - 1) > 0.0005;
+
   return (
     <AbsoluteFill
       style={{
@@ -333,8 +342,10 @@ export const ParallaxStage: React.FC<ParallaxStageProps> = ({
       {/* Layer 1: Base Plate + Stage Actors */}
       <AbsoluteFill
         style={{
-          transformOrigin,
-          transform: `translate(${(panX + shakeX).toFixed(2)}px, ${(panY + shakeY).toFixed(2)}px) scale(${effectiveZoom.toFixed(4)})`,
+          transformOrigin: hasBaseTransform ? transformOrigin : undefined,
+          transform: hasBaseTransform
+            ? `translate(${(panX + shakeX).toFixed(2)}px, ${(panY + shakeY).toFixed(2)}px) scale(${effectiveZoom.toFixed(4)})`
+            : undefined,
         }}
       >
         <Img
@@ -356,8 +367,10 @@ export const ParallaxStage: React.FC<ParallaxStageProps> = ({
       {/* Layer 2: Separated VFX Lighting + Deterministic Particles (1.25x parallax) */}
       <AbsoluteFill
         style={{
-          transformOrigin,
-          transform: `translate(${fxForegroundShiftX.toFixed(2)}px, ${fxForegroundShiftY.toFixed(2)}px) scale(${effectiveZoom.toFixed(4)})`,
+          transformOrigin: hasFxTransform ? transformOrigin : undefined,
+          transform: hasFxTransform
+            ? `translate(${fxForegroundShiftX.toFixed(2)}px, ${fxForegroundShiftY.toFixed(2)}px) scale(${effectiveZoom.toFixed(4)})`
+            : undefined,
           pointerEvents: 'none',
         }}
       >

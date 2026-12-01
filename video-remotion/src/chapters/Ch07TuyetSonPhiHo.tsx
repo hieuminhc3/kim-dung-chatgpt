@@ -12,6 +12,8 @@ import { TuyetSonDuel, type DuelBeat } from './TuyetSonDuel';
 import { cueFrame } from '../config/sceneCues';
 import { SCENE_DURATIONS, VIDEO_FPS } from '../config/timings';
 import {
+  ContourQiAura,
+  CrownTitleBadge,
   FloatingPortraitBadge,
   GhostTrailLayer,
   ImpactFrameFlash,
@@ -91,19 +93,30 @@ const Scene36BookAndSword: React.FC = () => {
           zoom={formation ? 1.018 + strikeZoom(shotAge, 0.046) : age >= -26 && age < 52 ? 1.19 : 1.045}
           transformOrigin="924px 706px"
           ambientOverlay={<AbsoluteFill style={{ background: 'linear-gradient(0deg, #22192341, transparent 48%)' }} />}>
-          <CharacterRig slug="tran-gia-lac" x={565 + move.step - 125 * stepBack} yStand={943 + move.rise} scale={1.06}
-            expression={frame >= volley ? 'surprised' : age < -8 ? 'neutral' : 'angry'} action="idle"
-            handPose="palm" handGesture={formation ? { x: 24, y: -29, rotation: -28 } : move.hand} />
+          <ContourQiAura x={565 + move.step - 125 * stepBack} yStand={943 + move.rise} scale={1.06} tone="jade" variant="petal_whirl" active={!formation && age >= -24 && age <= 34} intensity={1.0} seed="sc36-tgl">
+            <CharacterRig slug="tran-gia-lac" x={565 + move.step - 125 * stepBack} yStand={943 + move.rise} scale={1.06}
+              expression={frame >= volley ? 'surprised' : age < -8 ? 'neutral' : 'angry'} action="idle"
+              handPose="palm" handGesture={formation ? { x: 24, y: -29, rotation: -28 } : move.hand} showFaceFx={false} />
+          </ContourQiAura>
+          <CrownTitleBadge
+            text="Trần Gia Lạc"
+            x={565 + move.step - 125 * stepBack}
+            y={388 + move.rise}
+            startFrame={456}
+            endFrame={formationAt}
+            tone="jade"
+            scale={0.92}
+          />
           {formation ? ranks.map(({ index, hand, ...rig }) => (
             <CharacterRig key={index} slug="linh-nha-thanh" {...rig} motionSeed={`qing-formation-${index}`}
-              expression="angry" action="idle" handPose="grip" handGesture={hand} propType="sung_kip" showProp />
+              expression="angry" action="idle" handPose="grip" handGesture={hand} propType="sung_kip" showProp showFaceFx={false} />
           )) : [0, 1, 2].map((i) => {
             const response = ramp(age - i * 5, [0, 6, 15, 28], [0, 0.84, 1, 0.39], settle);
             return <CharacterRig key={i} slug="linh-nha-thanh" motionSeed={`qing-court-${i}`}
               archetype="male" x={1040 + 218 * i + response * (85 - i * 14)}
               yStand={945 - i * 14 - response * (17 + i * 7)} scale={1.03 - 0.1 * i}
               flipX expression={response > 0.65 ? 'surprised' : 'angry'} action="idle"
-              handPose="palm" handGesture={{ x: 18 + i * 6, y: -16 - response * 47, rotation: 34 - i * 8 + 34 * response }} />;
+              handPose="palm" handGesture={{ x: 18 + i * 6, y: -16 - response * 47, rotation: 34 - i * 8 + 34 * response }} showFaceFx={false} />;
           })}
           <ActionLayer>
             <GroundSweep age={age + 1} x={690} y={948} color="#dec59c" />
@@ -217,13 +230,29 @@ const Scene37FlyingFoxPrequel: React.FC = () => {
                   propType="saber_dao"
                   showProp
                   showMotionFx={false}
+                  showFaceFx={false}
                 />
               );
             }}
           />
         )}
-        {!cupShot && <CharacterRig slug="ho-phi" {...stride} expression={effort ? 'angry' : 'neutral'} action="idle"
-          handPose={effort ? 'grip' : 'none'} handGesture={stride.hand} propType="saber_dao" showProp={effort} showMotionFx={false} />}
+        {!cupShot && (
+          <ContourQiAura x={stride.x} yStand={stride.yStand} scale={stride.scale} tone="gold" variant="blizzard_saber" active={age >= -24 && age <= 34} intensity={1.05} seed="sc37-hophi">
+            <CharacterRig slug="ho-phi" {...stride} expression={effort ? 'angry' : 'neutral'} action="idle"
+              handPose={effort ? 'grip' : 'none'} handGesture={stride.hand} propType="saber_dao" showProp={effort} showMotionFx={false} showFaceFx={false} />
+          </ContourQiAura>
+        )}
+        {!cupShot && frame < standUp - 18 && (
+          <CrownTitleBadge
+            text="Thiếu niên Hồ Phỉ"
+            x={stride.x}
+            y={stride.yStand - 555}
+            startFrame={20}
+            endFrame={standUp - 18}
+            tone="crimson"
+            scale={0.92}
+          />
+        )}
         <ActionLayer>
           <GroundSweep age={age - 5} x={739} y={957} color="#dcc2a3" />
           {cupShot && <ImpactBloom x={960} y={660} age={frame - cup - 28}
@@ -306,7 +335,7 @@ const Scene38HuYidaoDuel: React.FC = () => {
         plateFilter={isSunset ? 'saturate(0.76) contrast(1.09)' : 'saturate(0.86) contrast(1.07)'}
         ambientOverlay={<AbsoluteFill style={{ background: 'linear-gradient(0deg, #293b4b2e, transparent 46%)' }} />}
         particleType="snow" particleCount={51} particleIntensity={0.67}>
-        <TuyetSonDuel frame={frame} beats={beats} firstSlug="ho-nhat-dao" woundAt={woundAt} />
+        <TuyetSonDuel frame={frame} beats={beats} firstSlug="ho-nhat-dao" woundAt={woundAt} crownBadgeStart={recall + 12} crownBadgeEnd={woundAt - 10} />
         <KeywordCallout text="1753 · Hai mươi bảy năm trước" frame={frame} startFrame={recall} endFrame={recall + 95} top={160} />
       </ParallaxStage>
       )}
@@ -422,7 +451,7 @@ const Scene39FreezeFrame1780: React.FC = () => {
                 size={105} appearFrame={choice} opacity={frame >= choiceAt ? 0.55 : 0.85} />
             )}
             <Freeze frame={freezeStart} active={isFrozen}>
-              <TuyetSonDuel frame={resultFrame} beats={beats} firstSlug="ho-phi" choiceAt={choiceAt} raiseAt={raise} />
+              <TuyetSonDuel frame={resultFrame} beats={beats} firstSlug="ho-phi" choiceAt={choiceAt} raiseAt={raise} crownBadgeStart={24} crownBadgeEnd={raise - 40} />
             </Freeze>
           </ParallaxStage>
         </Freeze>

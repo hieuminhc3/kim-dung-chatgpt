@@ -19,7 +19,6 @@ const looks: Record<SceneLook, { light: string; shade: string; position: string 
 };
 
 const ambienceVolumes: Record<Ambience, number> = {
-  room: 0.15,
   bamboo: 0.22,
   ridge: 0.19,
   fire: 0.23,
@@ -77,6 +76,7 @@ const Accent: React.FC<{ sceneId: SceneId; frame: number; fps: number }> = ({ sc
 export const SceneFinish: React.FC<React.PropsWithChildren<{ sceneId: SceneId }>> = ({ sceneId, children }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const sharpenId = `wuxia-sharpen-${React.useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const duration = SCENE_DURATIONS[sceneId];
   const { look, drift = 0, ambience } = sceneDirection[sceneId];
   const palette = looks[look];
@@ -90,6 +90,7 @@ export const SceneFinish: React.FC<React.PropsWithChildren<{ sceneId: SceneId }>
     ? interpolate((frame - accent.frame) * 30 / fps, [-9, -2, 3, 17], [0, 0.022, 0.022, 0], clamp)
     : 0;
   const scale = (drift === 0 ? 1 : 1.012 + Math.abs(drift) * 0.0011 * move) + rush;
+  const isIdentityTransform = drift === 0 && rush === 0;
   const glowPan = 1.5 * Math.sin(frame / (fps * 2.7)) * Math.sign(drift);
   const cues: SfxCue[] = [];
   const windows = typeof ambience === 'string' ? [{ sound: ambience }] : ambience ?? [];
@@ -109,16 +110,41 @@ export const SceneFinish: React.FC<React.PropsWithChildren<{ sceneId: SceneId }>
   return (
     <SceneSpeechContext.Provider value={SCENE_SPEECH_INTERVALS[sceneId]}>
       <AbsoluteFill style={{ overflow: 'hidden', backgroundColor: sceneBackground, isolation: 'isolate' }}>
+        {/* sRGB alpha-preserving unsharp mask to keep 2D cel-shaded ink outlines razor sharp */}
+        <svg
+          width={0}
+          height={0}
+          style={{ position: 'absolute', pointerEvents: 'none' }}
+          aria-hidden
+        >
+          <defs>
+            <filter
+              id={sharpenId}
+              colorInterpolationFilters="sRGB"
+              x="0%"
+              y="0%"
+              width="100%"
+              height="100%"
+            >
+              <feConvolveMatrix
+                order="3"
+                kernelMatrix="0 -0.22 0 -0.22 1.88 -0.22 0 -0.22 0"
+                preserveAlpha="true"
+              />
+            </filter>
+          </defs>
+        </svg>
         <AbsoluteFill style={{
-          translate: `${panX}px ${panY}px`,
-          scale: scale.toFixed(4),
+          translate: isIdentityTransform ? undefined : `${panX.toFixed(2)}px ${panY.toFixed(2)}px`,
+          scale: isIdentityTransform ? undefined : scale.toFixed(4),
           transformOrigin: accent?.style === 'rush' ? `${accent.x}px ${accent.y}px` : undefined,
+          filter: `url(#${sharpenId}) contrast(1.035) saturate(1.025)`,
         }}>
           {children}
         </AbsoluteFill>
         <AbsoluteFill style={{
           ...overlay,
-          background: `radial-gradient(ellipse at ${palette.position}, ${palette.light}, transparent 64%), radial-gradient(ellipse at ${50 + glowPan}% 51%, transparent 48%, ${palette.shade} 100%)`,
+          background: `radial-gradient(ellipse at ${palette.position}, ${palette.light}, transparent 62%), radial-gradient(ellipse at ${50 + glowPan}% 51%, transparent 52%, ${palette.shade} 100%)`,
         }} />
         <Accent sceneId={sceneId} frame={frame} fps={fps} />
         {cues.length > 0 && <AudioController sfxCues={cues} />}

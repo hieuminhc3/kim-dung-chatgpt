@@ -12,6 +12,8 @@ import { cueFrame } from '../config/sceneCues';
 import { SCENE_DURATIONS, SCENE_SPEECH_INTERVALS, VIDEO_FPS } from '../config/timings';
 import {
   CharacterRimGlow,
+  ContourQiAura,
+  CrownTitleBadge,
   FloatingPortraitBadge,
   ImpactFrameFlash,
   InkBrushIntroCard,
@@ -145,15 +147,42 @@ const Scene10QiMastery: React.FC = () => {
         particleType="mist" particleCount={12} particleIntensity={0.17}
         ambientOverlay={<AbsoluteFill style={{ background: 'linear-gradient(93deg, transparent 27%, #211b2c38 51%, #211b2c93 100%)' }} />}
         {...palmShake(age)}>
-        <CharacterRimGlow x={656} y={932} ringAt={technique.at} color={glowColor} active={showing}>
-          {showing ? (
-            <QiAction age={age} slug={technique.slug} archetype={technique.archetype} mode={technique.mode}
-              hasBeard={technique.archetype === 'monk'} x={656} yStand={932} scale={1.15} />
-          ) : (
-            <CharacterRig slug={technique.slug} archetype={technique.archetype} hasBeard={technique.archetype === 'monk'}
-              x={656} yStand={932} scale={1.15} action="idle" expression="neutral" showMotionFx={false} />
-          )}
-        </CharacterRimGlow>
+        <ContourQiAura
+          x={656}
+          yStand={932}
+          scale={1.15}
+          active={showing}
+          tone={technique.mode === 'wall' ? 'jade' : 'ice'}
+          variant={technique.mode === 'wall' ? 'zen_lotus' : 'six_meridians'}
+          intensity={1.12}
+          seed={`sc10-${technique.slug}-${technique.mode}`}
+        >
+          <CharacterRimGlow x={656} y={932} ringAt={technique.at} color={glowColor} active={showing}>
+            {showing ? (
+              <QiAction age={age} slug={technique.slug} archetype={technique.archetype} mode={technique.mode}
+                hasBeard={technique.archetype === 'monk'} x={656} yStand={932} scale={1.15} />
+            ) : (
+              <CharacterRig slug={technique.slug} archetype={technique.archetype} hasBeard={technique.archetype === 'monk'}
+                x={656} yStand={932} scale={1.15} action="idle" expression="neutral" showMotionFx={false} showFaceFx={false} />
+            )}
+          </CharacterRimGlow>
+        </ContourQiAura>
+        <CrownTitleBadge
+          text="Đoàn Dự"
+          x={656}
+          y={392}
+          startFrame={techniques[0].start}
+          endFrame={sixAt - 6}
+          tone="navy"
+        />
+        <CrownTitleBadge
+          text="Vô Danh Thần Tăng"
+          x={656}
+          y={392}
+          startFrame={techniques[2].start}
+          endFrame={wallAt - 6}
+          tone="jade"
+        />
       </ParallaxStage>
 
       <InkBrushIntroCard
@@ -252,13 +281,15 @@ const Scene11ShaolinBrothers: React.FC = () => {
         particleCount={24}
       >
         {inPalm ? (
-          <HangLongPalm age={palmAge} x={675} yStand={917} scale={1.13} />
+          <ContourQiAura x={675} yStand={917} scale={1.13} active tone="gold" variant="dragon_flame" intensity={1.18} seed="sc11-hanglong">
+            <HangLongPalm age={palmAge} x={675} yStand={917} scale={1.13} />
+          </ContourQiAura>
         ) : (
           <>
-            <CharacterRig slug="doan-du" archetype="youth" x={390} yStand={950} scale={1.0} expression="happy" action="idle" />
+            <CharacterRig slug="doan-du" archetype="youth" x={390} yStand={950} scale={1.0} expression="happy" action="idle" showFaceFx={false} />
             <CharacterRig slug="kieu-phong" x={650} yStand={950} scale={1.08}
-              expression="neutral" action="talk" talking={talking} handPose="none" />
-            <CharacterRig slug="hu-truc" archetype="monk" x={920} yStand={950} scale={1.02} expression="neutral" action="idle" />
+              expression="neutral" action="talk" talking={talking} handPose="none" showFaceFx={false} />
+            <CharacterRig slug="hu-truc" archetype="monk" x={920} yStand={950} scale={1.02} expression="neutral" action="idle" showFaceFx={false} />
 
             <RoleSpeechTag
               badge="ĐẠI CA"
@@ -266,7 +297,7 @@ const Scene11ShaolinBrothers: React.FC = () => {
               x={650}
               y={455}
               startFrame={cueFrame('SC-11', 'Tiêu Phong', 68)}
-              endFrame={brothersHideAt}
+              endFrame={208}
             />
             <RoleSpeechTag
               badge="TAM ĐỆ"
@@ -274,7 +305,7 @@ const Scene11ShaolinBrothers: React.FC = () => {
               x={390}
               y={485}
               startFrame={cueFrame('SC-11', 'Đoàn Dự', 125)}
-              endFrame={brothersHideAt}
+              endFrame={208}
             />
             <RoleSpeechTag
               badge="NHỊ ĐỆ"
@@ -282,8 +313,12 @@ const Scene11ShaolinBrothers: React.FC = () => {
               x={920}
               y={485}
               startFrame={cueFrame('SC-11', 'Hư Trúc', 142)}
-              endFrame={brothersHideAt}
+              endFrame={208}
             />
+
+            <CrownTitleBadge text="Đoàn Dự" x={390} y={465} startFrame={210} endFrame={brothersHideAt} tone="navy" />
+            <CrownTitleBadge text="Kiều Phong" x={650} y={435} startFrame={210} endFrame={brothersHideAt} tone="gold" />
+            <CrownTitleBadge text="Hư Trúc" x={920} y={465} startFrame={210} endFrame={brothersHideAt} tone="jade" />
           </>
         )}
       </ParallaxStage>
@@ -338,9 +373,11 @@ const Scene12YanmenPass: React.FC = () => {
           action="hold"
           propType="broken_arrow"
           showProp
+          showFaceFx={false}
         />
-        <CharacterRig slug="hu-truc" archetype="monk" x={1220} yStand={950} scale={1.02} flipX expression="fearful" action="startle" stateStartFrame={240} />
-        <CharacterRig slug="doan-du" archetype="youth" x={1440} yStand={950} scale={1.02} flipX expression="sad" action="idle" />
+        <CharacterRig slug="hu-truc" archetype="monk" x={1220} yStand={950} scale={1.02} flipX expression="fearful" action="startle" stateStartFrame={240} showFaceFx={false} />
+        <CharacterRig slug="doan-du" archetype="youth" x={1440} yStand={950} scale={1.02} flipX expression="sad" action="idle" showFaceFx={false} />
+        <CrownTitleBadge text="Kiều Phong" x={760} y={445} startFrame={28} endFrame={dur - 16} tone="crimson" />
       </ParallaxStage>
 
       <InkBrushIntroCard

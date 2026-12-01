@@ -20,6 +20,8 @@ import {
   ActionSlashKeywords,
   BalanceScaleDiagram,
   CharacterRimGlow,
+  ContourQiAura,
+  CrownTitleBadge,
   FloatingPortraitBadge,
   GhostTrailLayer,
   ImpactFrameFlash,
@@ -72,19 +74,26 @@ const Scene21WudangFounding: React.FC = () => {
         ) : (
           <>
             <SvgPropShowcase src="dao-cu/co-phai-nga-mi.svg" x={360} y={460} width={170} height={240} appearFrame={choose} />
-            <CharacterRimGlow x={960} y={950} ringAt={choose + 6} color="#F6D27A99">
-              <CharacterRig
-                slug="truong-tam-phong"
-                archetype="elder"
-                x={960}
-                yStand={950}
-                scale={1.08}
-                hasBeard
-                expression="neutral"
-                action="idle"
-                propType="slender_jade_sword"
-              />
-            </CharacterRimGlow>
+            <CharacterRig
+              slug="truong-tam-phong"
+              archetype="elder"
+              x={960}
+              yStand={950}
+              scale={1.08}
+              hasBeard
+              expression="neutral"
+              action="idle"
+              propType="slender_jade_sword"
+              showFaceFx={false}
+            />
+            <CrownTitleBadge
+              text="Trương Tam Phong"
+              x={960}
+              y={392}
+              startFrame={choose + 4}
+              endFrame={dur - 10}
+              tone="jade"
+            />
             <SvgPropShowcase src="dao-cu/co-phai-vo-dang.svg" x={1560} y={460} width={170} height={240}
               appearFrame={cueFrame('SC-21', 'lên núi Võ Đang', choose + 30)} />
           </>
@@ -156,23 +165,43 @@ const Scene22EighteenToTwelve: React.FC = () => {
       {frame < breakAt ? (
       <ParallaxStage layerMode="plate" slug="san-dai-dien-vo-dang-master" showFxLayer={false} particleType="mist" particleCount={18} particleIntensity={0.4}
         zoom={showSolar ? 1.16 + strikeZoom(solarAge, 0.108) : 1} transformOrigin="680px 670px" {...palmShake(solarAge)}>
-        <CharacterRimGlow x={580} y={950} ringAt={solarAt} color="#F6D27A99" active={showSolar || frame < 280}>
-          {showSolar ? (
-            <QiAction age={solarAge} slug="truong-vo-ky" mode="solar" x={580} yStand={950} />
-          ) : (
-            <CharacterRig
-              slug="truong-vo-ky"
-              archetype="male"
-              x={580}
-              yStand={950}
-              scale={1.08}
-              expression={frame < 280 ? 'angry' : 'neutral'}
-              action="hold"
-              handPose="palm"
-              talking={talking}
-            />
-          )}
+        <CharacterRimGlow x={580} y={950} ringAt={solarAt} color="#F6D27A99" active={showSolar}>
+          <ContourQiAura
+            x={580}
+            yStand={950}
+            scale={1.08}
+            tone="ember"
+            variant="solar_taiji"
+            active={showSolar}
+            intensity={1.25}
+            seed="sc22-tvk"
+          >
+            {showSolar ? (
+              <QiAction age={solarAge} slug="truong-vo-ky" mode="solar" x={580} yStand={950} />
+            ) : (
+              <CharacterRig
+                slug="truong-vo-ky"
+                archetype="male"
+                x={580}
+                yStand={950}
+                scale={1.08}
+                expression={frame < 280 ? 'angry' : 'neutral'}
+                action="hold"
+                handPose="palm"
+                talking={talking}
+                showFaceFx={false}
+              />
+            )}
+          </ContourQiAura>
         </CharacterRimGlow>
+        <CrownTitleBadge
+          text="Trương Vô Kỵ"
+          x={580}
+          y={405}
+          startFrame={12}
+          endFrame={breakAt - 8}
+          tone="gold"
+        />
 
         <FloatingPortraitBadge slug="su-hoa-long" name="Sử Hỏa Long" x={1260} y={380} appearFrame={loss} />
         {frame >= loss && (
@@ -210,10 +239,52 @@ const Scene22EighteenToTwelve: React.FC = () => {
             transformOrigin={frame >= authentic - 26 ? '1160px 708px' : '939px 716px'}
             plateFilter="brightness(0.93) contrast(1.08)"
             ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 53% 66%, #e7d5b224, transparent 56%), linear-gradient(0deg, #2d283934, transparent 43%)' }} />}>
-            <CharacterRig slug="chu-chi-nhuoc" {...female} x={clawX} yStand={935 + claw.rise}
-              expression={answerAge >= 5 ? 'surprised' : 'angry'} action="idle" handPose="palm" handGesture={claw.hand} />
-            {frame >= authentic - 108 && <CharacterRig slug="hoang-sam-nu-tu" {...female} x={counterX} yStand={926 + counter.rise}
-              expression="neutral" action="idle" handPose="palm" handGesture={counter.hand} flipX />}
+            <ContourQiAura
+              x={clawX}
+              yStand={935 + claw.rise}
+              scale={1.04}
+              tone="violet"
+              variant="phantom_claw"
+              active={clawAge >= -20 && clawAge <= 26}
+              intensity={1.2}
+              seed="sc22-ccn"
+            >
+              <CharacterRig slug="chu-chi-nhuoc" {...female} x={clawX} yStand={935 + claw.rise}
+                expression={answerAge >= 5 ? 'surprised' : 'angry'} action="idle" handPose="palm" handGesture={claw.hand}
+                showFaceFx={false} />
+            </ContourQiAura>
+            <CrownTitleBadge
+              text="Chu Chỉ Nhược"
+              x={clawX}
+              y={435 + claw.rise}
+              startFrame={duelAt + 6}
+              endFrame={authentic - 18}
+              tone="crimson"
+            />
+            {frame >= authentic - 108 && (
+              <ContourQiAura
+                x={counterX}
+                yStand={926 + counter.rise}
+                scale={1.04}
+                tone="jade"
+                variant="silk_ribbon"
+                active={answerAge >= -18 && answerAge <= 34}
+                intensity={1.25}
+                seed="sc22-hsnt"
+              >
+                <CharacterRig slug="hoang-sam-nu-tu" {...female} x={counterX} yStand={926 + counter.rise}
+                  expression="neutral" action="idle" handPose="palm" handGesture={counter.hand} flipX
+                  showFaceFx={false} />
+              </ContourQiAura>
+            )}
+            <CrownTitleBadge
+              text="Hoàng Sam Nữ Tử"
+              x={counterX}
+              y={426 + counter.rise}
+              startFrame={authentic - 96}
+              endFrame={dur - 12}
+              tone="jade"
+            />
             <ActionLayer>
               {clawAge >= -2 && clawAge <= 15 && <g opacity={ramp(clawAge, [-2, 2, 15], [0, 0.93, 0])}
                 transform={`translate(${clawHand.x + 12 * (clawAge + 2)} ${clawHand.y - 20}) rotate(-18)`}>
@@ -475,7 +546,7 @@ const Scene25NineSwords: React.FC = () => {
         zoom={(exampleShot ? 1.40 : close ? 1.24 : ramp(frame, [0, deflect - 20], [1.03, 1.11])) + swingZoom}
         transformOrigin={exampleShot ? '1022px 751px' : '860px 691px'}
         ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 64% 67%, transparent 20%, #27203945 100%)' }} />}>
-        {!close && <FloatingPortraitBadge slug="phong-thanh-duong" name="Phong Thanh Dương" subtitle="Truyền Độc Cô Cửu Kiếm" x={410} y={400} appearFrame={25} />}
+        {!close && <FloatingPortraitBadge slug="phong-thanh-duong" name="Phong Thanh Dương" subtitle="Truyền Độc Cô Cửu Kiếm" x={340} y={400} appearFrame={25} />}
         {frame >= 40 && (
           <PhantomSilhouettes opacity={close ? 0.32 : 0.22} tone="cyan">
             <CharacterRig
@@ -490,6 +561,7 @@ const Scene25NineSwords: React.FC = () => {
               action="hold"
               propType="slender_jade_sword"
               showProp
+              showFaceFx={false}
             />
           </PhantomSilhouettes>
         )}
@@ -519,19 +591,40 @@ const Scene25NineSwords: React.FC = () => {
                 showMotionFx={false}
                 propType="slender_jade_sword"
                 showProp
+                showFaceFx={false}
               />
             );
           }}
         />
-        <CharacterRig
-          slug="lenh-ho-xung"
-          archetype="male"
-          x={sword.x} yStand={sword.yStand} scale={sword.scale}
-          expression={close ? 'angry' : 'neutral'}
-          action="idle" handPose="grip" handGesture={sword.hand} showMotionFx={false}
-          propType="slender_jade_sword"
-          showProp
-          talking={talking}
+        <ContourQiAura
+          x={sword.x}
+          yStand={sword.yStand}
+          scale={sword.scale}
+          tone="ice"
+          variant="nine_swords"
+          active={frame >= deflect - 20 && frame <= example + 30}
+          intensity={1.2}
+          seed="sc25-lhx"
+        >
+          <CharacterRig
+            slug="lenh-ho-xung"
+            archetype="male"
+            x={sword.x} yStand={sword.yStand} scale={sword.scale}
+            expression={close ? 'angry' : 'neutral'}
+            action="idle" handPose="grip" handGesture={sword.hand} showMotionFx={false}
+            propType="slender_jade_sword"
+            showProp
+            talking={talking}
+            showFaceFx={false}
+          />
+        </ContourQiAura>
+        <CrownTitleBadge
+          text="Lệnh Hồ Xung"
+          x={sword.x}
+          y={415 + (sword.yStand - 947)}
+          startFrame={26}
+          endFrame={example - 26}
+          tone="navy"
         />
 
         <ActionLayer>
@@ -632,20 +725,40 @@ const Scene26SunflowerManual: React.FC = () => {
           const past = needlePose(frame - lag);
           return <div key={lag} style={{ position: 'absolute', inset: 0, opacity: lag === 7 ? 0.13 : 0.23, filter: 'saturate(0.65)' }}>
             <CharacterRig slug="dong-phuong-bat-bai" x={past.x} yStand={past.yStand} scale={past.scale}
-              archetype={past.archetype} flipX expression="angry" action="idle" />
+              archetype={past.archetype} flipX expression="angry" action="idle" showFaceFx={false} />
           </div>;
         })}
 
-        <CharacterRig
-          slug="dong-phuong-bat-bai"
-          archetype="angular_mature"
-          x={needle.x} yStand={needle.yStand} scale={needle.scale}
-          flipX
-          expression={sewing ? 'angry' : 'neutral'}
-          action="idle" handPose="grip" handGesture={needle.hand} showMotionFx={false}
-          propType="embroidery_needle"
-          showProp
-          talking={talking}
+        <ContourQiAura
+          x={needle.x}
+          yStand={needle.yStand}
+          scale={needle.scale}
+          tone="violet"
+          variant="crimson_threads"
+          active={(frame >= needleAt - 22 && frame <= needleAt + 28) || (frame >= speedAt - 18 && frame <= speedAt + 30)}
+          intensity={1.25}
+          seed="sc26-dpbb"
+        >
+          <CharacterRig
+            slug="dong-phuong-bat-bai"
+            archetype="angular_mature"
+            x={needle.x} yStand={needle.yStand} scale={needle.scale}
+            flipX
+            expression={sewing ? 'angry' : 'neutral'}
+            action="idle" handPose="grip" handGesture={needle.hand} showMotionFx={false}
+            propType="embroidery_needle"
+            showProp
+            talking={talking}
+            showFaceFx={false}
+          />
+        </ContourQiAura>
+        <CrownTitleBadge
+          text="Đông Phương Bất Bại"
+          x={needle.x}
+          y={402 + (needle.yStand - 940)}
+          startFrame={20}
+          endFrame={speedAt - 20}
+          tone="crimson"
         />
 
         <ActionLayer>

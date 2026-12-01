@@ -4,9 +4,10 @@ import { actionPose, GroundSweep, handPoint, ramp, weaponPoint, WeaponTrail, typ
 import { CharacterRig } from '../components/CharacterRig';
 import { ParallaxStage } from '../components/ParallaxStage';
 import { WeaponClashFX } from '../components/WeaponClashFX';
-import { ImpactBloom, strikeZoom } from '../components/CombatFX';
-import { ARCHETYPE_PIVOTS } from '../config/characterAnimations';
-import { GhostTrailLayer } from './shared';
+import { DragonPalmRelease } from '../components/DragonPalmFx';
+import { EnergyWake, ImpactBloom, strikeZoom } from '../components/CombatFX';
+import { ARCHETYPE_PIVOTS, STAGE_CHARACTER_SCALE } from '../config/characterAnimations';
+import { ContourQiAura, CrownTitleBadge, GhostTrailLayer, PhantomSilhouettes } from './shared';
 
 type Gesture = NonNullable<React.ComponentProps<typeof CharacterRig>['handGesture']>;
 type Point = { x: number; y: number };
@@ -16,58 +17,75 @@ export { ramp } from '../components/ActionChoreography';
 
 const ease = Easing.inOut(Easing.cubic);
 const settle = Easing.out(Easing.cubic);
-const guards = [
-  { x: 1090, y: 934, scale: 0.84, lag: 4, angle: -11, retreat: 80, drift: -66 },
-  { x: 1350, y: 960, scale: 0.98, lag: 11, angle: -33, retreat: 56, drift: -26 },
-  { x: 1580, y: 911, scale: 0.77, lag: 20, angle: 9, retreat: 80, drift: 44 },
+
+type WingGuard = {
+  side: -1 | 1; // -1 = left wing (no flipX), 1 = right wing (flipX)
+  wave: 1 | 2;
+  baseX: number;
+  y: number;
+  scale: number;
+  lag: number;
+  angle: number;
+  retreat: number;
+  drift: number;
+  tumble: number;
+  slumpY: number;
+};
+
+const guards: readonly WingGuard[] = [
+  // Left wing (3 guards, facing right -> flipX = false)
+  { side: -1, wave: 1, baseX: 460, y: 950, scale: 0.96, lag: 0, angle: 16, retreat: 220, drift: -150, tumble: -68, slumpY: 22 },
+  { side: -1, wave: 1, baseX: 305, y: 912, scale: 0.85, lag: 3, angle: 24, retreat: 195, drift: -120, tumble: -26, slumpY: 32 },
+  { side: -1, wave: 2, baseX: 170, y: 944, scale: 0.92, lag: 7, angle: 18, retreat: 170, drift: -90, tumble: -54, slumpY: 24 },
+  // Right wing (3 guards, facing left -> flipX = true)
+  { side: 1, wave: 1, baseX: 1380, y: 950, scale: 0.96, lag: 0, angle: -18, retreat: 220, drift: 150, tumble: 70, slumpY: 22 },
+  { side: 1, wave: 1, baseX: 1535, y: 912, scale: 0.85, lag: 3, angle: -26, retreat: 200, drift: 122, tumble: 26, slumpY: 32 },
+  { side: 1, wave: 2, baseX: 1670, y: 944, scale: 0.92, lag: 7, angle: -16, retreat: 170, drift: 90, tumble: 54, slumpY: 24 },
 ];
-export const guardDropLags = guards.map((g) => g.lag + 19);
+
+export const guardDropLags = [19, 27, 36] as const;
 export const palaceRearDropLags = [49, 63] as const;
 export const palaceTeaserEnd = 34;
 
-const palaceSwing: readonly MotionKey[] = [
-  [-44, 0, 0, 0, 0, -14],
-  [-13, -42, 18, -34, -21, -61],
-  [-6, -38, 15, -29, -26, -82],
-  [0, 87, -30, 29, -17, 57],
-  [3, 87, -30, 29, -17, 57],
-  [10, 135, -10, 48, 6, 82],
-  [19, 108, 12, 23, 12, 67],
-  [38, 98, 0, 10, -5, 32],
-  [95, 87, 0, 6, -7, -12],
-  [146, 59, 0, 0, -3, -21],
-];
-
-const palaceBambooPose = (frame: number, strike: number) => {
-  const motion = actionPose(frame - strike, palaceSwing);
-  const advance = ramp(frame, [0, 65, 132, 283, 335], [-59, -59, -24, -24, 0], ease);
-  const approach = ramp(frame, [318, 358, 393, 430], [0, -15, 28, 0], ease);
-  const ready = ramp(frame, [44, 79, 132], [0, -20, 0], ease);
+const palaceBambooPose = (frame: number, strike: number, advance = 379) => {
+  const f = frame - strike;
+  const zEnd = strike;
+  const dashX = ramp(
+    frame,
+    [0, advance, advance + 24, advance + 52, advance + 78, zEnd, zEnd + 10, zEnd + 30],
+    [920, 920, 704, 1112, 920, 920, 938, 920],
+    ease,
+  );
+  const dashY = ramp(
+    frame,
+    [0, advance, advance + 14, advance + 26, advance + 42, advance + 54, advance + 74, zEnd - 8, zEnd, zEnd + 10, zEnd + 28],
+    [948, 948, 922, 944, 916, 942, 924, 938, 948, 934, 948],
+    ease,
+  );
+  const handPose = actionPose(frame - advance, [
+    [-60, 0, 0, 6, 4, 14],
+    [0, 0, 0, 10, 0, -18],
+    [14, 0, 0, 24, -18, 56],
+    [26, 0, 0, 16, -24, -52],
+    [42, 0, 0, 28, -12, 68],
+    [54, 0, 0, 18, 6, -34],
+    [76, 0, 0, 26, -22, 62],
+    [92, 0, 0, -14, -18, -76],
+    [strike - advance, 0, 0, 32, -16, 66],
+    [strike - advance + 12, 0, 0, 42, 4, 84],
+    [strike - advance + 32, 0, 0, 12, 2, 18],
+  ]);
+  const idleBreath = f >= 28 ? Math.sin(f * 0.08) * 3 : 0;
   return {
-    x: 559 + advance + approach + motion.step,
-    yStand: 949 + motion.rise + ramp(frame, [318, 351, 382, 419], [0, 9, -14, 0], ease),
-    scale: 1.08,
+    x: dashX,
+    yStand: dashY,
+    scale: 1.06,
     archetype: 'female' as const,
-    hand: { ...motion.hand, rotation: motion.hand.rotation + ready },
-  };
-};
-
-const guardGrip = (age: number, index: number, contact: Point): Gesture => {
-  const g = guards[index];
-  const hand = {
-    x: 8 + index * 7 + ramp(age, [-22, -6, -1], [0, 11, 4], ease),
-    y: -7 - index * 9 - ramp(age, [-22, -6, -1], [0, 19, 8], ease),
-    rotation: g.angle + ramp(age, [-22, -6, -1], [0, -12, 14], ease),
-  };
-  if (index !== 0) return hand;
-  const catchAngle = 2;
-  const unshiftedBlade = weaponPoint({ x: g.x, yStand: g.y, scale: g.scale,
-    archetype: 'male', flipX: true, hand: { x: 0, y: 0, rotation: catchAngle } }, 100);
-  const catchProgress = ramp(age, [-15, -g.lag], [0, 1], ease);
-  return {
-    x: hand.x + ((unshiftedBlade.x - contact.x) / g.scale - hand.x) * catchProgress,
-    y: hand.y + ((contact.y - unshiftedBlade.y) / g.scale - hand.y) * catchProgress,
-    rotation: hand.rotation + (catchAngle - hand.rotation) * catchProgress,
+    hand: {
+      x: handPose.hand.x,
+      y: handPose.hand.y + idleBreath * 0.5,
+      rotation: handPose.hand.rotation + idleBreath,
+    },
   };
 };
 
@@ -75,7 +93,7 @@ const Dust: React.FC<{ age: number; x: number; y: number; color: string }> = ({ 
   if (age < 0 || age > 17) return null;
   const p = age / 17;
   return (
-    <g transform={`translate(${x} ${y})`} opacity={0.6 * (1 - p)}>
+    <g transform={`translate(${x} ${y})`} opacity={0.62 * (1 - p)}>
       {[-2, -1, 1, 2].map((offset) => (
         <ellipse key={offset} cx={offset * (9 + 26 * p)} cy={-Math.abs(offset) * 13 * p}
           rx={8 + 14 * p} ry={4 + 7 * p} fill={color} />
@@ -88,37 +106,82 @@ export const PalaceAnticipation: React.FC = () => {
   const frame = useCurrentFrame();
   return (
     <ParallaxStage layerMode="plate" slug="cung-ngo-ch00" showFxLayer={false}
-      zoom={ramp(frame, [0, palaceTeaserEnd - 1], [1.54, 1.75], settle)} transformOrigin="710px 630px"
-      particleType="bamboo_leaves" particleCount={10} particleIntensity={0.24}
-      ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 36% 57%, transparent 35%, #23332076)' }} />}>
+      zoom={ramp(frame, [0, palaceTeaserEnd - 1], [1.46, 1.66], settle)} transformOrigin="920px 640px"
+      particleType="bamboo_leaves" particleCount={12} particleIntensity={0.28}
+      ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 48% 58%, transparent 35%, #1d2c1f7a)' }} />}>
       <Img src={staticFile('nhan-vat/linh-nuoc-ngo/expressions/presets/01_binh_thuong.png')} style={{
-        position: 'absolute', width: 440, height: 550, left: 1190, top: 428,
-        transform: 'scaleX(-1)', filter: 'brightness(0.68) saturate(0.64) blur(1.5px)',
+        position: 'absolute', width: 328, height: 410, left: 270, top: 538,
+        filter: 'brightness(0.66) saturate(0.62) blur(1.5px)',
       }} />
-      <CharacterRig slug="a-thanh" archetype="female" x={640} yStand={938} scale={1.08}
-        expression="neutral" action="idle" handPose="grip" propType="bamboo_staff" showProp showMotionFx={false}
+      <Img src={staticFile('nhan-vat/linh-nuoc-ngo/expressions/presets/01_binh_thuong.png')} style={{
+        position: 'absolute', width: 328, height: 410, left: 1322, top: 538,
+        transform: 'scaleX(-1)', filter: 'brightness(0.66) saturate(0.62) blur(1.5px)',
+      }} />
+      <CharacterRig slug="a-thanh" archetype="female" x={920} yStand={942} scale={1.06}
+        expression="neutral" action="idle" handPose="grip" propType="bamboo_staff" showProp showMotionFx={false} showFaceFx={false}
         handGesture={{
-          x: ramp(frame, [2, 24], [19, 10], ease),
-          y: ramp(frame, [2, 24], [-11, 13], ease),
-          rotation: ramp(frame, [2, 24], [-24, -8], ease),
+          x: ramp(frame, [2, 24], [14, 8], ease),
+          y: ramp(frame, [2, 24], [-8, 10], ease),
+          rotation: ramp(frame, [2, 24], [10, 22], ease),
         }}
-        bodyMotion={(at) => ({ lift: 0, lean: ramp(at, [4, 25], [0, 3.5], ease),
-          stretch: ramp(at, [4, 25], [0, -0.035], ease), nod: ramp(at, [7, 22], [0, 4], ease) })} />
+        bodyMotion={(at) => ({ lift: 0, lean: ramp(at, [4, 25], [0, 3.2], ease),
+          stretch: ramp(at, [4, 25], [0, -0.032], ease), nod: ramp(at, [7, 22], [0, 3.5], ease) })} />
     </ParallaxStage>
   );
 };
 
 export const PalaceBambooDetail: React.FC<{ age: number; duration: number }> = ({ age, duration }) => {
-  const [hx, hy] = ARCHETYPE_PIVOTS.female.handFront;
-  const dir = 'nhan-vat/a-thanh/hands';
+  const sweep = ramp(age, [0, duration], [0, 1], settle);
   return (
-    <ParallaxStage layerMode="plate" slug="cung-ngo-ch00" zoom={1.3} transformOrigin="900px 700px"
-      showFxLayer={false} plateFilter="brightness(0.72) saturate(0.72) blur(2px)">
-      <div style={{ position: 'absolute', left: 654 - hx + ramp(age, [0, duration], [-25, 43], settle),
-        top: 1010 - hy, width: 512, height: 640, transformOrigin: `${hx}px ${hy}px`, transform: 'rotate(22deg) scale(4)' }}>
-        <Img src={staticFile(`${dir}/prop_bamboo_staff.png`)} style={{ position: 'absolute', inset: 0 }} />
-        <Img src={staticFile(`${dir}/hand_front_grip.png`)} style={{ position: 'absolute', inset: 0 }} />
-      </div>
+    <ParallaxStage layerMode="plate" slug="cung-ngo-ch00" zoom={1.22} transformOrigin="880px 660px"
+      showFxLayer={false} plateFilter="brightness(0.84) contrast(1.06) saturate(0.92)"
+      particleType="bamboo_leaves" particleCount={14} particleIntensity={0.35}>
+      <ContourQiAura tone="jade" variant="bamboo_wind" x={860} yStand={955} scale={1.22} active intensity={0.9} seed="palace-bamboo-detail">
+        <CharacterRig
+          slug="a-thanh"
+          archetype="female"
+          x={860}
+          yStand={955}
+          scale={1.22}
+          expression="neutral"
+          action="idle"
+          handPose="grip"
+          propType="bamboo_staff"
+          showProp
+          showMotionFx={false}
+          showFaceFx={false}
+          handGesture={{
+            x: 16 + sweep * 14,
+            y: 4 - sweep * 18,
+            rotation: 18 + sweep * 46,
+          }}
+        />
+      </ContourQiAura>
+      <svg width={1920} height={1080} style={svgStyle}>
+        <defs>
+          <linearGradient id="palace-detail-qi" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stopColor="#62D89A" stopOpacity="0" />
+            <stop offset="45%" stopColor="#62D89A" stopOpacity="0.82" />
+            <stop offset="100%" stopColor="#E6FFF1" stopOpacity="0.95" />
+          </linearGradient>
+        </defs>
+        <path
+          d={`M ${760 - 120 * sweep} 680 Q ${980 + 80 * sweep} ${520 - 80 * sweep} ${1180 + 220 * sweep} ${390 - 90 * sweep}`}
+          fill="none"
+          stroke="url(#palace-detail-qi)"
+          strokeWidth={14 - sweep * 4}
+          strokeLinecap="round"
+          opacity={ramp(age, [0, 5, duration - 4, duration], [0, 0.9, 0.85, 0])}
+        />
+        <path
+          d={`M ${790 - 90 * sweep} 725 Q ${1040 + 60 * sweep} ${585 - 60 * sweep} ${1280 + 180 * sweep} ${470 - 65 * sweep}`}
+          fill="none"
+          stroke="#D8FFE8"
+          strokeWidth={5}
+          strokeLinecap="round"
+          opacity={ramp(age, [2, 8, duration - 3, duration], [0, 0.8, 0.7, 0])}
+        />
+      </svg>
     </ParallaxStage>
   );
 };
@@ -127,239 +190,701 @@ export const PalaceAction: React.FC<{ strike: number; advance?: number }> = ({ s
   const frame = useCurrentFrame();
   const f = frame - strike;
   const { fps } = useVideoConfig();
-  const bamboo = palaceBambooPose(frame, strike);
-  const contact = weaponPoint(palaceBambooPose(strike, strike), 130);
-  const shake = ramp(f, [-1, 1, 4, 15], [0, 6, 3, 0]);
-  const landing = ramp(f, [16, 19, 25], [0, 2.4, 0]);
-  const shakeX = Math.sin(f * 2.4 + 1.8) * (shake + landing);
-  const shakeY = Math.cos(f * 2.8) * (shake + landing) * 0.5;
+  const bamboo = palaceBambooPose(frame, strike, advance);
+  const contact = weaponPoint(palaceBambooPose(strike, strike, advance), 130);
+  const shake = ramp(f, [-1, 1, 5, 18], [0, 8.5, 4, 0])
+    + (frame >= advance && frame < strike ? Math.max(0, 3.2 * Math.sin((frame - advance) * 0.45)) : 0);
+  const landing = ramp(f, [16, 20, 28], [0, 2.8, 0]);
+  const shakeX = Math.sin(f * 2.5 + 1.8) * (shake + landing);
+  const shakeY = Math.cos(f * 2.9) * (shake + landing) * 0.5;
   const aThanhBodyMotion = (rigFrame: number) => {
     const age = rigFrame - strike;
-    const recovery = spring({ frame: Math.max(0, age - 19), fps, config: { damping: 17, stiffness: 150 } });
+    const recovery = spring({ frame: Math.max(0, age - 20), fps, config: { damping: 17, stiffness: 150 } });
     return {
-      lift: ramp(age, [-13, 0, 3, 19], [0, 6, 6, -4], ease) + 4 * recovery,
-      lean: ramp(age, [-44, -10, 0, 3, 19], [0, -7, 8, 8, 5], ease) * (1 - recovery),
-      stretch: ramp(age, [-44, -10, 0, 3, 19], [0, -0.075, 0.055, 0.055, -0.035], ease) * (1 - recovery),
+      lift: ramp(age, [-13, 0, 3, 20], [0, 6, 6, -4], ease) + 4 * recovery,
+      lean: ramp(age, [-44, -10, 0, 3, 20], [0, -7, 8, 8, 5], ease) * (1 - recovery),
+      stretch: ramp(age, [-44, -10, 0, 3, 20], [0, -0.07, 0.05, 0.05, -0.03], ease) * (1 - recovery),
       nod: ramp(age, [-28, -10, 0, 3, 21], [0, -5, 2, 2, 0], ease),
     };
   };
 
-  const camera = f >= 28 ? { zoom: ramp(f, [28, 100, 212], [1.09, 1.14, 1.06], ease), origin: '1200px 700px' }
-    : f >= -19 ? { zoom: ramp(f, [-19, -6, 0, 3, 27], [1.17, 1.21, 1.33, 1.33, 1.20], ease), origin: '890px 638px' }
-    : frame >= 306 ? { zoom: ramp(frame, [306, strike - 20], [1.28, 1.48]), origin: '606px 660px' }
-    : frame >= 209 ? { zoom: ramp(frame, [209, 305], [1.25, 1.31]), origin: '1380px 686px' }
-    : frame >= 89 ? { zoom: ramp(frame, [89, 208], [1.58, 1.51], settle), origin: '470px 639px' }
-    : { zoom: ramp(frame, [0, 88], [1.02, 1.08]), origin: '950px 665px' };
+  const camera = f >= 30 ? { zoom: ramp(f, [30, 100, 215], [1.04, 1.09, 1.02], ease), origin: '960px 670px' }
+    : f >= -18 ? { zoom: ramp(f, [-18, -5, 0, 4, 29], [1.14, 1.22, 1.28, 1.26, 1.07], ease), origin: '920px 640px' }
+    : frame >= advance ? { zoom: ramp(frame, [advance, advance + 45, strike - 18], [1.12, 1.18, 1.15], ease), origin: `${bamboo.x}px 645px` }
+    : frame >= 210 ? { zoom: ramp(frame, [210, 378], [1.16, 1.24], ease), origin: '920px 640px' }
+    : { zoom: ramp(frame, [0, 209], [1.01, 1.09], ease), origin: '960px 665px' };
+
+  const auraIntensity = ramp(frame, [180, 290, advance, strike, strike + 35, strike + 120], [0.25, 0.95, 1.15, 1.4, 1.25, 0.85]);
+
+  // 8 emerald-jade sword-qi slash beams radiating at palaceStrike
+  const qiBeams = [
+    { angle: -162, len: 920 },
+    { angle: -134, len: 860 },
+    { angle: -44, len: 880 },
+    { angle: -16, len: 940 },
+    { angle: 164, len: 900 },
+    { angle: 138, len: 760 },
+    { angle: 40, len: 780 },
+    { angle: 14, len: 920 },
+  ];
 
   return (
     <ParallaxStage layerMode="plate" slug="cung-ngo-ch00" showFxLayer={false}
-      zoom={camera.zoom + strikeZoom(f, 0.073)} transformOrigin={camera.origin} shakeX={shakeX} shakeY={shakeY}
-      particleType="bamboo_leaves" particleCount={19}
-      particleIntensity={0.24 + ramp(f, [0, 9, 37], [0, 0.32, 0])}
-      ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 46% 59%, transparent 44%, #25322465)' }} />}>
+      zoom={camera.zoom + strikeZoom(f, 0.068)} transformOrigin={camera.origin} shakeX={shakeX} shakeY={shakeY}
+      particleType="bamboo_leaves" particleCount={24}
+      particleIntensity={0.28 + ramp(f, [0, 9, 40], [0, 0.42, 0])}
+      ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 48% 59%, transparent 40%, #1d2b1e68)' }} />}>
       <svg width={1920} height={1080} style={svgStyle}>
         {[[860, 603], [910, 640], [1025, 658], [1060, 606]].map(([x, y], index) => (
           <ellipse key={x} cx={x} cy={y} rx={26 + 9 * Math.sin(frame / 22 + index)} ry={2}
             fill="#fff2bf" opacity={0.12 + 0.1 * Math.sin(frame / 19 + index)} />
         ))}
       </svg>
-      {[0, 1].flatMap((row) => Array.from({ length: 5 }, (_, index) => {
-        const lag = palaceRearDropLags[1 - row] - 17 + index * 3;
-        const recoil = ramp(f - lag, [0, 8, 29], [0, 1, 0.76], settle);
-        const step = recoil * (46 + 19 * row);
-        const scale = row ? 0.44 : 0.34;
-        const left = 868 + 116 * index + 46 * row;
-        const floor = row ? 814 : 744;
-        const drop = f - lag + 3;
-        const fall = ramp(drop, [0, 17], [0, 1]);
+
+      {/* Rear stone bridge: 2 flanking shield-and-blade Ngô guards */}
+      {([-1, 1] as const).map((dir, index) => {
+        const lag = palaceRearDropLags[index] - 20;
+        const recoil = ramp(f - lag, [0, 8, 30], [0, 1, 0.82], settle);
+        const step = recoil * dir * 52;
+        const scale = 0.38;
+        const left = dir < 0 ? 635 : 1095;
+        const floor = 786;
+        const drop = f - lag + 2;
+        const fall = ramp(drop, [0, 18], [0, 1]);
         return (
-          <React.Fragment key={`${row}-${index}`}>
+          <React.Fragment key={`rear-${index}`}>
             <Img src={staticFile('nhan-vat/linh-nuoc-ngo/expressions/presets/01_binh_thuong.png')}
               style={{
                 position: 'absolute', width: 512 * scale, height: 640 * scale,
-                left: left + step, top: floor - 564 * scale + 9 * recoil,
-                transformOrigin: '50% 88%', transform: `scaleX(-1) rotate(${-recoil * (9 + row * 7)}deg)`,
-                filter: 'brightness(0.79) saturate(0.72)', opacity: 0.88 - 0.18 * recoil,
+                left: left + step, top: floor - 564 * scale + 11 * recoil,
+                transformOrigin: '50% 88%', transform: `${dir > 0 ? 'scaleX(-1) ' : ''}rotate(${dir * recoil * 15}deg)`,
+                filter: 'brightness(0.76) saturate(0.72)', opacity: 0.88 - 0.22 * recoil,
               }} />
-            {drop >= 0 && (index === 1 || index === 3) && (
-              <svg width={1920} height={1080} style={svgStyle}>
+            {/* Bronze shield (đao thuẫn) held on rear bridge */}
+            <svg width={1920} height={1080} style={svgStyle}>
+              <g transform={`translate(${left + 256 * scale + step} ${floor - 150 * scale + 18 * recoil}) rotate(${dir * recoil * 28})`}
+                opacity={0.85 - 0.25 * recoil}>
+                <ellipse cx={0} cy={0} rx={36 * scale} ry={46 * scale} fill="#8a6d43" stroke="#2d1a0d" strokeWidth={2.2} />
+                <ellipse cx={0} cy={0} rx={22 * scale} ry={28 * scale} fill="none" stroke="#d9b46d" strokeWidth={1.6} />
+              </g>
+              {drop >= 0 && (
                 <path d="M-2 8L3-29 7-39 8-21 3 9Z" fill="#b4a286" stroke="#3e1d10" strokeWidth={2}
-                  transform={`translate(${left + 60 - 53 * fall} ${floor - 61 + 58 * fall ** 2}) rotate(${-28 - 65 * fall})`}
-                  opacity={ramp(drop, [0, 4, 35], [0, 0.66, 0.4])} />
-              </svg>
-            )}
+                  transform={`translate(${left + 64 + dir * 48 * fall} ${floor - 62 + 56 * fall ** 2}) rotate(${dir * (30 + 75 * fall)})`}
+                  opacity={ramp(drop, [0, 4, 38], [0, 0.7, 0.42])} />
+              )}
+            </svg>
           </React.Fragment>
         );
-      }))}
+      })}
+
+      {/* Bamboo staff trails during Z-dash (379..487) and final strike */}
       <svg width={1920} height={1080} style={svgStyle}>
-        <WeaponTrail frame={f} start={-7} end={10} reach={207} width={38} color="#a7c979" core="#f1edc0"
-          sample={(age, reach) => weaponPoint(palaceBambooPose(strike + age, strike), reach)} />
+        <WeaponTrail frame={frame} start={advance + 5} end={advance + 28} reach={210} width={38} color="#62D89A" core="#E8FFF2"
+          sample={(at, reach) => weaponPoint(palaceBambooPose(at, strike, advance), reach)} />
+        <WeaponTrail frame={frame} start={advance + 32} end={advance + 56} reach={212} width={40} color="#62D89A" core="#E8FFF2"
+          sample={(at, reach) => weaponPoint(palaceBambooPose(at, strike, advance), reach)} />
+        <WeaponTrail frame={frame} start={advance + 74} end={strike + 12} reach={218} width={44} color="#7AE8A8" core="#FFFFFF"
+          sample={(at, reach) => weaponPoint(palaceBambooPose(at, strike, advance), reach)} />
       </svg>
+
+      {/* 360-degree emerald bamboo qi ring during Beat 3 pushback (456..487) */}
+      {frame >= advance + 76 && frame < strike + 22 && (
+        <svg width={1920} height={1080} style={svgStyle}>
+          {(() => {
+            const p = ramp(frame, [advance + 76, strike + 16], [0, 1], settle);
+            const rx = 140 + p * 520;
+            const ry = 46 + p * 165;
+            const op = ramp(frame, [advance + 76, advance + 84, strike + 14, strike + 22], [0, 0.85, 0.55, 0]);
+            return (
+              <g opacity={op}>
+                <ellipse cx={bamboo.x} cy={780} rx={rx} ry={ry} fill="none" stroke="#62D89A" strokeWidth={8 - p * 5} />
+                <ellipse cx={bamboo.x} cy={780} rx={rx * 0.85} ry={ry * 0.85} fill="none" stroke="#E4FFF0" strokeWidth={3} />
+              </g>
+            );
+          })()}
+        </svg>
+      )}
+
+      {/* 8-beam emerald-jade sword-qi lattice slicing across the entire courtyard at palaceStrike */}
+      {f >= 0 && f < 36 && (
+        <svg width={1920} height={1080} style={svgStyle}>
+          <g opacity={ramp(f, [0, 2, 16, 36], [0.95, 1, 0.72, 0])}>
+            {qiBeams.map((beam, idx) => {
+              const p = ramp(f, [0, 6], [0.2, 1], settle);
+              const rad = (beam.angle * Math.PI) / 180;
+              const x1 = 920 + Math.cos(rad) * 38;
+              const y1 = 685 + Math.sin(rad) * 26;
+              const x2 = 920 + Math.cos(rad) * beam.len * p;
+              const y2 = 685 + Math.sin(rad) * beam.len * 0.65 * p;
+              return (
+                <g key={idx}>
+                  <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#2EC47A" strokeWidth={18 - f * 0.38} strokeLinecap="round" opacity={0.46} />
+                  <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#7AE8A8" strokeWidth={8 - f * 0.16} strokeLinecap="round" opacity={0.88} />
+                  <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#E8FFF2" strokeWidth={3} strokeLinecap="round" />
+                </g>
+              );
+            })}
+            <circle cx={920} cy={685} r={ramp(f, [0, 10, 32], [45, 150, 260])} fill="none" stroke="#98F5C2" strokeWidth={5 - f * 0.12} opacity={0.7} />
+          </g>
+        </svg>
+      )}
+
       <WeaponClashFX frame={f} clashStartFrame={0} x={contact.x} y={contact.y}
-        leftTrailColor="#a7c979" rightTrailColor="#ecd0a0" seedPrefix="cung-ngo-truc" />
+        leftTrailColor="#62D89A" rightTrailColor="#ecd0a0" seedPrefix="cung-ngo-truc" />
+
+      {/* A Thanh centered with ContourQiAura + 3-ghost GhostTrailLayer + CrownTitleBadge */}
       <GhostTrailLayer
         active={frame >= advance && frame <= strike}
-        lags={[4, 8]}
+        lags={[3, 6, 9]}
         renderGhost={(lag) => {
           const ghostFrame = frame - lag;
-          const ghostPose = palaceBambooPose(ghostFrame, strike);
+          const ghostPose = palaceBambooPose(ghostFrame, strike, advance);
           const ghostF = ghostFrame - strike;
           return (
             <CharacterRig slug="a-thanh" archetype={ghostPose.archetype} x={ghostPose.x} yStand={ghostPose.yStand} scale={ghostPose.scale}
               expression={ghostF < -34 || ghostF >= 112 ? 'neutral' : 'angry'} action="idle" handPose="grip"
               bodyMotion={(rigFrame) => aThanhBodyMotion(rigFrame - lag)}
-              propType="bamboo_staff" showProp handGesture={ghostPose.hand} showMotionFx={false} />
+              propType="bamboo_staff" showProp handGesture={ghostPose.hand} showMotionFx={false} showFaceFx={false} />
           );
         }}
       />
-      <CharacterRig slug="a-thanh" archetype={bamboo.archetype} x={bamboo.x} yStand={bamboo.yStand} scale={bamboo.scale}
-        expression={f < -34 || f >= 112 ? 'neutral' : 'angry'} action="idle" handPose="grip"
-        bodyMotion={aThanhBodyMotion}
-        propType="bamboo_staff" showProp handGesture={bamboo.hand} showMotionFx={false} />
+      <ContourQiAura tone="jade" variant="bamboo_wind" x={bamboo.x} yStand={bamboo.yStand} scale={bamboo.scale} active={frame >= advance - 18 && frame <= strike + 45} intensity={auraIntensity} seed="a-thanh-sc01">
+        <CharacterRig slug="a-thanh" archetype={bamboo.archetype} x={bamboo.x} yStand={bamboo.yStand} scale={bamboo.scale}
+          expression={f < -34 || f >= 90 ? 'neutral' : 'angry'} action="idle" handPose="grip"
+          bodyMotion={aThanhBodyMotion}
+          propType="bamboo_staff" showProp handGesture={bamboo.hand} showMotionFx={false} showFaceFx={false} />
+      </ContourQiAura>
+      <CrownTitleBadge
+        text="A Thanh"
+        tone="jade"
+        x={bamboo.x}
+        y={bamboo.yStand - 465 * bamboo.scale}
+        startFrame={palaceTeaserEnd + 8}
+        endFrame={advance - 12}
+      />
+
+      {/* 6 Two-Wing Ngô Guards (3 Left + 3 Right) */}
       {guards.map((g, index) => {
         const age = f - g.lag;
-        const crouchAt = (time: number) => ramp(time, [-22, -12, index === 0 ? -g.lag : 0], [0, 6 + index * 3, 0], ease);
-        const crouch = crouchAt(age);
-        const x = g.x + ramp(age, [0, 5, 17, 34], [0, g.retreat * 0.32, g.retreat, g.retreat * 0.87], settle);
-        const y = g.y + crouch + ramp(age, [0, 8, 16, 23], [0, -28 - index * 10, 8, 0], ease);
-        const preGrip = guardGrip(age, index, contact);
-        const release = guardGrip(-1, index, contact);
-        const releaseHand: Gesture = {
-          x: release.x + ramp(age, [0, 6, 28], [0, 30, -10], ease),
-          y: release.y + ramp(age, [0, 6, 28], [0, -42, 13], ease),
-          rotation: release.rotation + ramp(age, [0, 8, 28], [0, 38, -8], ease),
-        };
+        const march = ramp(frame, [0, 80, 145, 210], [0, 26, 54, 80], ease);
+        const marchStep = frame < 210 ? Math.abs(Math.sin(frame * 0.22 + index * 0.9)) * 6 : 0;
+
+        // Wave 1 (385..432) & Wave 2 (433..485) lunges inward toward A Thanh, then pushed back before palaceStrike
+        const lungeWindow = g.wave === 1
+          ? ramp(frame, [382, 404, 418, 434], [0, 1, 0.7, 0], ease)
+          : ramp(frame, [433, 456, 472, 487], [0, 1, 0.45, -0.35], ease);
+        const lungeInward = lungeWindow * 96;
+        const lungeHop = Math.max(0, lungeWindow) * -18;
+
+        // Defeat knockback at palaceStrike (f >= g.lag)
+        const knock = ramp(age, [0, 5, 16, 36], [0, g.retreat * 0.7, g.retreat * 1.15, g.retreat * 1.32], settle);
+        const airHop = age >= 0 && age < 26 ? -Math.sin(ramp(age, [0, 26], [0, 1]) * Math.PI) * (36 + (index % 3) * 14) : 0;
+        const slumpDrop = ramp(age, [14, 34], [0, g.slumpY], settle);
+        const x = g.baseX + g.side * (-march - lungeInward + knock);
+        const y = g.y - marchStep + lungeHop + airHop + slumpDrop;
+
+        const preRot = g.angle + ramp(frame, [0, 180], [0, g.side * -14], ease) + lungeWindow * g.side * -24;
+        const weaponThrown = age >= 0;
+        const throwAir = ramp(age, [0, 24], [0, 1]);
+        const bounce = age >= 24 && age <= 34 ? Math.sin(((age - 24) / 10) * Math.PI) * 14 : 0;
         const [hx, hy] = ARCHETYPE_PIVOTS.male.handFront;
-        const grip = handPoint({ x: g.x, yStand: g.y + crouchAt(-1), scale: g.scale,
-          archetype: 'male', flipX: true, hand: release });
-        const air = ramp(age, [0, 19], [0, 1]);
-        const bounce = age >= 19 && age <= 28 ? Math.sin((age - 19) / 9 * Math.PI) * 14 : 0;
-        const dropX = grip.x + ramp(age, [0, 19, 32], [0, g.drift, g.drift * 1.17], settle);
-        const dropY = grip.y + (g.y + 12 - grip.y) * air ** 2 - Math.sin(air * Math.PI) * (31 + index * 5) - bounce;
-        const dropAngle = ramp(age, [0, 7, 19, 32], [release.rotation, -26, -114, -116]);
+        const startHand = handPoint({
+          x: g.baseX + g.side * (-march - lungeInward),
+          yStand: g.y,
+          scale: g.scale,
+          archetype: 'male',
+          flipX: g.side === 1,
+          hand: { x: 10, y: -12, rotation: preRot },
+        });
+        const dropX = startHand.x + ramp(age, [0, 24, 38], [0, g.drift, g.drift * 1.15], settle);
+        const dropY = startHand.y + (g.y + 10 - startHand.y) * throwAir ** 2 - Math.sin(throwAir * Math.PI) * (135 + (index % 4) * 24) - bounce;
+        const dropAngle = ramp(age, [0, 10, 24, 36], [preRot, preRot + g.side * 165, preRot + g.side * 340, preRot + g.side * 375]);
+
+        const isSlumped = age >= 26;
+        const bodyTilt = age >= 0 ? ramp(age, [0, 12, 26], [0, g.tumble * 0.45, g.tumble * 0.25], settle) : 0;
+
         return (
-          <React.Fragment key={g.x}>
-            <CharacterRig slug="linh-nuoc-ngo" x={x} yStand={y} scale={g.scale} flipX motionSeed={`wu-guard-${index}`}
-              expression={age >= (index === 0 ? -10 : -5) ? 'fearful' : index === 1 ? 'angry' : 'neutral'}
-              action={age >= 1 && age < 24 && index !== 2 ? 'hit_recoil' : age >= 26 && index === 2 ? 'shiver' : 'idle'}
-              stateStartFrame={age >= 26 && index === 2 ? strike + g.lag + 26
-                : age >= 1 && age < 24 && index !== 2 ? strike + g.lag + 1 : 0}
-              handPose={age < 0 ? 'grip' : 'palm'} handGesture={age < 0 ? preGrip : releaseHand}
-              propType="saber_dao" showProp={age < 0} showMotionFx={false} />
-            {age >= 0 && (
+          <React.Fragment key={`wing-guard-${index}`}>
+            <div style={{
+              position: 'absolute',
+              inset: 0,
+              pointerEvents: 'none',
+              transformOrigin: `${x}px ${y}px`,
+              transform: bodyTilt !== 0 ? `rotate(${bodyTilt}deg)` : undefined,
+            }}>
+              <CharacterRig
+                slug="linh-nuoc-ngo"
+                x={x}
+                yStand={y}
+                scale={g.scale}
+                flipX={g.side === 1}
+                motionSeed={`wu-wing-${index}`}
+                expression={age >= -6 ? 'fearful' : lungeWindow > 0.3 ? 'angry' : 'neutral'}
+                action={age >= 1 && age < 25 ? 'hit_recoil' : isSlumped ? 'shiver' : 'idle'}
+                stateStartFrame={isSlumped ? strike + g.lag + 26 : age >= 1 && age < 25 ? strike + g.lag + 1 : 0}
+                handPose={weaponThrown ? 'palm' : 'grip'}
+                handGesture={weaponThrown
+                  ? { x: -8, y: 12, rotation: g.side * 32 }
+                  : { x: 10 + lungeWindow * 12, y: -10 - lungeWindow * 14, rotation: preRot }}
+                propType="saber_dao"
+                showProp={!weaponThrown}
+                showMotionFx={false}
+                showFaceFx={false}
+              />
+            </div>
+            {weaponThrown && (
               <Img src={staticFile('nhan-vat/linh-nuoc-ngo/hands/prop_saber_dao.png')}
                 style={{
                   position: 'absolute', width: 512, height: 640, left: dropX - hx, top: dropY - hy,
                   transformOrigin: `${hx}px ${hy}px`,
-                  transform: `scaleX(${-g.scale}) scaleY(${g.scale}) rotate(${dropAngle}deg)`,
+                  transform: `scaleX(${(g.side === 1 ? -g.scale : g.scale) * STAGE_CHARACTER_SCALE}) scaleY(${g.scale * STAGE_CHARACTER_SCALE}) rotate(${dropAngle}deg)`,
                 }} />
             )}
             <svg width={1920} height={1080} style={svgStyle}>
-              <Dust age={age - 19} x={dropX} y={g.y + 8} color="#e6c892" />
+              <Dust age={age - 24} x={dropX} y={g.y + 8} color="#e6c892" />
             </svg>
           </React.Fragment>
         );
       })}
+
       <svg width={1920} height={1080} style={svgStyle}>
-        <GroundSweep age={f - 17} x={bamboo.x - 95} y={947} color="#d9bb8a" />
+        <GroundSweep age={frame - (advance + 32)} x={920} y={946} color="#98F5C2" />
+        <GroundSweep age={f - 10} x={bamboo.x - 110} y={948} color="#d9bb8a" />
       </svg>
     </ParallaxStage>
   );
 };
 
-const beats = [
-  { offset: 30, point: { x: 968, y: 702 }, angles: [31, 12], reach: [157, 146], hold: 2, end: 33 },
-  { offset: 151, point: { x: 891, y: 766 }, angles: [46, 43], reach: [111, 135], hold: 1, end: 24 },
-  { offset: 309, point: { x: 1059, y: 664 }, angles: [8, 35], reach: [190, 161], hold: 8, end: 45 },
-];
-export const duelOffsets = beats.map((beat) => beat.offset);
+// ---------------------------------------------------------------------------
+// SC-02: 1780 · Đỉnh Tuyết Sơn — 12+ dense duel beats & 3 shattering phantoms
+// ---------------------------------------------------------------------------
+export const duelOffsets = [49, 73, 97] as const; // offsets from summit=269 -> 318, 342, 366
+export const snowBurstAt = 498;
 const swordScale = 1.04;
 const duelArchetypes = ['male', 'angular_mature'] as const;
 const duelSlugs = ['ho-phi', 'mieu-nhan-phuong'] as const;
 const duelProps = ['saber_dao', 'slender_jade_sword'] as const;
 
-function contactPose(index: number, point: Point, angle: number, reach: number) {
-  // Each painted blade rises at 28 degrees from its hand pivot on the rig artboard.
+type SnowBeat = {
+  at: number;
+  point: Point;
+  angles: [number, number]; // [hoPhi, mieuNhanPhuong], hoPhi kept >= 8 to never cross face
+  reach: [number, number];
+  load: number;
+  hold: number;
+  recover: number;
+  heavy?: boolean;
+  swap?: 1 | -1; // 1 = L->R swap, -1 = R->L swap
+};
+
+const snowBeats: readonly SnowBeat[] = [
+  // 3 mid-range saber-sword clashes (318, 342, 366)
+  { at: 318, point: { x: 960, y: 695 }, angles: [28, 18], reach: [176, 158], load: 16, hold: 2, recover: 14 },
+  { at: 342, point: { x: 925, y: 742 }, angles: [44, 42], reach: [152, 146], load: 12, hold: 2, recover: 12 },
+  { at: 366, point: { x: 1004, y: 672 }, angles: [18, 30], reach: [182, 162], load: 12, hold: 2, recover: 14 },
+  // 2 Cross-Slash Swaps (394, 422)
+  { at: 394, point: { x: 960, y: 682 }, angles: [48, 38], reach: [178, 165], load: 13, hold: 2, recover: 14, swap: 1 },
+  { at: 422, point: { x: 960, y: 686 }, angles: [46, 36], reach: [178, 165], load: 13, hold: 2, recover: 14, swap: -1 },
+  // Blade-lock struggle (448..488) -> Burst (498)
+  { at: 468, point: { x: 960, y: 668 }, angles: [24, 24], reach: [164, 154], load: 20, hold: 22, recover: 12, heavy: true },
+  { at: 498, point: { x: 960, y: 664 }, angles: [34, 32], reach: [184, 168], load: 8, hold: 3, recover: 24, heavy: true },
+  // 4 heavy melee clashes in second half (535, 595, 665, 735)
+  { at: 535, point: { x: 948, y: 706 }, angles: [38, 28], reach: [176, 160], load: 16, hold: 3, recover: 22, heavy: true },
+  { at: 595, point: { x: 985, y: 684 }, angles: [22, 36], reach: [180, 162], load: 18, hold: 3, recover: 24, heavy: true },
+  { at: 665, point: { x: 938, y: 718 }, angles: [46, 38], reach: [172, 158], load: 18, hold: 3, recover: 24, heavy: true },
+  { at: 735, point: { x: 966, y: 682 }, angles: [30, 32], reach: [182, 164], load: 18, hold: 4, recover: 28, heavy: true },
+];
+
+const scaledClashY = (py: number) => Math.round(935 - (935 - py) * STAGE_CHARACTER_SCALE);
+
+function contactPose(index: 0 | 1, flipX: boolean, point: Point, angle: number, reach: number) {
   const radians = (angle + 28) * Math.PI / 180;
-  const facing = index === 0 ? 1 : -1;
+  const facing = flipX ? -1 : 1;
+  const effScale = swordScale * STAGE_CHARACTER_SCALE;
   const { handFront, groundShadow } = ARCHETYPE_PIVOTS[duelArchetypes[index]];
   const y = index === 0 ? 942 : 925;
-  const handX = index === 0 ? 12 : 2;
+  const handX = index === 0 ? 14 : 6;
+  const py = scaledClashY(point.y);
   return {
-    x: point.x - facing * swordScale * (handFront[0] - groundShadow[0] + handX + Math.sin(radians) * reach),
+    x: point.x - facing * effScale * (handFront[0] - groundShadow[0] + handX + Math.sin(radians) * reach),
     y,
     hand: {
       x: handX,
-      y: (point.y - y) / swordScale - (handFront[1] - groundShadow[1]) + Math.cos(radians) * reach,
+      y: (py - y) / effScale - (handFront[1] - groundShadow[1]) + Math.cos(radians) * reach,
       rotation: angle,
     },
   };
 }
 
-export const SnowDuel: React.FC<{ frame: number; peak: number; insert?: boolean }> = ({ frame, peak, insert }) => {
+export const SnowDuel: React.FC<{ frame: number; peak: number; insert?: boolean; reveal?: number }> = ({
+  frame,
+  peak,
+  insert,
+  reveal = 96,
+}) => {
   const f = frame - peak;
-  const active = beats.find((beat) => f >= beat.offset - 27 && f < beat.offset + beat.end);
-  const age = active ? f - active.offset : 0;
-  const glide = ramp(f, [-125, -45, 0, 65, 111, 210, 269, 396, 500],
-    [-18, 0, 25, -3, 31, -44, 14, 28, 0], ease);
-  const zoom = insert ? ramp(frame, [0, 23], [2.05, 2.19]) :
-    f >= 260 && f < 365 ? ramp(f, [260, 309, 364], [1.34, 1.43, 1.29], ease)
-      : f >= 109 && f < 206 ? ramp(f, [109, 151, 205], [1.32, 1.26, 1.22], ease)
-      : f < -83 ? 1.18 : ramp(f, [-83, 30, 75, 240], [1.02, 1.085, 1.16, 1.08], ease);
-  const origin = insert ? '434px 746px' :
-    f >= 260 && f < 365 ? '1070px 726px' : f >= 109 && f < 206 ? '841px 754px' : '960px 674px';
-  const shake = active && !insert ? ramp(age, [0, 1, 8], [0, active.hold === 1 ? 3 : 7, 0]) : 0;
+  const active = insert
+    ? undefined
+    : snowBeats.find((beat) => frame >= beat.at - beat.load && frame <= beat.at + beat.hold + beat.recover);
+  const age = active ? frame - active.at : 0;
+
+  // Track which side Hồ Phỉ is on: swaps to right side during [394..422)
+  const swapProgress = insert
+    ? 0
+    : frame < 381
+      ? 0
+      : frame < 409
+        ? ramp(frame, [381, 394, 408], [0, 0.5, 1], ease)
+        : frame < 436
+          ? ramp(frame, [409, 422, 436], [1, 0.5, 0], ease)
+          : 0;
+  const hoPhiSwapped = !insert && frame >= 394 && frame < 422;
+
+  const isBladeLock = !insert && frame >= 448 && frame <= 492;
+  const isBurstSlide = !insert && frame >= 498 && frame <= 524;
+  const isSwapWindow = !insert && ((frame >= 382 && frame <= 406) || (frame >= 410 && frame <= 434));
+
+  const glide = insert
+    ? 0
+    : ramp(frame, [96, 180, 260, 310, 515, 575, 640, 710, 804], [-34, 8, 28, 12, -26, 22, -18, 24, 6], ease);
+
+  const zoom = insert
+    ? ramp(frame, [0, 23], [1.95, 2.12], settle)
+    : isBladeLock
+      ? ramp(frame, [448, 468, 492], [1.28, 1.45, 1.44], ease)
+      : active
+        ? 1.16 + (active.heavy ? 0.1 : 0.06) * ramp(age, [-active.load, 0, active.hold, active.hold + active.recover], [0, 1, 1, 0], ease)
+        : frame < peak
+          ? ramp(frame, [96, 268], [1.05, 1.15], ease)
+          : 1.13;
+
+  const origin = insert
+    ? '460px 720px'
+    : isBladeLock || active
+      ? '960px 675px'
+      : '960px 660px';
+
+  const shake = insert
+    ? 0
+    : isBladeLock
+      ? 3.2
+      : active
+        ? ramp(age, [0, 1, 9], [0, active.heavy ? 7.5 : 5, 0])
+        : 0;
+
+  const fighterPose = (sampleFrame: number, index: 0 | 1, beat: SnowBeat | undefined) => {
+    const isHoPhi = index === 0;
+    const swapped = !insert && sampleFrame >= 394 && sampleFrame < 422;
+    const flipX = isHoPhi ? swapped : !swapped;
+    const sampleSwap = insert
+      ? 0
+      : sampleFrame < 381
+        ? 0
+        : sampleFrame < 409
+          ? ramp(sampleFrame, [381, 394, 408], [0, 0.5, 1], ease)
+          : sampleFrame < 436
+            ? ramp(sampleFrame, [409, 422, 436], [1, 0.5, 0], ease)
+            : 0;
+    const baseSide = isHoPhi ? 1 - 2 * sampleSwap : -1 + 2 * sampleSwap; // +1 means on left facing right? wait:
+    const leftBase = 582 + (insert && isHoPhi ? 46 : 0) + (sampleFrame - peak) * 0 + glide * 0.55;
+    const rightBase = 1336 - glide * 0.45;
+    const idleX = isHoPhi
+      ? leftBase + (rightBase - leftBase) * sampleSwap
+      : rightBase + (leftBase - rightBase) * sampleSwap;
+    const idleY = isHoPhi ? 942 : 925;
+    // Keep Hồ Phỉ idle saber angle strictly >= +12° so blade NEVER crosses face!
+    const drawAngle = insert && isHoPhi ? ramp(sampleFrame, [0, 12, 23], [42, 26, 16], ease) : undefined;
+    const idleAngle = drawAngle ?? ((isHoPhi ? 16 : 16) + Math.sin((sampleFrame - peak) * (isHoPhi ? 0.04 : 0.03)) * 5);
+
+    if (!beat) {
+      return {
+        x: idleX,
+        yStand: idleY,
+        flipX,
+        hand: { x: isHoPhi ? 14 : 6, y: insert && isHoPhi ? -8 : 10, rotation: idleAngle },
+        kick: 0,
+        approach: 0,
+      };
+    }
+
+    const local = sampleFrame - beat.at;
+    const aim = contactPose(index, flipX, beat.point, beat.angles[index], beat.reach[index]);
+    const approach = beat.swap
+      ? ramp(local, [-beat.load, -4, 0, beat.hold, beat.hold + beat.recover], [0, 0.35, 1, 1, 0], ease)
+      : ramp(local, [-beat.load, -7, 0, beat.hold, beat.hold + beat.recover], [0, -0.15, 1, 1, 0], ease);
+    const kick = ramp(local, [beat.hold, beat.hold + 7, beat.hold + beat.recover], [0, 1, 0], settle);
+    const dir = flipX ? 1 : -1;
+    const burstBack = beat.at === snowBurstAt ? kick * 125 : kick * 54;
+    const chamber = isHoPhi ? (beat.heavy ? 24 : 18) : (beat.heavy ? 22 : -14);
+    const rawRot = idleAngle + (aim.hand.rotation - idleAngle) * approach
+      + chamber * ramp(local, [-beat.load, -7, 0], [0, 1, 0], ease)
+      + (isHoPhi ? 18 : 20) * kick;
+
+    return {
+      x: beat.swap ? idleX : idleX + (aim.x - idleX) * approach + dir * burstBack,
+      yStand: idleY - (beat.at === snowBurstAt ? 10 : 18) * kick,
+      flipX,
+      hand: {
+        x: (isHoPhi ? 14 : 6) + (aim.hand.x - (isHoPhi ? 14 : 6)) * approach,
+        y: 10 + (aim.hand.y - 10) * approach + kick * 10,
+        // Clamp Hồ Phỉ rotation to >= 8° so the saber blade never points backward across his face
+        rotation: isHoPhi ? Math.max(8, Math.min(78, rawRot)) : rawRot,
+      },
+      kick,
+      approach,
+      _sideSign: baseSide,
+    };
+  };
+
+  const hpNow = fighterPose(frame, 0, active);
+  const mnpNow = fighterPose(frame, 1, active);
+
+  // Sky PhantomSilhouettes opacity & crack progress for 3 past-era echoes (509..765)
+  const phantom1Op = !insert && frame >= 509 && frame < 577 ? ramp(frame, [509, 521, 560, 577], [0, 0.36, 0.34, 0]) : 0;
+  const phantom1Crack = ramp(frame, [554, 576], [0, 1], settle);
+  const phantom2Op = !insert && frame >= 577 && frame < 637 ? ramp(frame, [577, 589, 622, 637], [0, 0.38, 0.34, 0]) : 0;
+  const phantom2Crack = ramp(frame, [616, 636], [0, 1], settle);
+  const phantom3Op = !insert && frame >= 637 && frame < 765 ? ramp(frame, [637, 650, 744, 765], [0, 0.36, 0.34, 0]) : 0;
+  const phantom3Crack = ramp(frame, [740, 764], [0, 1], settle);
 
   return (
     <ParallaxStage layerMode="plate" slug="tuyet-son-ch00" overscan showFxLayer={false}
-      zoom={zoom + (active && !insert ? strikeZoom(age, active.hold === 1 ? 0.04 : 0.075) : 0)}
-      transformOrigin={origin} shakeX={Math.sin(f * 3.2) * shake} shakeY={Math.cos(f * 3.2) * shake * 0.5}
-      particleType="snow" particleCount={insert ? 30 : 65} particleIntensity={0.66}>
-      {duelSlugs.map((slug, index) => {
-        const left = index === 0;
-        const idleX = (left ? 587 + glide : 1331 + glide * 0.55) + (insert && left ? 50 : 0);
-        const idleY = left ? 942 : 925;
-        const chamber = left ? (active?.hold === 1 ? 34 : -35) : (active?.hold === 8 ? 22 : -24);
-        const aim = active && contactPose(index, active.point, active.angles[index], active.reach[index]);
-        const approach = active ? ramp(age, [-27, -10, 0, active.hold, active.end], [0, -0.2, 1, 1, 0], ease) : 0;
-        const kick = active ? ramp(age, [active.hold, active.hold + 8, active.end], [0, 1, 0], settle) : 0;
-        const idleAngle = insert && left ? ramp(frame, [0, 10, 23], [-44, -20, 8], ease)
-          : (left ? -19 : 12) + Math.sin(f * (left ? 0.034 : 0.023)) * 5;
-        const x = aim ? idleX + (aim.x - idleX) * approach + (left ? -1 : 1) * kick * 52 : idleX;
+      zoom={zoom + (active && !insert ? strikeZoom(age, active.heavy ? 0.065 : 0.04) : 0)}
+      transformOrigin={origin} shakeX={Math.sin(f * 3.5) * shake} shakeY={Math.cos(f * 3.5) * shake * 0.5}
+      particleType="snow" particleCount={insert ? 36 : 95} particleIntensity={0.85}>
+
+      {/* Diagonal blizzard wind streaks + cold breath puffs */}
+      {!insert && (
+        <svg width={1920} height={1080} style={svgStyle}>
+          {Array.from({ length: 10 }, (_, idx) => {
+            const cy = 120 + idx * 82;
+            const travel = ((frame * (26 + (idx % 3) * 8) + idx * 230) % 2400) - 240;
+            return (
+              <line key={idx} x1={travel} y1={cy} x2={travel + 190} y2={cy + 34}
+                stroke="#eef7ff" strokeWidth={1.6 + (idx % 2)} strokeLinecap="round" opacity={0.18} />
+            );
+          })}
+          {/* Cold white breath puffs during pre-clash standoff (96..310) */}
+          {frame >= reveal && frame < 312 && [hpNow, mnpNow].map((fighter, idx) => {
+            const p = ((frame + idx * 22) % 44) / 44;
+            const dir = fighter.flipX ? -1 : 1;
+            const bx = fighter.x + dir * (38 + p * 46);
+            const by = fighter.yStand - 258 - p * 18;
+            return (
+              <ellipse key={`breath-${idx}`} cx={bx} cy={by} rx={8 + p * 14} ry={5 + p * 8}
+                fill="#f2f9ff" opacity={Math.sin(p * Math.PI) * 0.34} />
+            );
+          })}
+        </svg>
+      )}
+
+      {/* 3 Sequential Shattering Past-Era PhantomSilhouettes in the snowy sky (509..765) */}
+      {phantom1Op > 0.01 && (
+        <PhantomSilhouettes tone="cyan" opacity={phantom1Op}>
+          <div style={{ position: 'absolute', inset: 0, filter: 'blur(0.5px)' }}>
+            <CharacterRig slug="a-thanh" archetype="female" x={680} yStand={445} scale={0.56}
+              expression="neutral" action="idle" handPose="grip" propType="bamboo_staff" showProp
+              handGesture={{ x: 22, y: -14, rotation: 58 }} showMotionFx={false} showFaceFx={false} />
+            <svg width={1920} height={1080} style={svgStyle}>
+              <EnergyWake from={{ x: 750, y: 265 }} to={{ x: 1320, y: 210 }} age={frame - 514}
+                color="#98F5C2" core="#E8FFF5" speed={16} size={14} bend={22} />
+              {phantom1Crack > 0.01 && (
+                <g stroke="#E6F7FF" strokeWidth={2.4} opacity={phantom1Crack}>
+                  <path d="M 650 185 L 740 245 L 705 310 L 810 355" fill="none" />
+                  <path d="M 960 175 L 1030 235 L 995 290 L 1110 325" fill="none" />
+                </g>
+              )}
+            </svg>
+          </div>
+        </PhantomSilhouettes>
+      )}
+
+      {phantom2Op > 0.01 && (
+        <PhantomSilhouettes tone="gold" opacity={phantom2Op}>
+          <div style={{ position: 'absolute', inset: 0 }}>
+            <CharacterRig slug="kieu-phong" archetype="male" x={660} yStand={475} scale={0.54}
+              expression="neutral" action="idle" handPose="palm"
+              handGesture={{ x: 28, y: -18, rotation: -12 }} showMotionFx={false} showFaceFx={false} />
+            <div style={{ position: 'absolute', inset: 0, transform: 'translate(100px, 78px) scale(0.84)', transformOrigin: '735px 360px' }}>
+              <DragonPalmRelease age={frame - 580} x={735} y={360} duration={54} />
+            </div>
+            {phantom2Crack > 0.01 && (
+              <svg width={1920} height={1080} style={svgStyle}>
+                <g stroke="#FFF1C4" strokeWidth={2.6} opacity={phantom2Crack}>
+                  <path d="M 690 210 L 785 280 L 745 350 L 860 385" fill="none" />
+                  <path d="M 980 180 L 1070 245 L 1020 315 L 1165 360" fill="none" />
+                </g>
+              </svg>
+            )}
+          </div>
+        </PhantomSilhouettes>
+      )}
+
+      {phantom3Op > 0.01 && (
+        <PhantomSilhouettes tone="cyan" opacity={phantom3Op}>
+          <div style={{ position: 'absolute', inset: 0 }}>
+            {[740, 960, 1180].map((mx, idx) => (
+              <React.Fragment key={mx}>
+                <Img src={staticFile('dao-cu/sung-hoa-mai-silhouette.svg')} style={{
+                  position: 'absolute', left: mx - 18, top: 298, width: 230, height: 78,
+                }} />
+                <CharacterRig slug="linh-nha-thanh" x={mx} yStand={446} scale={0.55}
+                  action="idle" expression="neutral" handPose="grip"
+                  handGesture={{ x: 16, y: -32, rotation: -38 }} showMotionFx={false} showFaceFx={false} />
+                {frame >= 696 + idx * 3 && frame <= 718 + idx * 3 && (
+                  <svg width={1920} height={1080} style={svgStyle}>
+                    <g transform={`translate(${mx + 206} 318)`}
+                      opacity={ramp(frame - (696 + idx * 3), [0, 3, 16], [0.95, 1, 0])}>
+                      <path d="M-6 0 L24 -12 L18 -2 L48 0 L20 6 L26 14 Z" fill="#ffe6a3" />
+                      <ellipse cx={26} cy={-4} rx={24} ry={12} fill="#dbe9f4" opacity={0.45} />
+                    </g>
+                  </svg>
+                )}
+              </React.Fragment>
+            ))}
+            {phantom3Crack > 0.01 && (
+              <svg width={1920} height={1080} style={svgStyle}>
+                <g stroke="#E6F7FF" strokeWidth={2.5} opacity={phantom3Crack}>
+                  <path d="M 730 180 L 820 250 L 785 320 L 900 375" fill="none" />
+                  <path d="M 1050 170 L 1130 245 L 1090 315 L 1230 360" fill="none" />
+                </g>
+              </svg>
+            )}
+          </div>
+        </PhantomSilhouettes>
+      )}
+
+      {/* Weapon trails during active beats & cross-slashes */}
+      {!insert && active && (
+        <svg width={1920} height={1080} style={svgStyle}>
+          {([0, 1] as const).map((idx) => (
+            <WeaponTrail key={idx} frame={frame} start={active.at - 7} end={active.at + 4}
+              sample={(at, reach) => weaponPoint({
+                ...fighterPose(at, idx, active),
+                scale: swordScale,
+                archetype: duelArchetypes[idx],
+              }, reach)}
+              reach={214} width={idx === 0 ? 52 : 34}
+              color={idx === 0 ? '#68C4F2' : '#F2C057'} core="#FFFFFF" />
+          ))}
+        </svg>
+      )}
+
+      {/* 3-shadow GhostTrailLayer for Cross-Slash Swaps (382..434) */}
+      <GhostTrailLayer
+        active={isSwapWindow}
+        lags={[3, 6, 9]}
+        renderGhost={(lag) => {
+          const gFrame = frame - lag;
+          return ([0, 1] as const).map((idx) => {
+            const gPose = fighterPose(gFrame, idx, active);
+            return (
+              <CharacterRig key={`${duelSlugs[idx]}-swap-${lag}`} slug={duelSlugs[idx]} archetype={duelArchetypes[idx]}
+                flipX={gPose.flipX} x={gPose.x} yStand={gPose.yStand} scale={swordScale} action="idle"
+                expression="angry" handPose="grip" propType={duelProps[idx]} showProp showMotionFx={false} showFaceFx={false}
+                handGesture={gPose.hand} />
+            );
+          });
+        }}
+      />
+
+      {/* Hồ Phỉ (ice aura) & Miêu Nhân Phượng (gold aura) */}
+      {([0, 1] as const).map((idx) => {
+        const isHoPhi = idx === 0;
+        const p = isHoPhi ? hpNow : mnpNow;
+        const bodyShake = isBladeLock ? Math.sin(frame * 2.9 + idx * 1.4) * 2.2 : 0;
         return (
-          <CharacterRig key={slug} slug={slug} archetype={duelArchetypes[index]} flipX={!left}
-            x={x} yStand={idleY - 18 * kick} scale={swordScale} action="idle"
-            expression={left ? 'angry' : kick > 0.55 ? 'angry' : 'neutral'} handPose="grip"
-            propType={duelProps[index]} showProp showMotionFx={false}
-            handGesture={{
-              x: aim ? aim.hand.x * approach : 0,
-              y: aim ? aim.hand.y * approach + kick * 12 : insert ? -21 : 0,
-              rotation: aim ? idleAngle + (aim.hand.rotation - idleAngle) * approach
-                + chamber * ramp(age, [-27, -10, 0], [0, 1, 0], ease) + 23 * kick : idleAngle,
-            }} />
+          <ContourQiAura
+            key={duelSlugs[idx]}
+            tone={isHoPhi ? 'ice' : 'gold'}
+            variant={isHoPhi ? 'blizzard_saber' : 'golden_sword'}
+            x={p.x + bodyShake}
+            yStand={p.yStand}
+            scale={swordScale}
+            active={!insert && (Boolean(active) || isBladeLock || isSwapWindow || isBurstSlide)}
+            intensity={isBladeLock ? 1.3 : active ? 1.15 : 1.0}
+            seed={`${duelSlugs[idx]}-sc02`}
+          >
+            <CharacterRig
+              slug={duelSlugs[idx]}
+              archetype={duelArchetypes[idx]}
+              flipX={p.flipX}
+              x={p.x + bodyShake}
+              yStand={p.yStand}
+              scale={swordScale}
+              action="idle"
+              expression={isHoPhi || isBladeLock || p.kick > 0.4 ? 'angry' : 'neutral'}
+              handPose="grip"
+              propType={duelProps[idx]}
+              showProp
+              showMotionFx={false}
+              showFaceFx={false}
+              handGesture={p.hand}
+            />
+          </ContourQiAura>
         );
       })}
+
+      {/* CrownTitleBadges for opening standoff (reveal + 24 .. summit + 24), auto-hidden during rapid clashes */}
+      {!insert && (
+        <>
+          <CrownTitleBadge
+            text="Hồ Phỉ"
+            tone="navy"
+            x={hpNow.x}
+            y={hpNow.yStand - 465 * swordScale}
+            startFrame={reveal + 24}
+            endFrame={peak + 24}
+          />
+          <CrownTitleBadge
+            text="Miêu Nhân Phượng"
+            tone="gold"
+            x={mnpNow.x}
+            y={mnpNow.yStand - 465 * swordScale}
+            startFrame={reveal + 24}
+            endFrame={peak + 24}
+          />
+        </>
+      )}
+
+      {/* Sparks, clashes, blade-lock crackling sparks & snow carving trenches */}
       {active && !insert && (
         <>
-          {active.hold === 1 ? (
+          <WeaponClashFX frame={frame} clashStartFrame={active.at} x={active.point.x} y={scaledClashY(active.point.y)}
+            seedPrefix={`ch00-${active.at}`} />
+          {isBladeLock && (
             <svg width={1920} height={1080} style={svgStyle}>
-              <g transform={`translate(${active.point.x} ${active.point.y})`}
-                opacity={ramp(age, [-1, 0, 3, 12], [0, 1, 0.9, 0])}>
-                <path d="M-85 27 Q-38 8 0 0 Q28 -17 55 -42" stroke="#eef8f4" strokeWidth={4} fill="none" />
-                {[0, 1, 2, 3].map((index) => (
-                  <path key={index} stroke="#ffce7b" strokeWidth={3} strokeLinecap="round"
-                    d={`M${age * 4 + index * 8} ${-age * 2 - index * 6} l${9 + index * 8} ${-8 - index * 3}`} />
-                ))}
-              </g>
-              <ImpactBloom x={active.point.x} y={active.point.y} age={age} color="#BDDCE6" radius={70} strength={0.73} />
+              {Array.from({ length: 6 }, (_, sIdx) => {
+                const ang = ((frame * 0.7 + sIdx * 1.05) % (Math.PI * 2));
+                const len = 18 + (sIdx % 3) * 14 + Math.sin(frame * 1.4 + sIdx) * 8;
+                const lockY = scaledClashY(668);
+                return (
+                  <line key={sIdx}
+                    x1={960 + Math.cos(ang) * 6} y1={lockY + Math.sin(ang) * 6}
+                    x2={960 + Math.cos(ang) * len} y2={lockY + Math.sin(ang) * len}
+                    stroke={sIdx % 2 === 0 ? '#FFE69C' : '#FFFFFF'} strokeWidth={2.6} strokeLinecap="round"
+                    opacity={0.65 + 0.35 * Math.sin(frame * 1.9 + sIdx)} />
+                );
+              })}
             </svg>
-          ) : <WeaponClashFX frame={f} clashStartFrame={active.offset} x={active.point.x} y={active.point.y}
-            seedPrefix={`ch00-${active.offset}`} />}
+          )}
           <svg width={1920} height={1080} style={svgStyle}>
-            <Dust age={age - active.hold - 5} x={active.point.x - 246} y={940} color="#f2faff" />
-            <Dust age={age - active.hold - 7} x={active.point.x + 238} y={923} color="#f2faff" />
+            <Dust age={age - active.hold - 4} x={active.point.x - 260} y={940} color="#f2faff" />
+            <Dust age={age - active.hold - 6} x={active.point.x + 250} y={923} color="#f2faff" />
           </svg>
         </>
+      )}
+
+      {isBurstSlide && (
+        <svg width={1920} height={1080} style={svgStyle}>
+          <GroundSweep age={frame - snowBurstAt} x={hpNow.x + 40} y={942} direction={-1} color="#eef7ff" />
+          <GroundSweep age={frame - snowBurstAt} x={mnpNow.x - 40} y={925} direction={1} color="#eef7ff" />
+        </svg>
+      )}
+      {hoPhiSwapped && (
+        <svg width={1920} height={1080} style={svgStyle}>
+          <GroundSweep age={frame - 394} x={960} y={942} color="#dceeff" />
+        </svg>
       )}
     </ParallaxStage>
   );
@@ -377,8 +902,8 @@ export const QingMemory: React.FC<{ frame: number }> = ({ frame }) => {
       <Img src={staticFile('dao-cu/sung-hoa-mai-silhouette.svg')} style={{
         position: 'absolute', left: x - 21, top: 683 - 12 * recoil, width: 455, height: 152,
       }} />
-      <CharacterRig slug="linh-nha-thanh" x={x} yStand={949} scale={1.12}
-        action="idle" expression="angry" handPose="grip" showMotionFx={false}
+      <CharacterRig slug="linh-nha-thanh" x={x} yStand={949} scale={1.12} preserveScale
+        action="idle" expression="angry" handPose="grip" showMotionFx={false} showFaceFx={false}
         handGesture={{ x: 17, y: -39 - recoil * 10, rotation: -45 }} />
       {age >= 0 && (
         <svg width={1920} height={1080} style={svgStyle}>

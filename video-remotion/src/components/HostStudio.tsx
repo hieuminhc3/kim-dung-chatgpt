@@ -150,8 +150,9 @@ export const HostStudio: React.FC<HostStudioProps> = ({
         slug="nguoi-dan-it"
         archetype="modern_host"
         x={hostX}
-        yStand={hostYStand}
-        scale={hostScale}
+        yStand={hostYStand - 14}
+        scale={hostScale * 0.88}
+        preserveScale
         flipX={hostFlipX}
         expression={expression}
         action={sceneId ? 'idle' : action}

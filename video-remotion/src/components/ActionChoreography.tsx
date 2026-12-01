@@ -1,6 +1,6 @@
 import React from 'react';
 import { Easing, interpolate } from 'remotion';
-import { ARCHETYPE_PIVOTS, type CharacterArchetype } from '../config/characterAnimations';
+import { ARCHETYPE_PIVOTS, STAGE_CHARACTER_SCALE, type CharacterArchetype } from '../config/characterAnimations';
 
 export type Point = { x: number; y: number };
 export type HandGesture = Point & { rotation: number };
@@ -29,19 +29,21 @@ type RigPlacement = {
 
 export function handPoint({ x, yStand, scale, hand, archetype, flipX }: RigPlacement): Point {
   const { handFront, groundShadow } = ARCHETYPE_PIVOTS[archetype];
+  const s = scale * STAGE_CHARACTER_SCALE;
   return {
-    x: x + (flipX ? -1 : 1) * (handFront[0] - groundShadow[0] + hand.x) * scale,
-    y: yStand + (handFront[1] - groundShadow[1] + hand.y) * scale,
+    x: x + (flipX ? -1 : 1) * (handFront[0] - groundShadow[0] + hand.x) * s,
+    y: yStand + (handFront[1] - groundShadow[1] + hand.y) * s,
   };
 }
 
 export function weaponPoint(rig: RigPlacement, reach: number): Point {
   const pivot = handPoint(rig);
+  const s = rig.scale * STAGE_CHARACTER_SCALE;
   // The painted prop axis is rotated by 28 degrees on the rig artboard.
   const angle = (28 + rig.hand.rotation) * Math.PI / 180;
   return {
-    x: pivot.x + (rig.flipX ? -1 : 1) * Math.sin(angle) * reach * rig.scale,
-    y: pivot.y - Math.cos(angle) * reach * rig.scale,
+    x: pivot.x + (rig.flipX ? -1 : 1) * Math.sin(angle) * reach * s,
+    y: pivot.y - Math.cos(angle) * reach * s,
   };
 }
 

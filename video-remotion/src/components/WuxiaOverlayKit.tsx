@@ -7,8 +7,19 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import { STAGE_CHARACTER_SCALE, STAGE_GROUND_REF_Y } from '../config/characterAnimations';
+import {
+  getVariantContourFilter,
+  renderVariantBackLayer,
+  renderVariantFrontLayer,
+  resolveAuraVariant,
+  type AuraPalette,
+  type ContourQiVariant,
+} from './CharacterAuraStyles';
 import { PortraitMedallion } from './PortraitMedallion';
 import { detailFont, revealText, titleFont } from './typography';
+
+export type { ContourQiVariant };
 
 export const WUXIA_PALETTE = {
   paperLight: '#EEE2C4',
@@ -1603,13 +1614,14 @@ export const PowerMeterBar: React.FC<PowerMeterBarProps> = ({
 };
 
 // ---------------------------------------------------------------------------
-// 12. CharacterRimGlow
+// 12. CharacterRimGlow (opt-in ONLY during active combat or qi/palm release)
 // ---------------------------------------------------------------------------
 export type CharacterRimGlowProps = React.PropsWithChildren<{
   x?: number;
   y?: number;
   ringAt?: number;
   color?: string;
+  /** Opt-in only: set true ONLY when the character is fighting or unleashing a palm/qi strike. */
   active?: boolean;
 }>;
 
@@ -1619,11 +1631,11 @@ export const CharacterRimGlow: React.FC<CharacterRimGlowProps> = ({
   y = 935,
   ringAt,
   color = '#F6D27A99',
-  active = true,
+  active = false,
 }) => {
   const frame = useCurrentFrame();
   const showRing =
-    ringAt !== undefined && frame >= ringAt && frame < ringAt + 20;
+    active && ringAt !== undefined && frame >= ringAt && frame < ringAt + 20;
 
   const ringProgress = showRing
     ? interpolate(frame - ringAt, [0, 20], [0, 1], {
@@ -1793,13 +1805,14 @@ export const RoleSpeechTag: React.FC<RoleSpeechTagProps> = ({
       ? interpolate(endFrame - frame, [0, 6], [0, 1], clampOpts)
       : 1;
   const opacity = Math.min(enter, exit);
+  const adjustedY = Math.round(STAGE_GROUND_REF_Y - (STAGE_GROUND_REF_Y - y) * STAGE_CHARACTER_SCALE);
 
   return (
     <div
       style={{
         position: 'absolute',
         left: x,
-        top: y,
+        top: adjustedY,
         zIndex: 48,
         transform: `translate(-50%, calc(-100% + ${(1 - enter) * 10}px))`,
         opacity,
@@ -1899,6 +1912,209 @@ export const RoleSpeechTag: React.FC<RoleSpeechTagProps> = ({
           </svg>
         </div>
       )}
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// 14. ContourQiAura (3-layer character-specific martial-art aura + contour bloom)
+// Opt-in ONLY for active combat/dueling or charging/unleashing qi/palm strikes.
+// ---------------------------------------------------------------------------
+export type ContourQiTone = 'jade' | 'gold' | 'ice' | 'violet' | 'ember';
+
+export type ContourQiAuraProps = React.PropsWithChildren<{
+  x: number;
+  yStand: number;
+  scale?: number;
+  /** Opt-in only: set true ONLY during active combat/duel clashes or palm/qi strikes. */
+  active?: boolean;
+  tone?: ContourQiTone;
+  /** Character-specific martial-art aura silhouette & particle style. Auto-resolved from seed if omitted. */
+  variant?: ContourQiVariant;
+  intensity?: number;
+  seed?: string;
+}>;
+
+const CONTOUR_QI_PALETTES: Record<ContourQiTone, AuraPalette> = {
+  jade: { inner: '#D8FFE8', outer: '#62D89A', glow: '#98F5C2', accent: '#3AC281' },
+  gold: { inner: '#FFF3C4', outer: '#F2C057', glow: '#FFE18C', accent: '#E89B2D' },
+  ice: { inner: '#DCF4FF', outer: '#68C4F2', glow: '#AEE4FF', accent: '#3CA4DF' },
+  violet: { inner: '#F2E4FF', outer: '#B997F5', glow: '#D9C2FF', accent: '#9A6BE8' },
+  ember: { inner: '#FFE0B8', outer: '#F2884B', glow: '#FFB884', accent: '#E85A2A' },
+};
+
+export const ContourQiAura: React.FC<ContourQiAuraProps> = ({
+  children,
+  x,
+  yStand,
+  scale = 1,
+  active = false,
+  tone = 'jade',
+  variant,
+  intensity = 1,
+  seed = 'qi-aura',
+}) => {
+  const frame = useCurrentFrame();
+  const reactId = React.useId().replace(/[^a-zA-Z0-9_-]/g, '');
+
+  if (!active) {
+    return (
+      <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
+        {children}
+      </div>
+    );
+  }
+
+  const resolvedVariant = resolveAuraVariant(variant, seed);
+  const palette = CONTOUR_QI_PALETTES[tone];
+  const uid = `${seed.replace(/[^a-zA-Z0-9_-]/g, '')}-${reactId}`;
+  const phase = random(`${seed}-phase`) * Math.PI * 2;
+  // Breathing rhythm with exact ±14% amplitude
+  const breath = Math.sin(frame * 0.11 + phase);
+  const pulse = 1 + 0.14 * breath;
+  const effectiveIntensity = Math.max(0.15, Math.min(1.6, intensity * pulse));
+  const effectiveScale = scale * STAGE_CHARACTER_SCALE;
+
+  const cx = x;
+  const cy = yStand - 185 * effectiveScale;
+  const contourFilter = getVariantContourFilter(resolvedVariant, effectiveScale, pulse, palette);
+
+  const auraCtx = {
+    variant: resolvedVariant,
+    frame,
+    cx,
+    cy,
+    yStand,
+    scale: effectiveScale,
+    pulse,
+    phase,
+    intensity: effectiveIntensity,
+    palette,
+    seed,
+    uid,
+  };
+
+  return (
+    <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
+      {/* Layer 1: Character-specific back aura geometry */}
+      <svg
+        width="1920"
+        height="1080"
+        viewBox="0 0 1920 1080"
+        style={{ position: 'absolute', inset: 0 }}
+      >
+        {renderVariantBackLayer(auraCtx)}
+      </svg>
+
+      {/* Layer 2: Character silhouette contour bloom */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          pointerEvents: 'none',
+          filter: contourFilter,
+        }}
+      >
+        {children}
+      </div>
+
+      {/* Layer 3: Character-specific foreground wrapping arcs & signature particles */}
+      <svg
+        width="1920"
+        height="1080"
+        viewBox="0 0 1920 1080"
+        style={{ position: 'absolute', inset: 0 }}
+      >
+        {renderVariantFrontLayer(auraCtx)}
+      </svg>
+    </div>
+  );
+};
+
+// ---------------------------------------------------------------------------
+// 15. CrownTitleBadge (Thẻ danh hiệu gắn phía trên trán/đỉnh đầu)
+// ---------------------------------------------------------------------------
+export type CrownTitleTone = 'crimson' | 'navy' | 'jade' | 'gold';
+
+export interface CrownTitleBadgeProps {
+  text: string;
+  x: number;
+  y: number;
+  startFrame?: number;
+  endFrame?: number;
+  tone?: CrownTitleTone;
+  scale?: number;
+}
+
+const CROWN_BADGE_TONES: Record<CrownTitleTone, string> = {
+  crimson: '#74221A',
+  navy: '#223A54',
+  jade: '#275242',
+  gold: '#7A5418',
+};
+
+export const CrownTitleBadge: React.FC<CrownTitleBadgeProps> = ({
+  text,
+  x,
+  y,
+  startFrame = 0,
+  endFrame,
+  tone = 'crimson',
+  scale = 1,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  if (frame < startFrame || (endFrame !== undefined && frame >= endFrame)) {
+    return null;
+  }
+
+  const age = frame - startFrame;
+  const pop = spring({
+    frame: age,
+    fps,
+    config: { damping: 12, stiffness: 230, mass: 0.65 },
+  });
+  const popScale = 0.72 + pop * 0.28;
+  const enterOpacity = interpolate(age, [0, 4], [0, 1], clampOpts);
+  const exitOpacity =
+    endFrame !== undefined
+      ? interpolate(endFrame - frame, [0, 6], [0, 1], clampOpts)
+      : 1;
+
+  const adjustedY = Math.round(STAGE_GROUND_REF_Y - (STAGE_GROUND_REF_Y - y) * STAGE_CHARACTER_SCALE);
+  const adjustedScale = scale * 0.9;
+
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: x,
+        top: adjustedY,
+        zIndex: 47,
+        transform: `translate(-50%, -50%) scale(${(popScale * adjustedScale).toFixed(4)})`,
+        opacity: enterOpacity * exitOpacity,
+        pointerEvents: 'none',
+      }}
+    >
+      <div
+        style={{
+          padding: '5px 18px 6px',
+          borderRadius: 12,
+          background: CROWN_BADGE_TONES[tone],
+          border: '3px solid #28130E',
+          boxShadow: 'inset 0 2px 0 #FFFFFF33, 0 6px 14px #160A0766',
+          fontFamily: detailFont,
+          fontSize: 27,
+          fontWeight: 800,
+          lineHeight: 1.12,
+          color: '#FFFFFF',
+          whiteSpace: 'nowrap',
+          textShadow: '0 1px 2px #1A0A07B0',
+        }}
+      >
+        {text}
+      </div>
     </div>
   );
 };

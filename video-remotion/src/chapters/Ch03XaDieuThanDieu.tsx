@@ -17,6 +17,8 @@ import { ParallaxStage } from '../components/ParallaxStage';
 import { revealText } from '../components/typography';
 import { SCENE_DURATIONS, SCENE_SPEECH_INTERVALS, VIDEO_FPS } from '../config/timings';
 import {
+  ContourQiAura,
+  CrownTitleBadge,
   FloatingPortraitBadge,
   ImpactFrameFlash,
   InkBrushIntroCard,
@@ -82,7 +84,7 @@ const Scene14MongolSteppe: React.FC = () => {
         </ParallaxStage>
       ) : (
         <ParallaxStage layerMode="plate" slug="thao-nguyen-mong-co" panX={interpolate(frame, [200, dur], [-30, 30])}>
-          <CharacterRig slug="quach-tinh-tre" archetype="male" x={580} yStand={950} scale={1.06} expression="neutral" action="idle" />
+          <CharacterRig slug="quach-tinh-tre" archetype="male" x={580} yStand={950} scale={1.06} expression="neutral" action="idle" showFaceFx={false} />
           <FloatingPortraitBadge slug="thiet-moc-chan" name="Thiết Mộc Chân" subtitle="Thành Cát Tư Hãn" x={1320} y={500} appearFrame={220} />
         </ParallaxStage>
       )}
@@ -148,8 +150,19 @@ const Scene15FiveGreats: React.FC = () => {
       {technique ? (
         <ParallaxStage layerMode="plate" slug="dinh-nui-bien-may-hoang-hon" zoom={1.18 + strikeZoom(frame - technique.at, 0.091)}
           transformOrigin="780px 690px" showFxLayer={false} particleType="mist" particleCount={12} particleIntensity={0.34} {...palmShake(frame - technique.at)}>
-          <QiAction age={frame - technique.at} slug={technique.slug} archetype={technique.archetype}
-            mode={technique.mode} x={655} yStand={925} scale={1.14} />
+          <ContourQiAura
+            x={655}
+            yStand={925}
+            scale={1.14}
+            active
+            tone={technique.slug === 'quach-tinh-tre' ? 'gold' : technique.slug === 'nhat-dang' ? 'jade' : 'ice'}
+            variant={technique.slug === 'quach-tinh-tre' ? 'mountain_qi' : technique.slug === 'nhat-dang' ? 'zen_lotus' : 'six_meridians'}
+            intensity={1.15}
+            seed={`sc15-${technique.slug}`}
+          >
+            <QiAction age={frame - technique.at} slug={technique.slug} archetype={technique.archetype}
+              mode={technique.mode} x={655} yStand={925} scale={1.14} />
+          </ContourQiAura>
           <WoodenSkillPlaque
             text={technique.label}
             subtext={technique.name}
@@ -186,8 +199,10 @@ const Scene15FiveGreats: React.FC = () => {
           )}
           <FloatingPortraitBadge slug="chu-ba-thong" name="Song Thủ Hỗ Bác" subtitle="Chu Bá Thông" x={960} y={335} size={130} appearFrame={brothersAt} />
 
-          <CharacterRig slug="quach-tinh-tre" archetype="male" x={580} yStand={950} scale={1.06} expression="neutral" action="talk" talking={talking} />
-          <CharacterRig slug="hoang-dung-tre" archetype="female" x={1320} yStand={950} scale={1.06} flipX expression="happy" action="idle" propType="bamboo_staff" />
+          <CharacterRig slug="quach-tinh-tre" archetype="male" x={580} yStand={950} scale={1.06} expression="neutral" action="talk" talking={talking} showFaceFx={false} />
+          <CharacterRig slug="hoang-dung-tre" archetype="female" x={1320} yStand={950} scale={1.06} flipX expression="happy" action="idle" propType="bamboo_staff" showFaceFx={false} />
+          <CrownTitleBadge text="Quách Tĩnh" x={580} y={452} startFrame={1085} endFrame={quachAt - PALM_WINDUP - 6} tone="gold" />
+          <CrownTitleBadge text="Hoàng Dung" x={1320} y={452} startFrame={1085} endFrame={quachAt - PALM_WINDUP - 6} tone="jade" />
         </ParallaxStage>
       )}
 
@@ -292,37 +307,46 @@ const Scene16ReturnOfCondor: React.FC = () => {
                 showMotionFx={false}
               />
             </PhantomSilhouettes>
-            <QiAction age={palmAge} slug="duong-qua" mode="sorrow" x={608} yStand={950} scale={1.15} />
+            <ContourQiAura x={608} yStand={950} scale={1.15} active tone="violet" variant="heavy_surge" intensity={1.15} seed="sc16-sorrow">
+              <QiAction age={palmAge} slug="duong-qua" mode="sorrow" x={608} yStand={950} scale={1.15} />
+            </ContourQiAura>
           </>
         ) : (<>
           <ActionLayer>
             <WeaponTrail frame={frame} start={strike - 9} end={strike + 8}
               sample={(at, reach) => weaponPoint(ironAt(at), reach)} reach={208} width={75} color="#8d9dad" core="#edf0ec" decay={14} />
           </ActionLayer>
-          <CharacterRig
-          slug="duong-qua"
-          archetype="male"
-          x={iron.x} yStand={iron.yStand} scale={iron.scale}
-          expression={swordShot ? 'angry' : 'sad'}
-          action="idle" handPose={frame >= 255 ? 'grip' : 'none'} handGesture={iron.hand} showMotionFx={false}
-          propType="heavy_iron_sword"
-          showProp={frame >= 255}
-        />
-        {frame >= 255 && <CharacterRig
-          slug="tieu-long-nu"
-          archetype="female"
-          x={swordShot ? 1395 : 1300}
-          yStand={950}
-          scale={1.06}
-          flipX
-          expression="neutral"
-          action="idle"
-        />}
-        <ActionLayer>
-          <GroundSweep age={frame - strike - 5} x={744} y={954} color="#d9e4e7" />
-          <ImpactBloom {...weaponPoint(ironAt(strike + 6), 212)} age={frame - strike - 6}
-            color="#BCD7E3" radius={74} strength={0.69} />
-        </ActionLayer>
+          <ContourQiAura x={iron.x} yStand={iron.yStand} scale={iron.scale} active={swordShot} tone="ice" variant="heavy_surge" intensity={1.15} seed="sc16-duongqua">
+            <CharacterRig
+              slug="duong-qua"
+              archetype="male"
+              x={iron.x} yStand={iron.yStand} scale={iron.scale}
+              expression={swordShot ? 'angry' : 'sad'}
+              action="idle" handPose={frame >= 255 ? 'grip' : 'none'} handGesture={iron.hand} showMotionFx={false} showFaceFx={false}
+              propType="heavy_iron_sword"
+              showProp={frame >= 255}
+            />
+          </ContourQiAura>
+          {frame >= 255 && (
+            <CharacterRig
+              slug="tieu-long-nu"
+              archetype="female"
+              x={swordShot ? 1395 : 1300}
+              yStand={950}
+              scale={1.06}
+              flipX
+              expression="neutral"
+              action="idle"
+              showFaceFx={false}
+            />
+          )}
+          <CrownTitleBadge text="Dương Quá" x={iron.x} y={435} startFrame={260} endFrame={strike - 62} tone="navy" />
+          <CrownTitleBadge text="Tiểu Long Nữ" x={1300} y={455} startFrame={260} endFrame={strike - 62} tone="jade" />
+          <ActionLayer>
+            <GroundSweep age={frame - strike - 5} x={744} y={954} color="#d9e4e7" />
+            <ImpactBloom {...weaponPoint(ironAt(strike + 6), 212)} age={frame - strike - 6}
+              color="#BCD7E3" radius={74} strength={0.69} />
+          </ActionLayer>
         </>)}
       </ParallaxStage>
 
@@ -393,11 +417,14 @@ const Scene17Xiangyang1259: React.FC = () => {
         shakeX={Math.sin((frame - hitAt) * 2.9) * impact * 5} shakeY={impact * -2.2}
         zoom={ramp(frame, [throwAt - 35, throwAt - 6, hitAt + 5, hitAt + 34], [1.045, 1.14, 1.14, 1.06], settle)}
         transformOrigin="977px 710px">
-        <CharacterRig slug="duong-qua" {...motion} expression={frame < throwAt - 10 ? 'neutral' : 'angry'}
-          action="idle" handPose={frame < throwAt ? 'grip' : 'palm'} handGesture={motion.hand} showMotionFx={false} />
+        <ContourQiAura x={motion.x} yStand={motion.yStand} scale={motion.scale} active={frame >= throwAt - 28 && frame <= hitAt + 14} tone="violet" variant="heavy_surge" intensity={1.12} seed="sc17-duongqua">
+          <CharacterRig slug="duong-qua" {...motion} expression={frame < throwAt - 10 ? 'neutral' : 'angry'}
+            action="idle" handPose={frame < throwAt ? 'grip' : 'palm'} handGesture={motion.hand} showMotionFx={false} showFaceFx={false} />
+        </ContourQiAura>
         <CharacterRig slug="linh-mong-co" archetype="male" x={1240 + 71 * recoil} yStand={948 - 29 * recoil}
           scale={0.96} flipX expression={recoil > 0.2 ? 'fearful' : 'neutral'} action="idle"
-          handPose={recoil > 0.2 ? 'palm' : 'none'} handGesture={{ x: -10 + recoil * 19, y: -37 - recoil * 65, rotation: -36 }} />
+          handPose={recoil > 0.2 ? 'palm' : 'none'} handGesture={{ x: -10 + recoil * 19, y: -37 - recoil * 65, rotation: -36 }} showFaceFx={false} />
+        <CrownTitleBadge text="Dương Quá" x={motion.x} y={445} startFrame={16} endFrame={throwAt - 22} tone="navy" />
         <FloatingPortraitBadge slug="dai-han-mong-kha" name="Đại Hãn Mông Kha" subtitle="1259 · Tử trận" x={1420} y={480} appearFrame={20} opacity={frame >= hitAt ? 0.34 : 1} />
 
         {/* Cờ Mông Cổ gãy đổ */}
@@ -485,8 +512,8 @@ const Scene18ForgeSecrets: React.FC = () => {
               opacity: 0.53 + 0.13 * Math.sin((frame - forge) * 0.31) + 0.32 * hammerGlow }} />}>
             {closeForge ? <ForgeCloseup age={frame - forge} /> : (
               <>
-                <CharacterRig slug="quach-tinh-gia" archetype="angular_mature" x={580} yStand={950} scale={1.06} expression="sad" action="idle" />
-                <CharacterRig slug="hoang-dung-gia" archetype="female" x={1320} yStand={950} scale={1.06} flipX expression="sad" action="idle" />
+                <CharacterRig slug="quach-tinh-gia" archetype="angular_mature" x={580} yStand={950} scale={1.06} expression="sad" action="idle" showFaceFx={false} />
+                <CharacterRig slug="hoang-dung-gia" archetype="female" x={1320} yStand={950} scale={1.06} flipX expression="sad" action="idle" showFaceFx={false} />
               </>
             )}
           </ParallaxStage>
@@ -539,8 +566,10 @@ const Scene19XiangyangFall1273: React.FC = () => {
       <ParallaxStage layerMode="plate" slug="thanh-tuong-duong-master" zoom={zoom} particleType="embers" particleCount={68}
         particleIntensity={0.72} plateFilter="brightness(.86) saturate(.84)"
         ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 50% 62%,transparent 29%,#35232f86)' }} />}>
-        <CharacterRig slug="quach-tinh-gia" archetype="angular_mature" x={820} yStand={950} scale={1.06} expression="sad" action="idle" />
-        <CharacterRig slug="hoang-dung-gia" archetype="female" x={1100} yStand={950} scale={1.06} flipX expression="sad" action="idle" />
+        <CharacterRig slug="quach-tinh-gia" archetype="angular_mature" x={820} yStand={950} scale={1.06} expression="sad" action="idle" showFaceFx={false} />
+        <CharacterRig slug="hoang-dung-gia" archetype="female" x={1100} yStand={950} scale={1.06} flipX expression="sad" action="idle" showFaceFx={false} />
+        <CrownTitleBadge text="Quách Tĩnh" x={820} y={450} startFrame={30} endFrame={dur - 20} tone="gold" />
+        <CrownTitleBadge text="Hoàng Dung" x={1100} y={450} startFrame={36} endFrame={dur - 20} tone="jade" />
         <FloatingPortraitBadge slug="quach-pha-lo" name="Quách Phá Lỗ" x={1335} y={435} size={110} appearFrame={quachAt} />
       </ParallaxStage>
 

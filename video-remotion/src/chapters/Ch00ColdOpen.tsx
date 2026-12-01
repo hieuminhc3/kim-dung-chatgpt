@@ -13,9 +13,10 @@ import { detailFont, revealText } from '../components/typography';
 import { cueFrame, cueWordFrames } from '../config/sceneCues';
 import { SCENE_DURATIONS, VIDEO_FPS } from '../config/timings';
 import { duelOffsets, guardDropLags, PalaceAction, PalaceAnticipation, PalaceBambooDetail, palaceRearDropLags,
-  palaceTeaserEnd, QingMemory, ramp, SnowDuel } from './Ch00Staging';
+  palaceTeaserEnd, QingMemory, ramp, snowBurstAt, SnowDuel } from './Ch00Staging';
 import {
   CharacterRimGlow,
+  ContourQiAura,
   ImpactFrameFlash,
   InkBrushIntroCard,
   NonLinearCounter,
@@ -56,15 +57,36 @@ const Scene01: React.FC = () => {
     <AbsoluteFill>
       <SceneAudio scene="SC-01" cues={[
         ambience('ch00_pond', 0, SCENE_DURATIONS['SC-01'], 0.33),
+        sfx('qing_formation', 12, 0.24, 48),
         sfx('war_drum', 6, 0.17, 22),
-        sfx('bamboo_whoosh', palaceAdvance - 3, 0.19, 15),
-        sfx('ch00_stone_1', palaceAdvance + 8, 0.19, 12),
+        // 4 chuỗi hành động lướt chữ Z & xoay vòng kiếm khí trúc (382..480)
+        sfx('bamboo_whoosh', palaceAdvance + 3, 0.24, 16),
+        sfx('combat_bamboo_tap', palaceAdvance + 11, 0.26, 10),
+        sfx('combat_blade_pass', palaceAdvance + 16, 0.22, 12),
+        sfx('bamboo_whoosh', palaceAdvance + 27, 0.27, 16),
+        sfx('combat_bamboo_tap', palaceAdvance + 35, 0.28, 10),
+        sfx('combat_blade_pass', palaceAdvance + 40, 0.24, 12),
+        sfx('bamboo_whoosh', palaceAdvance + 55, 0.28, 16),
+        sfx('combat_bamboo_tap', palaceAdvance + 62, 0.26, 10),
+        sfx('combat_blade_pass', palaceAdvance + 68, 0.24, 12),
         sfx('war_drum', palaceStrike - 45, 0.21, 26),
-        sfx('bamboo_whoosh', palaceStrike - 6, 0.47, 21),
-        sfx('sword_clash', palaceStrike, 0.37, 21),
-        combatCue('wood', palaceStrike, 0.26),
-        ...guardDropLags.map((lag, index) => sfx(`ch00_stone_${index + 1}`, palaceStrike + lag, [0.48, 0.39, 0.47][index], 21)),
-        ...palaceRearDropLags.map((lag, index) => sfx('weapons_drop', palaceStrike + lag, [0.21, 0.12][index], 22)),
+        sfx('bamboo_whoosh', palaceStrike - 24, 0.34, 18),
+        sfx('combat_bamboo_tap', palaceStrike - 14, 0.30, 10),
+        sfx('combat_blade_pass', palaceStrike - 8, 0.28, 12),
+        sfx('bamboo_whoosh', palaceStrike - 5, 0.38, 20),
+        sfx('qi_wave', palaceStrike, 0.36, 30),
+        combatCue('qi', palaceStrike, 0.22),
+        sfx('sword_clash', palaceStrike, 0.32, 21),
+        combatCue('wood', palaceStrike, 0.24),
+        // 7 tiếng binh khí đồng & giáp trụ rơi rải rác sau đòn đánh bật
+        sfx('weapons_drop', palaceStrike + 10, 0.32, 22),
+        sfx('sword_ring', palaceStrike + 16, 0.24, 18),
+        sfx('ch00_stone_1', palaceStrike + guardDropLags[0], 0.38, 20),
+        sfx('weapons_drop', palaceStrike + 24, 0.28, 22),
+        sfx('ch00_stone_2', palaceStrike + guardDropLags[1], 0.35, 20),
+        sfx('sword_ring', palaceStrike + 33, 0.21, 18),
+        sfx('ch00_stone_3', palaceStrike + guardDropLags[2], 0.36, 20),
+        ...palaceRearDropLags.map((lag, index) => sfx('weapons_drop', palaceStrike + lag, [0.24, 0.19][index], 22)),
       ]} />
       {teaser ? <PalaceAnticipation /> : <PalaceAction strike={palaceStrike} advance={palaceAdvance} />}
       <SceneTransitionOverlay mode="gold-flash" durationInFrames={14} startFrame={0} />
@@ -85,7 +107,7 @@ const Scene01: React.FC = () => {
         x={960}
         top={96}
       />
-      <ImpactFrameFlash frame={frame} impactAt={palaceStrike} duration={2} x={940} y={640} />
+      <ImpactFrameFlash frame={frame} impactAt={palaceStrike} duration={2} x={920} y={640} />
       <NonLinearCounter
         label="ĐÁNH BẠI"
         from={1}
@@ -114,17 +136,38 @@ const Scene02: React.FC = () => {
     <AbsoluteFill>
       <SceneAudio scene="SC-02" cues={[
         sfx('time_rewind_scroll', rewind, 0.48),
-        ambience('ch00_summit', reveal, SCENE_DURATIONS['SC-02'], 0.32),
-        sfx('sword_ring', reveal + 4, 0.3),
-        sfx('sword_clash', summit + duelOffsets[0], 0.52),
-        sfx('sword_ring', summit + duelOffsets[1], 0.43),
-        sfx('sword_clash', summit + duelOffsets[2], 0.56),
-        ...duelOffsets.map((at, index) => combatCue('ring', summit + at + 2, index === 1 ? 0.11 : 0.20)),
-        sfx('blizzard_wind', summit + duelOffsets[2] + 11, 0.17),
+        ambience('ch00_summit', reveal, SCENE_DURATIONS['SC-02'], 0.22),
+        ambience('blizzard_wind', reveal, SCENE_DURATIONS['SC-02'], 0.20),
+        combatCue('draw', reveal + 30, 0.22),
+        sfx('sword_ring', reveal + 38, 0.26),
+        // 12+ tiếng va thép đa sắc thái suốt 9 + 4 nhịp giao đấu
+        sfx('sword_clash', 318, 0.44),
+        sfx('combat_blade_pass', 335, 0.28),
+        sfx('sword_ring', 342, 0.36),
+        sfx('sword_clash', 366, 0.46),
+        sfx('combat_blade_pass', 388, 0.32),
+        sfx('sword_clash', 394, 0.48),
+        sfx('combat_steel_tail', 400, 0.26),
+        sfx('combat_blade_pass', 416, 0.32),
+        sfx('sword_ring', 422, 0.46),
+        sfx('sword_clash', 448, 0.44),
+        sfx('combat_steel_tail', 466, 0.32),
+        sfx('sword_clash', snowBurstAt, 0.54),
+        sfx('qi_wave', snowBurstAt, 0.28),
+        sfx('combat_debris', snowBurstAt + 4, 0.28),
+        sfx('ch00_stone_1', snowBurstAt + 8, 0.24),
+        sfx('sword_clash', 535, 0.46),
+        sfx('dragon_roar', 582, 0.15),
+        sfx('sword_ring', 595, 0.42),
+        sfx('sword_clash', 665, 0.46),
+        sfx('ch00_stone_2', 672, 0.24),
+        sfx('musket_volley', 700, 0.24),
+        sfx('sword_clash', 735, 0.48),
+        sfx('combat_steel_tail', 741, 0.28),
       ]} />
       {shotAge >= 0 && shotAge < 24
-        ? <SnowDuel frame={shotAge} peak={summit} insert />
-        : <SnowDuel frame={frame} peak={summit} />}
+        ? <SnowDuel frame={shotAge} peak={summit} insert reveal={reveal} />
+        : <SnowDuel frame={frame} peak={summit} reveal={reveal} />}
       <InkBrushIntroCard
         startFrame={reveal + 24}
         endFrame={reveal + 130}
@@ -137,11 +180,11 @@ const Scene02: React.FC = () => {
       <WoodenSkillPlaque
         text="HỒ GIA ĐAO ⚔ MIÊU GIA KIẾM"
         startFrame={summit}
-        endFrame={summit + duelOffsets[2] - 8}
+        endFrame={snowBurstAt - 8}
         x={960}
         top={96}
       />
-      <ImpactFrameFlash frame={frame} impactAt={summit + duelOffsets[2]} duration={2} x={1059} y={640} />
+      <ImpactFrameFlash frame={frame} impactAt={snowBurstAt} duration={2} x={960} y={664} />
       <SceneTransitionOverlay mode="push-bar" startFrame={reveal} durationInFrames={14} />
       {jump < 73 && (
         <AbsoluteFill style={{
@@ -174,6 +217,30 @@ const hostReturn = memoryStart + 3 * memoryLength;
 const palmRelease = cueFrame('SC-03', 'tiệm cận thần thánh', 719) - 3;
 const palmStart = palmRelease - PALM_WINDUP;
 const palmReturn = palmRelease + PALM_RECOVERY;
+
+const OpeningHookCard: React.FC<{ frame: number }> = ({ frame }) => (
+  <ParchmentCard
+    accentBarColor="#C29023"
+    style={{
+      margin: '48px 12px 0',
+      padding: '22px 26px 24px',
+      opacity: ramp(frame, [20, 34, hostQuestion - 8, hostQuestion], [0, 1, 1, 0]),
+      transform: `translateY(${ramp(frame, [20, 36], [16, 0], easeOut)}px)`,
+    }}
+  >
+    <div style={{ font: `680 22px/1.12 ${detailFont}`, letterSpacing: '0.06em', color: '#814b39' }}>
+      CHƯƠNG MỞ ĐẦU
+    </div>
+    <div style={{ marginTop: 8, font: `640 44px/1.05 ${scrollSerif}`, color: '#2E2111' }}>
+      <SpokenText startFrame={cueFrame('SC-03', 'kiếm hiệp Kim Dung', 95)} color="#2E2111" accentColor="#B8352A">
+        Nghịch lý Kim Dung
+      </SpokenText>
+    </div>
+    <div style={{ marginTop: 10, font: `560 25px/1.24 ${detailFont}`, color: '#5F4B3B' }}>
+      2.200 năm võ học · Suy tàn hay tiến hóa?
+    </div>
+  </ParchmentCard>
+);
 
 const OpeningQuestion: React.FC = () => (
   <ParchmentCard
@@ -290,8 +357,10 @@ const Scene03: React.FC = () => {
             zoom={ramp(palmAge, [-PALM_WINDUP, -8, 2, 34], [1.29, 1.39, 1.39, 1.25], easeOut)}
             transformOrigin="764px 696px" particleType="bamboo_leaves" particleCount={14} particleIntensity={0.3}
             {...palmShake(palmAge)}>
-            <CharacterRimGlow x={675} y={917} ringAt={palmRelease} color="#F6D27ACC">
-              <HangLongPalm age={palmAge} x={675} yStand={917} scale={1.13} />
+            <CharacterRimGlow x={675} y={917} ringAt={palmRelease} color="#F6D27ACC" active>
+              <ContourQiAura x={675} yStand={917} scale={1.13} active tone="gold" variant="dragon_flame" intensity={1.18} seed="sc03-hanglong">
+                <HangLongPalm age={palmAge} x={675} yStand={917} scale={1.13} />
+              </ContourQiAura>
             </CharacterRimGlow>
           </ParallaxStage>
           <WoodenSkillPlaque
@@ -317,7 +386,7 @@ const Scene03: React.FC = () => {
           ]}
           lampOnFrame={16} showMotionFx={false} zoom={zoom}
           transformOrigin={showDiagram ? '665px 578px' : '464px 640px'}
-          wallSlot={showDiagram ? <HostDiagram frame={frame} /> : showQuestion ? <OpeningQuestion /> : null}
+          wallSlot={showDiagram ? <HostDiagram frame={frame} /> : showQuestion ? <OpeningQuestion /> : frame >= 20 ? <OpeningHookCard frame={frame} /> : null}
           ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 39% 60%, transparent 40%, #101a2944)' }} />}
         />
       )}
@@ -352,26 +421,26 @@ const CoupletText: React.FC<{ frame: number }> = ({ frame }) => {
   return (
     <>
       <div style={{
-        font: `550 39px ${scrollSerif}`, color: gold,
+        font: `610 38px ${scrollSerif}`, color: '#8E2820',
         opacity: heading, translate: `0 ${9 * (1 - heading)}px`,
       }}>Đôi câu đối</div>
-      <div style={{ marginTop: 15, font: `500 31px/1.52 ${scrollSerif}`, whiteSpace: 'nowrap' }}>
+      <div style={{ marginTop: 14, font: `550 30px/1.5 ${scrollSerif}`, whiteSpace: 'nowrap' }}>
         {coupletLines.map(({ text, fallback, wordFrames }) => (
           <div key={text}>
-            <SpokenText startFrame={fallback} wordFrames={wordFrames} color={ivory} accentColor={gold}>{text}</SpokenText>
+            <SpokenText startFrame={fallback} wordFrames={wordFrames} color="#2E2111" accentColor="#B8352A">{text}</SpokenText>
           </div>
         ))}
       </div>
-      <div style={{ position: 'relative', marginTop: 23, paddingTop: 18 }}>
+      <div style={{ position: 'relative', marginTop: 22, paddingTop: 16 }}>
         <div style={{
-          position: 'absolute', inset: '0 0 auto', height: 1, background: '#d5b99274',
+          position: 'absolute', inset: '0 0 auto', height: 1.5, background: '#9D6B4E75',
           transformOrigin: 'left', scale: `${rule} 1`,
         }} />
         <div style={{
           display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12,
         }}>
           <div style={{
-            color: gold, font: `610 27px/1.12 ${detailFont}`,
+            color: '#6E3B18', font: `660 26px/1.12 ${detailFont}`,
             opacity: footer, translate: `0 ${8 * (1 - footer)}px`,
           }}>Việt Nữ Kiếm · 1970</div>
           <RubberStamp text="1970" startFrame={vietNuAt + 6} inline size="sm" angle={-4} />
@@ -386,36 +455,38 @@ const AuthorShelf: React.FC<{ frame: number }> = ({ frame }) => {
   const age = showCouplet ? frame - coupletAt : frame;
   const shelfStampAt = cueFrame('SC-04', 'mười lăm bộ tiểu thuyết', 126) + 12;
   return (
-    <div style={{
-      position: 'relative',
-      color: ivory, margin: '32px 8px', padding: '26px 23px',
-      background: 'linear-gradient(145deg,#46322c,#302a2a)', border: '2px solid #d1b48991',
-      borderRadius: 10, opacity: ramp(age, [0, 14], [0, 1]),
-      transform: `translateY(${ramp(age, [0, 15], [22, 0], easeOut)}px)`,
-    }}>
+    <ParchmentCard
+      accentBarColor="#9D6B4E"
+      style={{
+        margin: '32px 8px',
+        padding: '24px 23px',
+        opacity: ramp(age, [0, 14], [0, 1]),
+        transform: `translateY(${ramp(age, [0, 15], [22, 0], easeOut)}px)`,
+      }}
+    >
       {showCouplet ? <CoupletText frame={frame} /> : (
         <>
           <div style={{ position: 'absolute', top: 14, right: 14, pointerEvents: 'none', zIndex: 2 }}>
             <RubberStamp text="15 BỘ TRUYỆN" startFrame={shelfStampAt} endFrame={coupletAt} inline size="sm" angle={-5} />
           </div>
-          <div style={{ display: 'flex', gap: 21, alignItems: 'center' }}>
-            <Img src={portrait('kim-dung')} style={{ width: 102, height: 102, borderRadius: '50%' }} />
+          <div style={{ display: 'flex', gap: 20, alignItems: 'center' }}>
+            <Img src={portrait('kim-dung')} style={{ width: 98, height: 98, borderRadius: '50%', border: '2px solid #9D6B4E' }} />
             <div>
-              <div style={{ font: `550 60px ${scrollSerif}` }}>
-                <SpokenText startFrame={cueFrame('SC-04', 'Kim Dung', 100)} color={gold} accentColor={ivory}>Kim Dung</SpokenText>
+              <div style={{ font: `620 56px ${scrollSerif}` }}>
+                <SpokenText startFrame={cueFrame('SC-04', 'Kim Dung', 100)} color="#8E2820" accentColor="#C29023">Kim Dung</SpokenText>
               </div>
-              <div style={{ font: `600 26px/1.12 ${detailFont}` }}>
-                <SpokenText startFrame={cueFrame('SC-04', 'mười lăm bộ tiểu thuyết', 126)} color={ivory} accentColor={gold}>
+              <div style={{ font: `630 25px/1.15 ${detailFont}` }}>
+                <SpokenText startFrame={cueFrame('SC-04', 'mười lăm bộ tiểu thuyết', 126)} color="#2E2111" accentColor="#B8352A">
                   15 bộ tiểu thuyết · 1955–1972
                 </SpokenText>
               </div>
             </div>
           </div>
           <Img src={staticFile('dao-cu/ke-15-bo-truyen-kim-dung.svg')}
-            style={{ width: '100%', height: 136, objectFit: 'contain', marginTop: 20 }} />
+            style={{ width: '100%', height: 136, objectFit: 'contain', marginTop: 18, filter: 'drop-shadow(0 4px 10px #2E211138)' }} />
         </>
       )}
-    </div>
+    </ParchmentCard>
   );
 };
 

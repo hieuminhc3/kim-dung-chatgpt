@@ -47,7 +47,8 @@ function renderChapter(chapter) {
   const path = `out/${chapter.chapterId}`;
   run(remotion, [
     'render', entrypoint, chapter.compositionId, `${path}.tmp.mp4`,
-    '--codec=h264', '--crf=18', '--image-format=jpeg', '--jpeg-quality=95',
+    '--codec=h264', '--crf=15', '--pixel-format=yuv420p', '--color-space=bt709',
+    '--x264-preset=slow', '--image-format=png',
     '--audio-codec=aac', '--audio-bitrate=256k', '--sample-rate=48000',
     '--for-seamless-aac-concatenation', '--concurrency=6', '--log=warn',
   ]);

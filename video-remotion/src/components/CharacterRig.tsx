@@ -14,6 +14,7 @@ import {
   ARCHETYPE_PIVOTS,
   ARTBOARD_HEIGHT,
   ARTBOARD_WIDTH,
+  STAGE_CHARACTER_SCALE,
   type ActionAnimSpec,
   type ActionState,
   type CharacterArchetype,
@@ -67,10 +68,14 @@ export interface CharacterRigProps {
   hasBeard?: boolean;
   /** Có bật hiệu ứng nét động (vệt kiếm, tia giật mình, bụi tiếp đất, hit-flash) không */
   showMotionFx?: boolean;
+  /** Có bật lớp hiệu ứng mặt fx_face/*.png (vd dấu gân máu, giọt mồ hôi, bóng u ám) không (mặc định true) */
+  showFaceFx?: boolean;
   /** Frame bắt đầu của trạng thái hiện tại để kích hoạt spring (mặc định 0) */
   stateStartFrame?: number;
   /** Thời lượng đoạn hiện tại (dùng cho action === 'exit') */
   stateDurationFrames?: number;
+  /** Bỏ qua hệ số thu nhỏ STAGE_CHARACTER_SCALE toàn cục (vd cảnh cận đặc tả bàn dẫn hoặc súng kíp). */
+  preserveScale?: boolean;
 }
 
 interface TorsoSample {
@@ -461,8 +466,10 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
   talking,
   hasBeard = false,
   showMotionFx = true,
+  showFaceFx = true,
   stateStartFrame = 0,
   stateDurationFrames = 60,
+  preserveScale = false,
 }) => {
   const globalFrame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -846,6 +853,7 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
   const left = Math.round(x - ARTBOARD_WIDTH / 2);
   const top = Math.round(yStand - pivots.groundShadow[1]);
 
+  const effectiveScale = preserveScale ? scale : scale * STAGE_CHARACTER_SCALE;
   const headTransform = `translate(${headTranslateX.toFixed(2)}px, ${headTranslateY.toFixed(2)}px) rotate(${headRotateDeg.toFixed(2)}deg) scale(${headScaleX.toFixed(4)}, ${headScaleY.toFixed(4)})`;
   const torsoTransform = `translateY(${torsoNow.torsoTranslateY.toFixed(2)}px) rotate(${torsoNow.torsoRotateDeg.toFixed(2)}deg) scale(${torsoNow.torsoScaleX.toFixed(4)}, ${torsoNow.torsoScaleY.toFixed(4)})`;
   const handTransform = `translate(${handTranslateX.toFixed(2)}px, ${handTranslateY.toFixed(2)}px) rotate(${handRotateDeg.toFixed(2)}deg) scale(${interpolate(handPop, [0, 1], [0.45, 1]).toFixed(4)})`;
@@ -860,7 +868,7 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
         height: ARTBOARD_HEIGHT,
         opacity: torsoNow.rootOpacity,
         transformOrigin: toOrigin(pivots.groundShadow),
-        transform: `translate(${torsoNow.rootX.toFixed(2)}px, ${torsoNow.rootY.toFixed(2)}px) scaleX(${flipX ? -scale * torsoNow.rootScale : scale * torsoNow.rootScale}) scaleY(${scale * torsoNow.rootScale})`,
+        transform: `translate(${torsoNow.rootX.toFixed(2)}px, ${torsoNow.rootY.toFixed(2)}px) scaleX(${flipX ? -effectiveScale * torsoNow.rootScale : effectiveScale * torsoNow.rootScale}) scaleY(${effectiveScale * torsoNow.rootScale})`,
       }}
     >
       {/* Z = 0: Bóng tiếp đất (co giãn nghịch đảo khi nhân vật nhún/nhảy) */}
@@ -904,7 +912,7 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
       >
         <Img src={staticFile(`${baseDir}/base/03_head_base.png`)} style={layerStyle} />
 
-        {exprSpec.useGloom && (
+        {showFaceFx && exprSpec.useGloom && (
           <Img
             src={staticFile(`${baseDir}/fx_face/04_gloom_shadow.png`)}
             style={layerStyle}
@@ -949,7 +957,7 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
           style={layerStyle}
         />
 
-        {exprSpec.useSweat && (
+        {showFaceFx && exprSpec.useSweat && (
           <Img
             src={staticFile(`${baseDir}/fx_face/fx_sweat.png`)}
             style={{
@@ -959,7 +967,7 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
             }}
           />
         )}
-        {exprSpec.useVein && (
+        {showFaceFx && exprSpec.useVein && (
           <Img
             src={staticFile(`${baseDir}/fx_face/fx_vein.png`)}
             style={{

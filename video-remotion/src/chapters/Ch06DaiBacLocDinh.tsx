@@ -16,6 +16,7 @@ import { cueFrame } from '../config/sceneCues';
 import { SCENE_DURATIONS, SCENE_SPEECH_INTERVALS, VIDEO_FPS } from '../config/timings';
 import {
   BalanceScaleDiagram,
+  CrownTitleBadge,
   FloatingPortraitBadge,
   GhostTrailLayer,
   ImpactFrameFlash,
@@ -266,6 +267,8 @@ const Scene34WeiXiaobaoPalace: React.FC = () => {
         <CharacterRig slug="vi-tieu-bao" archetype="youth" x={runX} yStand={950} scale={1.06} expression="happy"
           action={escape ? 'walk_hop' : 'hold'} handPose={escape ? 'none' : 'hold'} talking={talking} stateStartFrame={escape ? flee : 0} />
         <CharacterRig slug="vua-khang-hy" archetype="youth" x={1040} yStand={950} scale={1.06} expression="neutral" action="idle" />
+        <CrownTitleBadge text="Vi Tiểu Bảo" x={560} y={392} startFrame={20} endFrame={nun} tone="crimson" scale={0.92} />
+        <CrownTitleBadge text="Vua Khang Hy" x={1040} y={392} startFrame={20} endFrame={nun} tone="gold" scale={0.92} />
         <FloatingPortraitBadge slug="ngao-bai" name="Ngao Bái" subtitle="Bị bắt trong Ngự thư phòng" x={1440} y={500} appearFrame={420} />
       </ParallaxStage>
 
@@ -398,6 +401,7 @@ const Scene35CannonsVsKungfu: React.FC = () => {
           particleCount={65}
         >
           <CharacterRig slug="vi-tieu-bao" archetype="youth" x={540} yStand={950} scale={1.06} expression="happy" action="wave" propType="dagger" showProp />
+          <CrownTitleBadge text="Lộc Đỉnh Công · Vi Tiểu Bảo" x={540} y={392} startFrame={battle + 6} endFrame={dur - 12} tone="crimson" scale={0.94} />
           <SvgPropShowcase src="dao-cu/co-than-long.svg" x={1390} y={448} width={220} height={210} appearFrame={battle} />
           <SvgPropShowcase src="dao-cu/hong-y-dai-phao.svg" x={1280} y={640} width={400} height={280} appearFrame={620} label="Pháo kích đảo Thần Long" />
           <CannonDischarge x={1427} y={623} age={recoil} />

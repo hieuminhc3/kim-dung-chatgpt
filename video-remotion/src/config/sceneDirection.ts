@@ -2,7 +2,7 @@ import { cueFrame } from './sceneCues';
 import type { SceneId } from './timings';
 
 export type SceneLook = 'ink' | 'jade' | 'gold' | 'steel' | 'ember' | 'snow' | 'studio';
-export type Ambience = 'room' | 'bamboo' | 'ridge' | 'fire' | 'shore';
+export type Ambience = 'bamboo' | 'ridge' | 'fire' | 'shore';
 type AmbienceWindow = { sound: Ambience; from?: number; to?: number };
 
 type SceneDirection = {
@@ -23,9 +23,9 @@ export const sceneDirection: Record<SceneId, SceneDirection> = {
   'SC-01': { look: 'jade' },
   'SC-02': { look: 'snow' },
   'SC-03': { look: 'studio', ambience: [
-    { sound: 'room', to: hostMemory + 10 }, { sound: 'ridge', from: hostMemory - 7 },
+    { sound: 'ridge', from: hostMemory - 7 },
   ] },
-  'SC-04': { look: 'gold', drift: -10, ambience: 'room' },
+  'SC-04': { look: 'gold', drift: -10 },
 
   'SC-05': { look: 'ink', drift: 7 },
   'SC-06': { look: 'jade', ambience: 'bamboo' },
@@ -48,41 +48,41 @@ export const sceneDirection: Record<SceneId, SceneDirection> = {
   'SC-17': { look: 'gold', drift: 13, ambience: 'ridge' },
   'SC-18': { look: 'ember', ambience: 'fire' },
   'SC-19': { look: 'ember', ambience: 'fire' },
-  'SC-20': { look: 'studio', drift: -10, ambience: 'room' },
+  'SC-20': { look: 'studio', drift: -10 },
 
   'SC-21': { look: 'jade', drift: 12, ambience: 'ridge' },
   'SC-22': { look: 'gold' },
   'SC-23': { look: 'ink', drift: -7 },
-  'SC-24': { look: 'studio', drift: -10, ambience: 'room' },
+  'SC-24': { look: 'studio', drift: -10 },
   'SC-25': { look: 'jade', ambience: 'ridge' },
   'SC-26': { look: 'steel', ambience: 'ridge' },
 
   'SC-27': { look: 'ember', ambience: 'fire' },
   'SC-28': { look: 'ember', ambience: 'fire' },
-  'SC-29': { look: 'steel', drift: 12, ambience: 'room' },
+  'SC-29': { look: 'steel', drift: 12 },
   'SC-30': { look: 'gold' },
 
   'SC-31': { look: 'ember', ambience: [
-    { sound: 'ridge', to: 647 }, { sound: 'room', from: 631 },
+    { sound: 'ridge', to: 647 },
   ] },
   'SC-32': { look: 'ink', drift: -7 },
   'SC-33': { look: 'gold' },
-  'SC-34': { look: 'gold', drift: 12, ambience: 'room' },
+  'SC-34': { look: 'gold', drift: 12 },
   'SC-35': { look: 'steel', ambience: [
-    { sound: 'room', to: navalBattle + 8 }, { sound: 'shore', from: navalBattle - 9 },
+    { sound: 'shore', from: navalBattle - 9 },
   ] },
 
   'SC-36': { look: 'ink', drift: -7 },
-  'SC-37': { look: 'gold', ambience: 'room' },
+  'SC-37': { look: 'gold' },
   'SC-38': { look: 'snow' },
   'SC-39': { look: 'snow' },
 
   'SC-40': { look: 'ink', drift: 7 },
-  'SC-41': { look: 'studio', drift: -9, ambience: 'room' },
+  'SC-41': { look: 'studio', drift: -9 },
   'SC-42': { look: 'gold', ambience: [
     { sound: 'bamboo', to: finalePalm + 8 }, { sound: 'ridge', from: finaleEnsemble - 6 },
   ] },
-  'SC-43': { look: 'studio', ambience: 'room' },
+  'SC-43': { look: 'studio' },
 };
 
 type ShotAccent = {

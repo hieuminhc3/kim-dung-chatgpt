@@ -16,7 +16,7 @@ import { revealText } from '../components/typography';
 import { cueFrame, cueWordFrames } from '../config/sceneCues';
 import { SCENE_DURATIONS, VIDEO_FPS } from '../config/timings';
 import {
-  CharacterRimGlow,
+  ContourQiAura,
   ImpactFrameFlash,
   KeywordCallout,
   PowerMeterBar,
@@ -292,10 +292,15 @@ const Scene42GrandFinaleMontage: React.FC = () => {
         >
           {frame < palmAt ? (
             <CharacterRig slug="a-thanh" archetype="female" x={900} yStand={942} scale={1.22}
-              expression="neutral" action="hold" handPose="grip" propType="bamboo_staff" showProp />
+              expression="neutral" action="hold" handPose="grip" propType="bamboo_staff" showProp showFaceFx={false} />
           ) : openingPalm ? (
-            casting ? <HangLongPalm age={age} x={682} yStand={924} scale={1.12} />
-              : <CharacterRig slug="kieu-phong" x={682} yStand={924} scale={1.12} expression="neutral" action="idle" />
+            casting ? (
+              <ContourQiAura x={682} yStand={924} scale={1.12} active tone="gold" variant="dragon_flame" intensity={1.18} seed="sc42-hanglong">
+                <HangLongPalm age={age} x={682} yStand={924} scale={1.12} />
+              </ContourQiAura>
+            ) : (
+              <CharacterRig slug="kieu-phong" x={682} yStand={924} scale={1.12} expression="neutral" action="idle" showFaceFx={false} />
+            )
           ) : frame < choiceAt ? (
             <>
               <ActionLayer>
@@ -303,13 +308,24 @@ const Scene42GrandFinaleMontage: React.FC = () => {
                   sample={(at, reach) => weaponPoint(swordPose(at), reach)} reach={216} width={49}
                   color="#BCD9D7" core="#FFF1CD" />
               </ActionLayer>
-              <CharacterRig slug="lenh-ho-xung" x={sword.x} yStand={sword.yStand} scale={sword.scale}
-                expression={Math.abs(frame - swordAt) < 13 ? 'angry' : 'neutral'} action="idle" handPose="grip"
-                handGesture={sword.hand} propType="slender_jade_sword" showProp showMotionFx={false} />
+              <ContourQiAura
+                x={sword.x}
+                yStand={sword.yStand}
+                scale={sword.scale}
+                active={frame >= swordAt - 20 && frame <= swordAt + 24}
+                tone="ice"
+                variant="nine_swords"
+                intensity={1.12}
+                seed="sc42-lhx"
+              >
+                <CharacterRig slug="lenh-ho-xung" x={sword.x} yStand={sword.yStand} scale={sword.scale}
+                  expression={Math.abs(frame - swordAt) < 13 ? 'angry' : 'neutral'} action="idle" handPose="grip"
+                  handGesture={sword.hand} propType="slender_jade_sword" showProp showMotionFx={false} showFaceFx={false} />
+              </ContourQiAura>
             </>
           ) : (
             <CharacterRig slug="ho-phi" x={930} yStand={946} scale={1.28} expression="sad" action="hold"
-              handPose="grip" propType="saber_dao" showProp handGesture={{ x: 8, y: 18, rotation: 57 }} />
+              handPose="grip" propType="saber_dao" showProp handGesture={{ x: 8, y: 18, rotation: 57 }} showFaceFx={false} />
           )}
         </ParallaxStage>
       ) : (
@@ -329,33 +345,23 @@ const Scene42GrandFinaleMontage: React.FC = () => {
         {heroes.map((hero, index) => {
           const distance = index - 6;
           const arrive = revealText(frame - ensembleAt - Math.abs(distance) * 3, 18);
-          const isCenterRow = index >= 4 && index <= 8;
-          const rig = (
-            <CharacterRig
-              slug={hero.slug}
-              archetype={hero.arch}
-              x={hero.x + distance * (arrive - 1) * 6}
-              yStand={hero.y + (1 - arrive) * 28}
-              scale={hero.s * (0.97 + arrive * 0.03)}
-              flipX={hero.flip}
-              hasBeard={hero.beard}
-              expression={frame >= honorAt + 40 + index * 2 ? 'happy' : 'neutral'}
-              action="idle"
-            />
-          );
+          const heroX = hero.x + distance * (arrive - 1) * 6;
+          const heroY = hero.y + (1 - arrive) * 28;
+          const heroScale = hero.s * (0.97 + arrive * 0.03);
           return (
             <AbsoluteFill key={hero.slug} style={{ opacity: arrive }}>
-              {isCenterRow ? (
-                <CharacterRimGlow
-                  x={hero.x}
-                  y={hero.y}
-                  ringAt={index === 6 ? honorAt + 12 : undefined}
-                  color="#F6D27A99"
-                  active={frame >= honorAt}
-                >
-                  {rig}
-                </CharacterRimGlow>
-              ) : rig}
+              <CharacterRig
+                slug={hero.slug}
+                archetype={hero.arch}
+                x={heroX}
+                yStand={heroY}
+                scale={heroScale}
+                flipX={hero.flip}
+                hasBeard={hero.beard}
+                expression={frame >= honorAt + 40 + index * 2 ? 'happy' : 'neutral'}
+                action="idle"
+                showFaceFx={false}
+              />
             </AbsoluteFill>
           );
         })}

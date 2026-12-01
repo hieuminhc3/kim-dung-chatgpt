@@ -14,6 +14,8 @@ import { cueFrame } from '../config/sceneCues';
 import { SCENE_DURATIONS, SCENE_SPEECH_INTERVALS, VIDEO_FPS } from '../config/timings';
 import {
   CharacterRimGlow,
+  ContourQiAura,
+  CrownTitleBadge,
   FloatingPortraitBadge,
   ImpactFrameFlash,
   InkBrushIntroCard,
@@ -90,7 +92,7 @@ const Scene27ChivalrousIsland: React.FC = () => {
           : question ? (
             <>
               <CharacterRig slug="thach-pha-thien" archetype="youth" x={660} yStand={921} scale={1.10}
-                expression="neutral" action="idle" />
+                expression="neutral" action="idle" showFaceFx={false} />
               <Inscription clarity={0} compact />
             </>
           ) : (
@@ -166,13 +168,32 @@ const Scene28ShiPotian: React.FC = () => {
         {inCloseup ? <Inscription clarity={clarity} /> : (
           <>
             {frame < collapse && <Inscription clarity={clarity} compact />}
-            <CharacterRimGlow x={606} y={943} ringAt={release} color="#F6D27A99" active={frame >= release - 20}>
-              {inCharge ? (
-                <QiAction age={age} slug="thach-pha-thien" archetype="youth" mode="circulation"
-                  x={606} yStand={943} scale={1.12} />
-              ) : <CharacterRig slug="thach-pha-thien" archetype="youth" x={606} yStand={943} scale={1.12}
-                expression="surprised" action="idle" talking={talking} />}
+            <CharacterRimGlow x={606} y={943} ringAt={release} color="#F6D27A99" active={inCharge}>
+              <ContourQiAura
+                x={606}
+                yStand={943}
+                scale={1.12}
+                tone="ember"
+                variant="taixuan_vortex"
+                active={inCharge}
+                intensity={1.3}
+                seed="sc28-tpt"
+              >
+                {inCharge ? (
+                  <QiAction age={age} slug="thach-pha-thien" archetype="youth" mode="circulation"
+                    x={606} yStand={943} scale={1.12} />
+                ) : <CharacterRig slug="thach-pha-thien" archetype="youth" x={606} yStand={943} scale={1.12}
+                  expression="surprised" action="idle" talking={talking} showFaceFx={false} />}
+              </ContourQiAura>
             </CharacterRimGlow>
+            <CrownTitleBadge
+              text="Thạch Phá Thiên"
+              x={606}
+              y={410}
+              startFrame={release - PALM_WINDUP}
+              endFrame={dur - 12}
+              tone="gold"
+            />
           </>
         )}
         <ActionLayer>
@@ -230,7 +251,15 @@ const Scene29LianchengJue: React.FC = () => {
         </ParallaxStage>
       ) : (
         <ParallaxStage layerMode="plate" slug="chan-nui-tuyet-co-tung" variant="night" particleType="snow" particleCount={70}>
-          <CharacterRig slug="dich-van" archetype="youth" x={580} yStand={950} scale={1.06} expression="sad" action="shiver" />
+          <CharacterRig slug="dich-van" archetype="youth" x={580} yStand={950} scale={1.06} expression="sad" action="shiver" showFaceFx={false} />
+          <CrownTitleBadge
+            text="Địch Vân"
+            x={580}
+            y={422}
+            startFrame={snowAt + 8}
+            endFrame={dur - 12}
+            tone="navy"
+          />
         </ParallaxStage>
       )}
 
@@ -312,7 +341,15 @@ const Scene30GaochangDesert: React.FC = () => {
           ambientOverlay={<AbsoluteFill style={{ background: 'radial-gradient(ellipse at 62% 67%,transparent 47%,#281d2e40)' }} />}>
           <CharacterRig slug="ly-van-tu" archetype="female" x={480 + 142 * approach} yStand={947}
             scale={1.05} expression={frame < itemsAt + 32 && frame >= itemsAt ? 'surprised' : 'sad'}
-            action={doorAge >= 23 && doorAge < 75 ? 'walk' : 'idle'} stateStartFrame={doorAt + 23} />
+            action={doorAge >= 23 && doorAge < 75 ? 'walk' : 'idle'} stateStartFrame={doorAt + 23} showFaceFx={false} />
+          <CrownTitleBadge
+            text="Lý Văn Tú"
+            x={480 + 142 * approach}
+            y={420}
+            startFrame={doorAt + 42}
+            endFrame={dur - 12}
+            tone="jade"
+          />
           <SvgPropShowcase src="dao-cu/sach-co-cao-xuong.svg" x={982} y={767}
             width={183} height={141} appearFrame={itemsAt} label="Sách văn hóa" />
           <SvgPropShowcase src="dao-cu/nhac-pho-cao-xuong.svg" x={1193} y={767}
@@ -323,7 +360,15 @@ const Scene30GaochangDesert: React.FC = () => {
         </ParallaxStage>
       ) : (
         <ParallaxStage layerMode="plate" slug="thanh-co-sa-mac-tay-vuc-master" panX={interpolate(frame, [0, dur], [-20, 20])}>
-          <CharacterRig slug="ly-van-tu" archetype="female" x={620} yStand={950} scale={1.06} expression="sad" action="idle" talking={talking} />
+          <CharacterRig slug="ly-van-tu" archetype="female" x={620} yStand={950} scale={1.06} expression="sad" action="idle" talking={talking} showFaceFx={false} />
+          <CrownTitleBadge
+            text="Lý Văn Tú"
+            x={620}
+            y={420}
+            startFrame={18}
+            endFrame={doorAt - 16}
+            tone="jade"
+          />
           <SvgPropShowcase src="dao-cu/ban-do-cao-xuong.svg" x={980} y={480} width={240} height={200} appearFrame={120} label="Bản đồ Cao Xương" />
           <FloatingPortraitBadge slug="to-pho" name="Tô Phổ" subtitle="Thảo nguyên Cáp Tát Khắc" x={1380} y={490} appearFrame={180} />
         </ParallaxStage>

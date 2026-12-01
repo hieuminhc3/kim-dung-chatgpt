@@ -47,6 +47,10 @@ export interface RigPivots {
 export const ARTBOARD_WIDTH = 512;
 export const ARTBOARD_HEIGHT = 640;
 export const DEFAULT_FPS = 30;
+/** Global stage character scale multiplier so characters sit naturally inside 1080p Wuxia scenery. */
+export const STAGE_CHARACTER_SCALE = 0.78;
+/** Reference ground baseline (yStand) used to align floating head badges with STAGE_CHARACTER_SCALE. */
+export const STAGE_GROUND_REF_Y = 945;
 
 /**
  * Hệ tâm xoay chuẩn trên Artboard 512x640 (@ 1080p)

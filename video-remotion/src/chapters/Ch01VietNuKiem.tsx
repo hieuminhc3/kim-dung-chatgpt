@@ -11,7 +11,8 @@ import { TimelineScroll } from '../components/TimelineScroll';
 import { cueFrame } from '../config/sceneCues';
 import { SCENE_DURATIONS, SCENE_SPEECH_INTERVALS, VIDEO_FPS } from '../config/timings';
 import {
-  CharacterRimGlow,
+  ContourQiAura,
+  CrownTitleBadge,
   FloatingPortraitBadge,
   GhostTrailLayer,
   ImpactFrameFlash,
@@ -227,21 +228,40 @@ const Scene06BambooForest: React.FC = () => {
                 showProp
                 handGesture={gPose.hand}
                 showMotionFx={false}
+                showFaceFx={false}
               />
             );
           }}
         />
-        <CharacterRig
-          slug="a-thanh"
-          archetype="female"
-          x={pose.x} yStand={pose.yStand} scale={pose.scale}
-          expression={parrying && frame < parry + 10 ? 'surprised' : 'happy'}
-          action="idle"
-          propType="bamboo_staff"
-          handPose="grip"
-          showProp
-          talking={talking}
-          handGesture={pose.hand} showMotionFx={false}
+        <ContourQiAura
+          tone="jade"
+          variant="bamboo_wind"
+          x={pose.x}
+          yStand={pose.yStand}
+          scale={pose.scale}
+          active={(frame >= swingStart - 16 && frame <= swingStart + 26) || (frame >= parry - 18 && frame <= parry + 30)}
+          seed="a-thanh-sc06"
+        >
+          <CharacterRig
+            slug="a-thanh"
+            archetype="female"
+            x={pose.x} yStand={pose.yStand} scale={pose.scale}
+            expression={parrying && frame < parry + 10 ? 'surprised' : 'happy'}
+            action="idle"
+            propType="bamboo_staff"
+            handPose="grip"
+            showProp
+            talking={talking}
+            handGesture={pose.hand} showMotionFx={false} showFaceFx={false}
+          />
+        </ContourQiAura>
+        <CrownTitleBadge
+          text="A Thanh"
+          tone="jade"
+          x={pose.x}
+          y={pose.yStand - 465 * pose.scale}
+          startFrame={175}
+          endFrame={swingStart - 16}
         />
 
         {/* Bạch Viên vượn trắng */}
@@ -341,31 +361,54 @@ const Scene07WestShi: React.FC = () => {
           <WeaponTrail frame={frame} start={halt - 2} end={halt + 8}
             sample={(at, reach) => weaponPoint(getPose(at), reach)} reach={208} width={30} color="#9dac7c" core="#fff3c1" />
         </ActionLayer>
-        <CharacterRimGlow x={pose.x} y={pose.yStand - 12} color="#BBDCCA88" active={frame >= halt - 20}>
+        <ContourQiAura
+          tone="jade"
+          variant="bamboo_wind"
+          x={pose.x}
+          yStand={pose.yStand}
+          scale={pose.scale}
+          active={frame >= rush - 10 && frame <= strikeFrame + 32}
+          seed="a-thanh-sc07"
+        >
           <CharacterRig
             slug="a-thanh"
             archetype="female"
             x={pose.x} yStand={pose.yStand} scale={pose.scale}
             expression={frame >= halt ? 'surprised' : 'angry'}
-            action="idle" handPose="grip" handGesture={pose.hand} showMotionFx={false}
+            action="idle" handPose="grip" handGesture={pose.hand} showMotionFx={false} showFaceFx={false}
             propType="bamboo_staff"
             showProp
             talking={talking}
           />
-        </CharacterRimGlow>
+        </ContourQiAura>
+        <CrownTitleBadge
+          text="A Thanh"
+          tone="jade"
+          x={pose.x}
+          y={pose.yStand - 465 * pose.scale}
+          startFrame={30}
+          endFrame={rush - 10}
+        />
 
-        <CharacterRimGlow x={1340 + reaction.step} y={947 + reaction.rise - 12} ringAt={strikeFrame + 12} color="#FFF1CB99" active={frame >= strikeFrame}>
-          <CharacterRig
-            slug="tay-thi"
-            archetype="female"
-            x={1340 + reaction.step}
-            yStand={947 + reaction.rise}
-            scale={1.06}
-            flipX
-            expression={age >= 20 ? 'sad' : age >= 11 ? 'surprised' : 'neutral'}
-            action="idle" handGesture={reaction.hand} handPose={age >= 11 ? 'hold' : 'none'}
-          />
-        </CharacterRimGlow>
+        <CharacterRig
+          slug="tay-thi"
+          archetype="female"
+          x={1340 + reaction.step}
+          yStand={947 + reaction.rise}
+          scale={1.06}
+          flipX
+          expression={age >= 20 ? 'sad' : age >= 11 ? 'surprised' : 'neutral'}
+          action="idle" handGesture={reaction.hand} handPose={age >= 11 ? 'hold' : 'none'}
+          showFaceFx={false}
+        />
+        <CrownTitleBadge
+          text="Tây Thi"
+          tone="gold"
+          x={1340 + reaction.step}
+          y={(947 + reaction.rise) - 465 * 1.06}
+          startFrame={halt - 18}
+          endFrame={strikeFrame - 12}
+        />
 
         <ActionLayer>
           <EnergyWake from={origin} to={{ x: 1299, y: 837 }} age={age}

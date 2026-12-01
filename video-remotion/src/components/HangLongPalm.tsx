@@ -1,6 +1,6 @@
 import React from 'react';
 import { Easing, interpolate, spring, useVideoConfig } from 'remotion';
-import { ARCHETYPE_PIVOTS, type CharacterArchetype } from '../config/characterAnimations';
+import { ARCHETYPE_PIVOTS, STAGE_CHARACTER_SCALE, type CharacterArchetype } from '../config/characterAnimations';
 import { ActionLayer } from './ActionChoreography';
 import type { SfxCue } from './AudioController';
 import { CharacterRig } from './CharacterRig';
@@ -84,19 +84,20 @@ export const QiAction: React.FC<QiPose & {
     y: ready ? phase(age, [-PALM_WINDUP, -19, -8, 0], [24, -5, -2, castLift]) : castLift + (24 - castLift) * recover,
     rotation: ready ? phase(age, [-PALM_WINDUP, -12, 0], [-12, -27, castAngle]) : castAngle + (-12 - castAngle) * recover,
   };
-  const palmX = x + weight + (handFront[0] - groundShadow[0] + hand.x) * scale;
-  const palmY = y + (handFront[1] - groundShadow[1] + hand.y) * scale;
+  const s = scale * STAGE_CHARACTER_SCALE;
+  const palmX = x + weight + (handFront[0] - groundShadow[0] + hand.x) * s;
+  const palmY = y + (handFront[1] - groundShadow[1] + hand.y) * s;
   const handAngle = hand.rotation * Math.PI / 180;
   // Both pointing hand sprites used here place the index tip at (41, -44) from their hand pivot.
-  const fingerX = palmX + scale * (41 * Math.cos(handAngle) + 44 * Math.sin(handAngle));
-  const fingerY = palmY + scale * (41 * Math.sin(handAngle) - 44 * Math.cos(handAngle));
+  const fingerX = palmX + s * (41 * Math.cos(handAngle) + 44 * Math.sin(handAngle));
+  const fingerY = palmY + s * (41 * Math.sin(handAngle) - 44 * Math.cos(handAngle));
   const charge = phase(age, [-PALM_WINDUP, -30, -5, 0], [0, 0.52, 1, 0.75], Easing.inOut(Easing.cubic));
-  const lightX = isFinger ? fingerX + 8 * scale : palmX + scale * (ready ? 29 : 18);
-  const lightY = isFinger ? fingerY : palmY - scale * (ready ? 15 : 3);
-  const palmOffset = mode === 'dragon' ? dragonPalmOffset(hand.rotation, scale) : null;
-  const launchOffset = palmOffset ? dragonPalmOffset(castAngle, scale) : { x: 18 * scale, y: -3 * scale };
-  const launchX = x + castStep + (handFront[0] - groundShadow[0] + castReach) * scale + launchOffset.x;
-  const launchY = yStand - 5 + (handFront[1] - groundShadow[1] + castLift) * scale + launchOffset.y;
+  const lightX = isFinger ? fingerX + 8 * s : palmX + s * (ready ? 29 : 18);
+  const lightY = isFinger ? fingerY : palmY - s * (ready ? 15 : 3);
+  const palmOffset = mode === 'dragon' ? dragonPalmOffset(hand.rotation, s) : null;
+  const launchOffset = palmOffset ? dragonPalmOffset(castAngle, s) : { x: 18 * s, y: -3 * s };
+  const launchX = x + castStep + (handFront[0] - groundShadow[0] + castReach) * s + launchOffset.x;
+  const launchY = yStand - 5 + (handFront[1] - groundShadow[1] + castLift) * s + launchOffset.y;
   const ribbons = [0, 1, 2, 3];
 
   return (
@@ -124,11 +125,11 @@ export const QiAction: React.FC<QiPose & {
         action="hold" handPose={isFinger ? 'point' : 'palm'} handGesture={hand} showMotionFx={false} />
       {(age >= -33 && age < 21) && (
         <ActionLayer>
-          <ChargeAura x={x + weight + 34 * scale} y={y - 94 * scale} age={age}
-            color={palette.glow} width={(contained ? 228 : 177) * scale}
+          <ChargeAura x={x + weight + 34 * s} y={y - 94 * s} age={age}
+            color={palette.glow} width={(contained ? 228 : 177) * s}
             strength={isFinger ? 0.57 : 0.84} reverse={mode === 'absorb'} />
-          <ImpactBloom x={isFinger ? launchX + 23 * scale : launchX}
-            y={isFinger ? launchY - 41 * scale : launchY} age={age} color={palette.gold}
+          <ImpactBloom x={isFinger ? launchX + 23 * s : launchX}
+            y={isFinger ? launchY - 41 * s : launchY} age={age} color={palette.gold}
             radius={isFinger ? 84 : 115} strength={contained ? 0.69 : 0.92} />
         </ActionLayer>
       )}
@@ -158,8 +159,8 @@ export const QiAction: React.FC<QiPose & {
       )}
       {age >= 0 && mode !== 'dragon' && (
         <QiRelease mode={mode} age={age}
-          x={isFinger ? launchX + (41 - 18) * scale : launchX}
-          y={isFinger ? launchY - (44 - 3) * scale : launchY} />
+          x={isFinger ? launchX + (41 - 18) * s : launchX}
+          y={isFinger ? launchY - (44 - 3) * s : launchY} />
       )}
     </>
   );
