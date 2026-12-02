@@ -1,0 +1,38 @@
+{
+  "name": "Trương Quân Bảo",
+  "slug": "truong-quan-bao",
+  "archetype": "youth",
+  "palette": {
+    "skin": "#F2C6B0",
+    "skinShadow": "#D8AA94",
+    "hair": "#342C2E",
+    "hairShadow": "#221C1E",
+    "robe": "#5E7382",
+    "robeShadow": "#445663",
+    "lapel": "#E6DEC8",
+    "innerCollar": "#D8AA94",
+    "belt": "#3E4D57",
+    "beltShadow": "#2B3740",
+    "blush": "#E68A7D"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

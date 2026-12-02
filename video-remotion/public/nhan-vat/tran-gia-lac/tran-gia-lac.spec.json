@@ -1,0 +1,38 @@
+{
+  "name": "Trần Gia Lạc",
+  "slug": "tran-gia-lac",
+  "archetype": "male",
+  "palette": {
+    "skin": "#F0C5B0",
+    "skinShadow": "#D4A792",
+    "hair": "#342C2E",
+    "hairShadow": "#221C1E",
+    "robe": "#8F3B34",
+    "robeShadow": "#6B2A24",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#D4A792",
+    "belt": "#423938",
+    "beltShadow": "#2B2524",
+    "blush": "#E28374"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "folding_fan",
+    "actionExpression": "neutral"
+  }
+}

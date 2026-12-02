@@ -1,0 +1,24 @@
+{
+  "name": "Vách Đá Sương Mây Tuyệt Tình (Đoạn Trường Nhai)",
+  "slug": "vach-da-suong-may-tuyet-tinh",
+  "group": "A1_misty_cliff_valley",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/vach-da-suong-may-tuyet-tinh/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 732,
+    "yStand": 950,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "mist"
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

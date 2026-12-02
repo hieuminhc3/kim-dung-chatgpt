@@ -37,6 +37,7 @@ export const BookTimeline: React.FC<{
   const pageAge = age - pageStarts[pageIndex];
   const overview = pageIndex === 0;
   const showWorks = pageIndex >= 1 && pageIndex <= 3;
+  const showWorksList = !overview && !showWorks;
   const reveal = ramp(age, [0, 24], [0, 1], easeOut);
   const pageOpacity = overview ? 1 : ramp(pageAge, [0, 9], [0, 1], easeOut);
   const dot: React.CSSProperties = {
@@ -46,7 +47,10 @@ export const BookTimeline: React.FC<{
   };
 
   return (
-    <ParchmentScroll>
+    <ParchmentScroll
+      slug={showWorksList ? 'cuon-giay-danh-sach-15-tac-pham' : undefined}
+      overscan={!showWorksList}
+    >
       <div style={{
         position: 'absolute', inset: '0 144px', color: parchmentInk, textAlign: 'center',
         fontFamily: parchmentFont, opacity: reveal * pageOpacity,
@@ -109,7 +113,7 @@ export const BookTimeline: React.FC<{
           </div>
         ) : (
           <div style={{
-            position: 'absolute', top: 455, left: 44, right: 44, display: 'grid',
+            position: 'absolute', top: 455, left: 64, right: 64, display: 'grid',
             gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 28, textAlign: 'left',
           }}>
             {[0, 5, 10].map((start) => (

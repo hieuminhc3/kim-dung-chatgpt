@@ -896,7 +896,7 @@ export const QingMemory: React.FC<{ frame: number }> = ({ frame }) => {
   const smoke = Math.max(0, age);
   const x = 760 - 28 * recoil;
   return (
-    <ParallaxStage layerMode="plate" slug="noi-dien-hoang-cung-nha-thanh" zoom={1.44}
+    <ParallaxStage layerMode="plate" slug="noi-dien-hoang-cung-nha-thanh-master" zoom={1.44}
       transformOrigin="880px 710px" showFxLayer={false}>
       <AbsoluteFill style={{ background: 'linear-gradient(105deg, #2a18171f, #160f2255)' }} />
       <Img src={staticFile('dao-cu/sung-hoa-mai-silhouette.svg')} style={{

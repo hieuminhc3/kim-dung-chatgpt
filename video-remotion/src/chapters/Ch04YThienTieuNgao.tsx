@@ -5,6 +5,7 @@ import { SceneFinish } from '../components/SceneFinish';
 import { ImpactBloom, strikeZoom } from '../components/CombatFX';
 import { combatCue } from '../components/CombatSound';
 import { AudioController, isSpeechIntervalActive } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { CharacterRig } from '../components/CharacterRig';
 import { CuuAmPage, WeaponManuscripts } from '../components/ForgeSecrets';
 import { HostStudio } from '../components/HostStudio';
@@ -39,7 +40,7 @@ import {
 const Scene21WudangFounding: React.FC = () => {
   const frame = useCurrentFrame();
   const dur = SCENE_DURATIONS['SC-21'];
-  const sutra = cueFrame('SC-21', 'đều nghe lỏm được một phần Cửu Dương Chân Kinh', 350);
+  const sutra = cueFrame('SC-21', 'đều nghe lỏm được một phần Cửu Dương Chân Kinh', 644);
   const choose = cueFrame('SC-21', 'lập phái Nga Mi', sutra + 120);
   const isWudang = frame >= choose;
   const rollback = interpolate(frame, [0, sutra], [1273, 1263], { extrapolateRight: 'clamp' });
@@ -106,7 +107,6 @@ const Scene21WudangFounding: React.FC = () => {
         eyebrow="Sáng lập phái Võ Đang"
         name="Trương Tam Phong"
         subtitle="Thái Cực Quyền · Thái Cực Kiếm lấy nhu thắng cương"
-        stampText="Ỷ THIÊN ĐỒ LONG KÝ"
         align="right"
         top={102}
       />
@@ -124,8 +124,8 @@ const Scene22EighteenToTwelve: React.FC = () => {
   const solarAt = cueFrame('SC-22', 'Cửu Dương Thần Công', 200) + 18;
   const solarAge = frame - solarAt;
   const showSolar = solarAge >= -PALM_WINDUP && solarAge < PALM_RECOVERY;
-  const loss = cueFrame('SC-22', 'Sử Hỏa Long', 450);
-  const breakAt = cueFrame('SC-22', 'đập gãy Đồ Long Đao và Ỷ Thiên Kiếm', 810);
+  const loss = cueFrame('SC-22', 'Sử Hỏa Long', 650);
+  const breakAt = cueFrame('SC-22', 'đập gãy Đồ Long Đao và Ỷ Thiên Kiếm', 952);
   const pageAt = breakAt + 57;
   const duelAt = breakAt + 101;
   const authentic = cueFrame('SC-22', 'Cửu Âm Chân Kinh chính tông', Math.round(dur * 0.78));
@@ -219,7 +219,6 @@ const Scene22EighteenToTwelve: React.FC = () => {
               activeSegments={frame < loss + 48 ? 18 : frame < loss + 96 ? 14 : 12}
               startFrame={loss}
               accentColor={frame < loss + 96 ? '#C29023' : '#B8352A'}
-              stampText="18 ➔ 14 ➔ 12 CHƯỞNG"
             />
           </div>
         )}
@@ -443,7 +442,6 @@ const Scene24HostSpeedPivot: React.FC = () => {
             startFrame={panelTitleAt - 8}
             titleAt={panelTitleAt}
             titleWordFrames={cueWordFrames('SC-24', 'Tiếu Ngạo Giang Hồ')}
-            stampText="BƯỚC NGOẶT"
             accentBarColor="#C29023"
           >
             <div style={{
@@ -695,7 +693,6 @@ const Scene26SunflowerManual: React.FC = () => {
         totalDurationFrames={dur}
         sfxCues={[
           { src: 'audio/sfx/sfx_page_turn.wav', frame: 24, volume: 0.41 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: 340, volume: 0.2 },
           ...[needleAt, speedAt].map((at, i) => ({
             src: 'audio/sfx/sfx_arrow_snap.wav', frame: at - 1, volume: i ? 0.4 : 0.29, durationInFrames: 12,
           })),
@@ -789,22 +786,12 @@ const Scene26SunflowerManual: React.FC = () => {
         top={118}
         accentColor="#FF8B7B"
       />
-      <RubberStamp
-        text="DẪN ĐAO TỰ CUNG"
-        startFrame={340}
-        endFrame={714}
-        x={500}
-        y={510}
-        angle={-7}
-        size="md"
-      />
       <InkBrushIntroCard
         startFrame={715}
         endFrame={1045}
         eyebrow="Hắc Mộc Nhai"
         name="Đông Phương Bất Bại"
         subtitle="Cầm kim thêu · Tốc độ như quỷ như ma"
-        stampText="TIẾU NGẠO GIANG HỒ"
         align="left"
         top={240}
       />
@@ -834,7 +821,7 @@ const Chapter04ProgressPill: React.FC = () => {
   } else if (frame < s2End) {
     const lf = frame - s1End;
     const solarAt = cueFrame('SC-22', 'Cửu Dương Thần Công', 200) + 18;
-    const breakAt = cueFrame('SC-22', 'đập gãy Đồ Long Đao và Ỷ Thiên Kiếm', 810);
+    const breakAt = cueFrame('SC-22', 'đập gãy Đồ Long Đao và Ỷ Thiên Kiếm', 952);
     const duelAt = breakAt + 101;
     const authentic = cueFrame('SC-22', 'Cửu Âm Chân Kinh chính tông', Math.round(SCENE_DURATIONS['SC-22'] * 0.78));
     const clawAt = cueFrame('SC-22', 'Cửu Âm Bạch Cốt Trảo', 1073) + 11;
@@ -884,6 +871,7 @@ const Chapter04ProgressPill: React.FC = () => {
 
 export const Ch04YThienTieuNgao: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+    <BgmController mode="chapter" chapterId="ch04" />
     <Series>
       <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-21']} name="SC-21 · Nga Mi và Võ Đang" premountFor={VIDEO_FPS}>
         <SceneFinish sceneId="SC-21">

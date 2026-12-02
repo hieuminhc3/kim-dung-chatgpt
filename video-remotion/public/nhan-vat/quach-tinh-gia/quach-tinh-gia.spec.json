@@ -1,0 +1,39 @@
+{
+  "name": "Quách Tĩnh (Già)",
+  "slug": "quach-tinh-gia",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E0AC92",
+    "skinShadow": "#C49279",
+    "hair": "#464246",
+    "hairShadow": "#302D30",
+    "beard": "#464246",
+    "robe": "#4E454C",
+    "robeShadow": "#383137",
+    "lapel": "#695C65",
+    "innerCollar": "#E4DBC5",
+    "belt": "#7A3B32",
+    "beltShadow": "#592922",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "short_stubble",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "angry"
+  }
+}

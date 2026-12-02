@@ -1,0 +1,38 @@
+{
+  "name": "Vua Khang Hy",
+  "slug": "vua-khang-hy",
+  "archetype": "youth",
+  "palette": {
+    "skin": "#F2C6B2",
+    "skinShadow": "#D8AA95",
+    "hair": "#342C2E",
+    "hairShadow": "#221C1E",
+    "robe": "#CFA044",
+    "robeShadow": "#A87E2E",
+    "lapel": "#8F342A",
+    "innerCollar": "#EEE6D1",
+    "belt": "#4A3828",
+    "beltShadow": "#33261B",
+    "blush": "#E58A7D"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "qing_braid",
+    "frontStyle": "qing_cap"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

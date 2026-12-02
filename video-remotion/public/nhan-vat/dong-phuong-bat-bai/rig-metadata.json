@@ -1,0 +1,53 @@
+{
+  "character": "Đ.P. Bất Bại",
+  "slug": "dong-phuong-bat-bai",
+  "archetype": "angular_mature",
+  "artboard": {
+    "width": 512,
+    "height": 640,
+    "resolutionTarget": "1920x1080"
+  },
+  "orientation": "3/4_right",
+  "armlessTorso": true,
+  "unifiedHeadHairBlock": true,
+  "proportions": {
+    "headPercent": 58,
+    "torsoPercent": 42
+  },
+  "pivots": {
+    "groundShadow": [
+      256,
+      564
+    ],
+    "torso": [
+      256,
+      558
+    ],
+    "headBase": [
+      248,
+      378
+    ],
+    "hairBack": [
+      248,
+      378
+    ],
+    "handFrontDefault": [
+      388,
+      446
+    ]
+  },
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "fearful"
+  ],
+  "floatingHands": [
+    "hand_front_grip",
+    "hand_front_point",
+    "hand_front_palm",
+    "hand_front_hold"
+  ]
+}

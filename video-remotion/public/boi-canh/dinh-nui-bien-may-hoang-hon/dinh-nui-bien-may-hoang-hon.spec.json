@@ -1,0 +1,24 @@
+{
+  "name": "Đỉnh Núi Biển Mây Hoàng Hôn (Hoa Sơn / Tư Quá Nhai)",
+  "slug": "dinh-nui-bien-may-hoang-hon",
+  "group": "A1_mountain_cloud_sunset",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/dinh-nui-bien-may-hoang-hon/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 722,
+    "yStand": 948,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "mist"
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Lính Nước Ngô",
+  "slug": "linh-nuoc-ngo",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E5B09A",
+    "skinShadow": "#CC9D8B",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#6D5444",
+    "robeShadow": "#523D30",
+    "lapel": "#8C6E54",
+    "innerCollar": "#DDD2BC",
+    "belt": "#8F3B30",
+    "beltShadow": "#6B2A21",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "headband",
+    "accessoryColor": "#8F3B30",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "fearful"
+  }
+}

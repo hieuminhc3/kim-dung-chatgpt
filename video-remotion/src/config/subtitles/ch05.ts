@@ -141,34 +141,34 @@ export const CH05_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-27",
-    "text": "Suốt mấy chục năm,",
+    "text": "Suốt mấy chục năm, hàng trăm chưởng môn tinh hoa nhất",
     "startFrame": 1245,
-    "endFrame": 1273,
+    "endFrame": 1318,
     "chapterStartFrame": 1245,
-    "chapterEndFrame": 1273
+    "chapterEndFrame": 1318
   },
   {
     "sceneId": "SC-27",
-    "text": "hàng trăm chưởng môn tinh hoa nhất của Trung Nguyên như Bạch",
-    "startFrame": 1273,
-    "endFrame": 1357,
-    "chapterStartFrame": 1273,
-    "chapterEndFrame": 1357
+    "text": "của Trung Nguyên như Bạch Tự Tại",
+    "startFrame": 1318,
+    "endFrame": 1360,
+    "chapterStartFrame": 1318,
+    "chapterEndFrame": 1360
   },
   {
     "sceneId": "SC-27",
-    "text": "Tự Tại tự xưng \"vô địch thiên hạ\" bị mời ra đảo,",
-    "startFrame": 1357,
-    "endFrame": 1442,
-    "chapterStartFrame": 1357,
-    "chapterEndFrame": 1442
+    "text": "tự xưng \"vô địch thiên hạ\" bị mời ra đảo,",
+    "startFrame": 1360,
+    "endFrame": 1433,
+    "chapterStartFrame": 1360,
+    "chapterEndFrame": 1433
   },
   {
     "sceneId": "SC-27",
     "text": "dán mắt vào từng chữ Hán,",
-    "startFrame": 1442,
+    "startFrame": 1433,
     "endFrame": 1484,
-    "chapterStartFrame": 1442,
+    "chapterStartFrame": 1433,
     "chapterEndFrame": 1484
   },
   {
@@ -189,26 +189,18 @@ export const CH05_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-28",
-    "text": "Cuối cùng,",
+    "text": "Cuối cùng, chỉ có cậu thanh niên chất phác Thạch Phá Thiên",
     "startFrame": 0,
-    "endFrame": 15,
+    "endFrame": 85,
     "chapterStartFrame": 1620,
-    "chapterEndFrame": 1635
+    "chapterEndFrame": 1705
   },
   {
     "sceneId": "SC-28",
-    "text": "chỉ có cậu thanh niên chất phác Thạch",
-    "startFrame": 15,
-    "endFrame": 75,
-    "chapterStartFrame": 1635,
-    "chapterEndFrame": 1695
-  },
-  {
-    "sceneId": "SC-28",
-    "text": "Phá Thiên vì không biết một chữ bẻ đôi",
-    "startFrame": 75,
+    "text": "vì không biết một chữ bẻ đôi",
+    "startFrame": 85,
     "endFrame": 143,
-    "chapterStartFrame": 1695,
+    "chapterStartFrame": 1705,
     "chapterEndFrame": 1763
   },
   {
@@ -287,24 +279,32 @@ export const CH05_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-29",
     "text": "Nếu Hiệp Khách Hành nói về sự sai lệch nhận thức,",
     "startFrame": 0,
-    "endFrame": 81,
+    "endFrame": 74,
     "chapterStartFrame": 2484,
-    "chapterEndFrame": 2565
+    "chapterEndFrame": 2558
   },
   {
     "sceneId": "SC-29",
-    "text": "thì Liên Thành Quyết — tác phẩm mang đậm màu sắc giao thời Minh – Thanh —",
-    "startFrame": 81,
-    "endFrame": 184,
-    "chapterStartFrame": 2565,
-    "chapterEndFrame": 2668
+    "text": "thì Liên Thành Quyết — tác phẩm mang đậm màu sắc",
+    "startFrame": 74,
+    "endFrame": 143,
+    "chapterStartFrame": 2558,
+    "chapterEndFrame": 2627
+  },
+  {
+    "sceneId": "SC-29",
+    "text": "giao thời Minh – Thanh —",
+    "startFrame": 143,
+    "endFrame": 172,
+    "chapterStartFrame": 2627,
+    "chapterEndFrame": 2656
   },
   {
     "sceneId": "SC-29",
     "text": "lại phơi bày mặt tối tàn nhẫn nhất khiến võ công thất truyền:",
-    "startFrame": 184,
+    "startFrame": 172,
     "endFrame": 280,
-    "chapterStartFrame": 2668,
+    "chapterStartFrame": 2656,
     "chapterEndFrame": 2764
   },
   {
@@ -317,26 +317,34 @@ export const CH05_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-29",
-    "text": "Sư phụ Mai Niệm Sinh sáng tạo ra môn Liên Thành Kiếm",
+    "text": "Sư phụ Mai Niệm Sinh sáng tạo ra",
     "startFrame": 375,
-    "endFrame": 456,
+    "endFrame": 430,
     "chapterStartFrame": 2859,
-    "chapterEndFrame": 2940
+    "chapterEndFrame": 2914
   },
   {
     "sceneId": "SC-29",
-    "text": "Pháp (còn gọi là Đường Thi Kiếm Pháp lấy ý từ thơ Đường),",
-    "startFrame": 456,
-    "endFrame": 544,
-    "chapterStartFrame": 2940,
-    "chapterEndFrame": 3028
+    "text": "môn Liên Thành Kiếm Pháp (còn gọi là Đường Thi Kiếm Pháp",
+    "startFrame": 430,
+    "endFrame": 508,
+    "chapterStartFrame": 2914,
+    "chapterEndFrame": 2992
+  },
+  {
+    "sceneId": "SC-29",
+    "text": "lấy ý từ thơ Đường),",
+    "startFrame": 508,
+    "endFrame": 552,
+    "chapterStartFrame": 2992,
+    "chapterEndFrame": 3036
   },
   {
     "sceneId": "SC-29",
     "text": "nhưng vì đề phòng ba gã đệ tử bất lương là Vạn Chấn Sơn,",
-    "startFrame": 544,
+    "startFrame": 552,
     "endFrame": 638,
-    "chapterStartFrame": 3028,
+    "chapterStartFrame": 3036,
     "chapterEndFrame": 3122
   },
   {
@@ -461,26 +469,34 @@ export const CH05_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-30",
-    "text": "Còn nơi sa mạc cát vàng Tây Vực trong Bạch Mã",
+    "text": "Còn nơi sa mạc cát vàng Tây Vực",
     "startFrame": 0,
-    "endFrame": 74,
+    "endFrame": 43,
     "chapterStartFrame": 4193,
-    "chapterEndFrame": 4267
+    "chapterEndFrame": 4236
   },
   {
     "sceneId": "SC-30",
-    "text": "Khiếu Tây Phong lấy bối cảnh hậu thế thời nhà Thanh",
-    "startFrame": 74,
-    "endFrame": 148,
-    "chapterStartFrame": 4267,
-    "chapterEndFrame": 4341
+    "text": "trong Bạch Mã Khiếu Tây Phong",
+    "startFrame": 43,
+    "endFrame": 82,
+    "chapterStartFrame": 4236,
+    "chapterEndFrame": 4275
+  },
+  {
+    "sceneId": "SC-30",
+    "text": "lấy bối cảnh hậu thế thời nhà Thanh",
+    "startFrame": 82,
+    "endFrame": 151,
+    "chapterStartFrame": 4275,
+    "chapterEndFrame": 4344
   },
   {
     "sceneId": "SC-30",
     "text": "nhưng truy tìm di tích cổ từ thời Đường",
-    "startFrame": 148,
+    "startFrame": 151,
     "endFrame": 209,
-    "chapterStartFrame": 4341,
+    "chapterStartFrame": 4344,
     "chapterEndFrame": 4402
   },
   {

@@ -1,0 +1,39 @@
+{
+  "name": "Hoàng Dung (Già)",
+  "slug": "hoang-dung-gia",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F0C2B0",
+    "skinShadow": "#D8AA98",
+    "hair": "#393032",
+    "hairShadow": "#261F21",
+    "hairRibbon": "#B88A46",
+    "robe": "#5B506B",
+    "robeShadow": "#42394F",
+    "lapel": "#E6DEC8",
+    "innerCollar": "#D8AA98",
+    "belt": "#9E7840",
+    "beltShadow": "#785A2D",
+    "blush": "#E48B84"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "bamboo_staff",
+    "actionExpression": "sad"
+  }
+}

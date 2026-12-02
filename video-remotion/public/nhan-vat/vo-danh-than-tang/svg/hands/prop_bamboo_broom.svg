@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g transform="translate(392, 444)"><g transform="rotate(28)"><rect x="-5.5" y="-205" width="11" height="235" rx="4" fill="#B8935A" stroke="#3E1D10" stroke-width="4.5"/><line x1="-6" y1="-140" x2="6" y2="-140" stroke="#4D2719" stroke-width="3"/><line x1="-6" y1="-75" x2="6" y2="-75" stroke="#4D2719" stroke-width="3"/><path d="M -8 -205 L -34 -268 C -14 -278, 14 -278, 34 -268 L 8 -205 Z" fill="#C9A65B" stroke="#3E1D10" stroke-width="4.8" stroke-linejoin="round"/><path d="M -14 -216 L -22 -266 M 0 -216 L 0 -270 M 14 -216 L 22 -266" stroke="#6B4E24" stroke-width="2.4" stroke-linecap="round"/><rect x="-10" y="-210" width="20" height="10" rx="3" fill="#7D4B32" stroke="#3E1D10" stroke-width="3.6"/></g></g>
+</svg>

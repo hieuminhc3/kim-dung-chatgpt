@@ -1,0 +1,39 @@
+{
+  "name": "Chu Bá Thông",
+  "slug": "chu-ba-thong",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#F0C3AA",
+    "skinShadow": "#D4A58C",
+    "hair": "#D4D2CE",
+    "hairShadow": "#B4B1AD",
+    "beard": "#D4D2CE",
+    "robe": "#9A9182",
+    "robeShadow": "#7A7265",
+    "lapel": "#B8AE9E",
+    "innerCollar": "#EEE6D1",
+    "belt": "#6E5D4A",
+    "beltShadow": "#524435",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "curly_short"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "rope_belt"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "happy"
+  }
+}

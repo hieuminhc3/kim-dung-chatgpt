@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="1215" viewBox="0 0 2160 1215" shape-rendering="geometricPrecision">
+  <defs>
+    <radialGradient id="wood-vig" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#573B29" />
+      <stop offset="62%" stop-color="#4A3222" />
+      <stop offset="100%" stop-color="#2B1B11" />
+    </radialGradient>
+    <linearGradient id="scroll-paper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D7C8AA" />
+      <stop offset="6%" stop-color="#EBDDC1" />
+      <stop offset="50%" stop-color="#EFE3C9" />
+      <stop offset="94%" stop-color="#EBDDC1" />
+      <stop offset="100%" stop-color="#D7C8AA" />
+    </linearGradient>
+    <linearGradient id="scroll-vert-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C9B898" stop-opacity="0.35" />
+      <stop offset="12%" stop-color="#EBDDC1" stop-opacity="0" />
+      <stop offset="88%" stop-color="#EBDDC1" stop-opacity="0" />
+      <stop offset="100%" stop-color="#C9B898" stop-opacity="0.38" />
+    </linearGradient>
+    <linearGradient id="ink-mtn-scroll" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D9CBB0" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#EBDDC1" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="roller-wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2A190F" />
+      <stop offset="38%" stop-color="#5B3B26" />
+      <stop offset="72%" stop-color="#3E2718" />
+      <stop offset="100%" stop-color="#26170E" />
+    </linearGradient>
+    <linearGradient id="brass-cap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A642E" />
+      <stop offset="42%" stop-color="#DCBA70" />
+      <stop offset="100%" stop-color="#7A5625" />
+    </linearGradient>
+  </defs>
+
+  <!-- 1. Dark Wood Tabletop (#4A3222 -> #2B1B11) -->
+  <rect width="2160" height="1215" fill="url(#wood-vig)" />
+
+  <!-- Subtle wooden plank seams & horizontal grain (Cấp Nền 3, no black lines) -->
+  <g stroke="#3B2618" stroke-linecap="round" fill="none">
+    <line x1="0" y1="158" x2="2160" y2="158" stroke-width="2.4" opacity="0.65" />
+    <line x1="0" y1="364" x2="2160" y2="364" stroke-width="2.4" opacity="0.6" />
+    <line x1="0" y1="854" x2="2160" y2="854" stroke-width="2.4" opacity="0.6" />
+    <line x1="0" y1="1060" x2="2160" y2="1060" stroke-width="2.4" opacity="0.65" />
+
+    <path d="M 80 72 Q 520 56, 980 78 T 2040 66" stroke-width="2.0" opacity="0.45" />
+    <path d="M 140 245 Q 680 265, 1340 242 T 2080 258" stroke-width="1.8" opacity="0.42" />
+    <path d="M 60 946 Q 640 928, 1280 950 T 2100 936" stroke-width="1.8" opacity="0.42" />
+    <path d="M 160 1138 Q 740 1152, 1480 1132 T 2060 1146" stroke-width="2.0" opacity="0.45" />
+    <ellipse cx="420" cy="260" rx="110" ry="18" stroke-width="1.6" opacity="0.28" />
+    <ellipse cx="1760" cy="942" rx="135" ry="20" stroke-width="1.6" opacity="0.28" />
+  </g>
+
+  <!-- 2. Unfurled Horizontal Parchment Scroll (Centered inside overscan 2160x1215) -->
+  <!-- Drop shadow on tabletop -->
+  <rect x="148" y="346" width="1876" height="548" rx="14" fill="#24150C" opacity="0.48" />
+
+  <!-- Top & bottom silk brocade scroll border strips -->
+  <rect x="166" y="328" width="1828" height="540" rx="6" fill="#9E4B3B" stroke="#3A281C" stroke-width="3.4" />
+  <rect x="176" y="338" width="1808" height="520" rx="3" fill="none" stroke="#C99D52" stroke-width="2.0" opacity="0.68" />
+
+  <!-- Inner parchment sheet -->
+  <rect x="184" y="358" width="1792" height="480" fill="url(#scroll-paper)" stroke="#4A3222" stroke-width="2.4" />
+  <rect x="184" y="358" width="1792" height="480" fill="url(#scroll-vert-shade)" />
+
+  <!-- Subtle ink-wash mountain backdrop inside scroll -->
+  <path d="M 186 730 Q 410 640, 680 690 Q 940 735, 1240 620 Q 1520 515, 1790 645 Q 1890 685, 1974 660 L 1974 836 L 186 836 Z"
+        fill="url(#ink-mtn-scroll)" />
+
+  <!-- Faint decorative inner frame + central horizontal baseline for Remotion overlay -->
+  <rect x="204" y="376" width="1752" height="444" fill="none" stroke="#C9B898" stroke-width="1.8" opacity="0.7" />
+  <line x1="230" y1="686" x2="1930" y2="686" stroke="#302117" stroke-width="6.0" opacity="0.24" stroke-linecap="round" />
+
+  <!-- 3. Left & Right Turned Wooden Rollers with Brass Caps -->
+  <!-- Left roller -->
+  <g id="roller-left">
+    <rect x="146" y="256" width="24" height="56" rx="8" fill="url(#brass-cap)" stroke="#3A281C" stroke-width="2.6" />
+    <rect x="146" y="884" width="24" height="56" rx="8" fill="url(#brass-cap)" stroke="#3A281C" stroke-width="2.6" />
+    <rect x="138" y="302" width="40" height="592" rx="14" fill="url(#roller-wood)" stroke="#2A190F" stroke-width="3.6" />
+    <line x1="149" y1="322" x2="149" y2="874" stroke="#785339" stroke-width="2.4" opacity="0.55" stroke-linecap="round" />
+  </g>
+
+  <!-- Right roller -->
+  <g id="roller-right">
+    <rect x="1990" y="256" width="24" height="56" rx="8" fill="url(#brass-cap)" stroke="#3A281C" stroke-width="2.6" />
+    <rect x="1990" y="884" width="24" height="56" rx="8" fill="url(#brass-cap)" stroke="#3A281C" stroke-width="2.6" />
+    <rect x="1982" y="302" width="40" height="592" rx="14" fill="url(#roller-wood)" stroke="#2A190F" stroke-width="3.6" />
+    <line x1="1993" y1="322" x2="1993" y2="874" stroke="#785339" stroke-width="2.4" opacity="0.55" stroke-linecap="round" />
+  </g>
+</svg>

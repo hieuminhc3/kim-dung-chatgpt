@@ -3,6 +3,7 @@ import { AbsoluteFill, Easing, Series, interpolate, useCurrentFrame, useVideoCon
 import { SceneFinish } from '../components/SceneFinish';
 import { strikeZoom } from '../components/CombatFX';
 import { AudioController, isSpeechIntervalActive } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { CharacterRig } from '../components/CharacterRig';
 import { HangLongPalm, PALM_RECOVERY, PALM_WINDUP, palmShake, QiAction, qiCues } from '../components/HangLongPalm';
 import { ParallaxStage } from '../components/ParallaxStage';
@@ -11,7 +12,6 @@ import { TimelineScroll } from '../components/TimelineScroll';
 import { cueFrame } from '../config/sceneCues';
 import { SCENE_DURATIONS, SCENE_SPEECH_INTERVALS, VIDEO_FPS } from '../config/timings';
 import {
-  CharacterRimGlow,
   ContourQiAura,
   CrownTitleBadge,
   FloatingPortraitBadge,
@@ -42,13 +42,13 @@ const Scene09MultipolarMap: React.FC = () => {
     extrapolateRight: 'clamp',
   });
   const regions = [
-    { name: 'Đại Tống', x: 960, y: 475, color: '#783e27', at: cueFrame('SC-09', 'Đại Tống giàu có', 155) },
-    { name: 'Đại Liêu', x: 1160, y: 287, color: '#5f432d', at: cueFrame('SC-09', 'Đại Liêu hùng cứ', 210) },
-    { name: 'Đại Lý', x: 740, y: 747, color: '#2f544b', at: cueFrame('SC-09', 'Đại Lý sùng Phật', 265) },
-    { name: 'Tây Hạ', x: 680, y: 391, color: '#755735', at: cueFrame('SC-09', 'Tây Hạ và Thổ Phồn', 315) },
-    { name: 'Thổ Phồn', x: 464, y: 552, color: '#3b5850', at: cueFrame('SC-09', 'Thổ Phồn án ngữ', 338) },
+    { name: 'Đại Tống', x: 960, y: 475, color: '#783e27', at: cueFrame('SC-09', 'Đại Tống giàu có', 212) },
+    { name: 'Đại Liêu', x: 1160, y: 287, color: '#5f432d', at: cueFrame('SC-09', 'Đại Liêu hùng cứ', 266) },
+    { name: 'Đại Lý', x: 740, y: 747, color: '#2f544b', at: cueFrame('SC-09', 'Đại Lý sùng Phật', 310) },
+    { name: 'Tây Hạ', x: 680, y: 391, color: '#755735', at: cueFrame('SC-09', 'Tây Hạ và Thổ Phồn', 358) },
+    { name: 'Thổ Phồn', x: 464, y: 552, color: '#3b5850', at: cueFrame('SC-09', 'Thổ Phồn án ngữ', 378) },
   ];
-  const murongAt = cueFrame('SC-09', 'tàn dư Đại Yên', 395);
+  const murongAt = cueFrame('SC-09', 'tàn dư Đại Yên', 434);
 
   return (
     <AbsoluteFill>
@@ -79,15 +79,6 @@ const Scene09MultipolarMap: React.FC = () => {
 
         <FloatingPortraitBadge slug="mo-dung-phuc" name="Mộ Dung Phục" subtitle="Mộng phục quốc Đại Yên"
           x={1440} y={608} size={119} appearFrame={murongAt} />
-        <RoleSpeechTag
-          badge="MỘ DUNG THỊ"
-          name="Mộ Dung Phục"
-          quote="Khôi phục Đại Yên!"
-          x={1440}
-          y={534}
-          startFrame={murongAt + 6}
-          endFrame={dur - 12}
-        />
       </ParallaxStage>
 
       <InkBrushIntroCard
@@ -96,7 +87,6 @@ const Scene09MultipolarMap: React.FC = () => {
         eyebrow="ĐỊA CHÍNH TRỊ THẾ KỶ XI"
         name="Thế cục Bắc Tống"
         subtitle="Bối cảnh ngũ hùng phân tranh"
-        stampText="THIÊN LONG BÁT BỘ"
         align="left"
         top={112}
       />
@@ -127,7 +117,6 @@ const Scene10QiMastery: React.FC = () => {
   const technique = frame >= techniques[2].start ? techniques[2] : frame >= techniques[1].start ? techniques[1] : techniques[0];
   const age = frame - technique.at;
   const showing = age >= -PALM_WINDUP && age < PALM_RECOVERY;
-  const glowColor = technique.mode === 'wall' ? '#F6D27A99' : '#8CE2F299';
 
   return (
     <AbsoluteFill>
@@ -152,20 +141,19 @@ const Scene10QiMastery: React.FC = () => {
           yStand={932}
           scale={1.15}
           active={showing}
+          applyContourFilter={!showing}
           tone={technique.mode === 'wall' ? 'jade' : 'ice'}
           variant={technique.mode === 'wall' ? 'zen_lotus' : 'six_meridians'}
           intensity={1.12}
           seed={`sc10-${technique.slug}-${technique.mode}`}
         >
-          <CharacterRimGlow x={656} y={932} ringAt={technique.at} color={glowColor} active={showing}>
-            {showing ? (
-              <QiAction age={age} slug={technique.slug} archetype={technique.archetype} mode={technique.mode}
-                hasBeard={technique.archetype === 'monk'} x={656} yStand={932} scale={1.15} />
-            ) : (
-              <CharacterRig slug={technique.slug} archetype={technique.archetype} hasBeard={technique.archetype === 'monk'}
-                x={656} yStand={932} scale={1.15} action="idle" expression="neutral" showMotionFx={false} showFaceFx={false} />
-            )}
-          </CharacterRimGlow>
+          {showing ? (
+            <QiAction age={age} slug={technique.slug} archetype={technique.archetype} mode={technique.mode}
+              hasBeard={technique.archetype === 'monk'} x={656} yStand={932} scale={1.15} />
+          ) : (
+            <CharacterRig slug={technique.slug} archetype={technique.archetype} hasBeard={technique.archetype === 'monk'}
+              x={656} yStand={932} scale={1.15} action="idle" expression="neutral" showMotionFx={false} showFaceFx={false} />
+          )}
         </ContourQiAura>
         <CrownTitleBadge
           text="Đoàn Dự"
@@ -200,7 +188,6 @@ const Scene10QiMastery: React.FC = () => {
         eyebrow="HOÀNG TỘC ĐẠI LÝ · PHÁI TIÊU DAO"
         name="Đoàn Dự"
         subtitle="Lục Mạch Thần Kiếm · Bắc Minh Thần Công"
-        stampText="KIẾM KHÍ SIÊU NHIÊN"
         accentColor="#81C8DC"
         align="right"
         top={245}
@@ -211,7 +198,6 @@ const Scene10QiMastery: React.FC = () => {
         eyebrow="TÀNG KINH CÁC · THIẾU LÂM"
         name="Vô Danh Thần Tăng"
         subtitle="Phất nhẹ tay áo hóa giải đòn sấm sét"
-        stampText="THẦN CÔNG HỘ THỂ"
         accentColor="#E5B85B"
         align="right"
         top={245}
@@ -257,7 +243,10 @@ const Scene11ShaolinBrothers: React.FC = () => {
   const palmAt = sc11PalmAt();
   const palmAge = frame - palmAt;
   const inPalm = palmAge >= -PALM_WINDUP && palmAge < PALM_RECOVERY;
-  const zoom = inPalm ? interpolate(palmAge, [-PALM_WINDUP, -7, 2, PALM_RECOVERY], [1.25, 1.35, 1.35, 1.2]) : 1;
+  const zoom = inPalm ? interpolate(palmAge, [-PALM_WINDUP, -7, 2, PALM_RECOVERY], [1.25, 1.35, 1.35, 1.2], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  }) : 1;
   const brothersHideAt = palmAt - PALM_WINDUP - 4;
 
   return (
@@ -281,7 +270,7 @@ const Scene11ShaolinBrothers: React.FC = () => {
         particleCount={24}
       >
         {inPalm ? (
-          <ContourQiAura x={675} yStand={917} scale={1.13} active tone="gold" variant="dragon_flame" intensity={1.18} seed="sc11-hanglong">
+          <ContourQiAura x={675} yStand={917} scale={1.13} active applyContourFilter={false} tone="gold" variant="dragon_flame" intensity={1.18} seed="sc11-hanglong">
             <HangLongPalm age={palmAge} x={675} yStand={917} scale={1.13} />
           </ContourQiAura>
         ) : (
@@ -390,16 +379,6 @@ const Scene12YanmenPass: React.FC = () => {
         top={114}
         accentColor="#E5B85B"
       />
-
-      <RubberStamp
-        text="ĐỨT GÃY TRUYỀN THỪA"
-        startFrame={260}
-        endFrame={dur - 12}
-        x={1480}
-        y={230}
-        size="lg"
-        angle={-5}
-      />
     </AbsoluteFill>
   );
 };
@@ -430,7 +409,7 @@ const Scene13JingkangDrop: React.FC = () => {
         milestones={[
           {
             id: 'sc13-dd',
-            year: 'Lục Mạch ➔ Nhất Dương Chỉ',
+            year: 'Lục Mạch → Nhất Dương Chỉ',
             title: 'Đoàn Dự',
             x: 420,
             portraitSlug: 'doan-du',
@@ -471,7 +450,7 @@ const Scene13JingkangDrop: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          bottom: 72,
+          bottom: 112,
           left: '50%',
           transform: 'translateX(-50%)',
           zIndex: 44,
@@ -533,6 +512,7 @@ export const Ch02ThienLong: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+      <BgmController mode="chapter" chapterId="ch02" />
       <Series>
         <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-09']} name="SC-09 · Bản đồ Bắc Tống" premountFor={VIDEO_FPS}>
           <SceneFinish sceneId="SC-09">

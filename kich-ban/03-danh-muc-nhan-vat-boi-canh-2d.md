@@ -110,12 +110,12 @@ Tài liệu này liệt kê **bối cảnh (`1920×1080`)**, **nhân vật tách
 
 Tất cả đạo cụ cận cảnh dựng bằng **SVG vector nét mực `#3E1D10`** (xuất thẳng sang `video-remotion/public/dao-cu/` để sắc nét tuyệt đối ở mọi mức `scale` trong Remotion):
 
-- **Đồ họa Phòng Host & Mở đầu (`SC-04`):** `ke-15-bo-truyen-kim-dung.svg`, `cau-doi-14-bo-truyen.svg`
-- **Xuân Thu – Tống – Nguyên (`SC-05`..`SC-18`):** `bo-gai-va-mat-dang.svg` (`SC-05`), `giay-chu-tinh-khang.svg` (`SC-14`), `co-mong-co-mat-troi.svg` (`SC-17`), `do-long-dao-doc.svg`, `y-thien-kiem-doc.svg`, `bo-3-bi-kip-trong-dao-kiem.svg` (`SC-18`, `SC-22`)
+- **Đồ họa Phòng Host & Mở đầu (`SC-04`):** `ke-15-bo-truyen-kim-dung.svg`; đôi câu đối đã chuyển sang render bằng TSX/Typography (`CoupletText` / `ParchmentScroll` trong `Ch00ColdOpen.tsx`, thay thế `cau-doi-14-bo-truyen.svg` đã gỡ)
+- **Xuân Thu – Tống – Nguyên (`SC-05`..`SC-18`):** `bo-gai-va-mat-dang.svg` (`SC-05`), `giay-chu-tinh-khang.svg` (`SC-14`), `co-mong-co-mat-troi.svg` (`SC-17`); mặt cắt Đồ Long – Ỷ Thiên & 3 bí kíp (`SC-18`, `SC-22`) đã chuyển sang component TSX/SVG `ForgeSecrets.tsx` (thay thế `do-long-dao-doc.svg`, `y-thien-kiem-doc.svg`, `bo-3-bi-kip-trong-dao-kiem.svg` đã gỡ)
 - **Minh – Ngoại biên (`SC-26`..`SC-30`):** `sach-quy-hoa-bao-dien.svg` (`SC-26`), `sach-lien-thanh-quyet.svg`, `ruong-kho-bau.svg` (`SC-29`), `ban-do-cao-xuong.svg`, `ban-co-vay-va-am-tra.svg` (`SC-30`)
 - **Cuối Minh – Nhà Thanh (`SC-31`..`SC-39`):** `hong-y-dai-phao.svg` (`SC-31`, `SC-35`), `ban-tho-vien-sung-hoan.svg` (`SC-31`), `uyen-uong-dao-va-cuon-tranh.svg` (`SC-33`), `hiep-uoc-nerchinsk.svg` (`SC-35`), `sach-thu-kiem-an-cuu-luc.svg` (`SC-36`), `sach-phi-ho-ngoai-truyen.svg` (`SC-37`), `to-lich-can-long-1780.svg` (`SC-38`, mở hồi tưởng)
 - **Cờ hiệu 8 đại môn phái (`SC-21`, `SC-23`, `SC-42`):** `co-phai-thieu-lam.svg`, `co-phai-vo-dang.svg`, `co-phai-hoa-son-kiem.svg`, `co-phai-cai-bang.svg`, `co-phai-minh-giao.svg`, `co-phai-toan-chan.svg`, `co-phai-nhat-nguyet.svg`, `co-phai-nga-mi.svg`
-- **Linh thú 2D cel-shaded (`video-remotion/public/dao-cu/con-vat/`, tạo qua `image-generator` + tách nền khóa sáng):** `bach-vien-vuon-trang.png` (`SC-06`), `de-trang-a-thanh.png` (`SC-06`), `rong-vang-hang-long-bay.png` (`SC-11`)
+- **Linh thú 2D cel-shaded (`video-remotion/public/dao-cu/con-vat/`):** `bach-vien-vuon-trang.png` (`SC-06`), `de-trang-a-thanh.png` (`SC-06`); rồng vàng Hàng Long (`SC-11`) đã chuyển sang component TSX/SVG `<HangLongPalm />` (`HangLongPalm.tsx`, thay thế `rong-vang-hang-long-bay.png` đã gỡ)
 
 ## 4. Tài nguyên cho các cú cắt bổ sung
 

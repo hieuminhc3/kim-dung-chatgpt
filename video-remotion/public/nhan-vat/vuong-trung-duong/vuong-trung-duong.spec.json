@@ -1,0 +1,39 @@
+{
+  "name": "Vương Trùng Dương",
+  "slug": "vuong-trung-duong",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#EBC2AA",
+    "skinShadow": "#CFA38B",
+    "hair": "#D0CFCD",
+    "hairShadow": "#B0AFAD",
+    "beard": "#D0CFCD",
+    "robe": "#627a9b",
+    "robeShadow": "#435575",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#DDD4BE",
+    "belt": "#2E3D47",
+    "beltShadow": "#1F2A31",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "long_sage_beard",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "neutral"
+  }
+}

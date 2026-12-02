@@ -1,0 +1,24 @@
+{
+  "name": "Vách Núi Tuyết & Biển Mây (Đỉnh Tuyết Sơn 1780)",
+  "slug": "vach-nui-tuyet-bien-may",
+  "group": "A1_snow_cliff_cloud_sea",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/vach-nui-tuyet-bien-may/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 2160,
+    "height": 1215,
+    "overscan": true
+  },
+  "stage": {
+    "yHorizon": 778,
+    "yStand": 1020,
+    "leftActorX": 720,
+    "rightActorX": 1440
+  },
+  "fxOverlay": {
+    "type": "snow",
+    "count": 120,
+    "seed": 1780
+  },
+  "timeVariants": ["day"]
+}

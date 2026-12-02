@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g id="hair_front_hat"><path d="M 178 278 C 179 292, 181 304, 186 308 C 193 305, 196 292, 197 274 L 198 248 C 209 246, 219 239, 224 228 C 242 221, 266 222, 282 229 C 296 222, 314 225, 327 232 C 338 228, 348 235, 354 249 C 357 256, 358 265, 359 274 C 369 244, 366 202, 342 178 C 321 158, 286 151, 248 152 C 204 153, 166 170, 146 202 C 134 224, 135 256, 148 282 C 156 274, 168 272, 178 278 Z" fill="#362F31" stroke="#3E1D10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 152 276 C 142 254, 141 226, 152 204 C 168 178, 200 162, 236 158 C 204 168, 174 188, 164 218 C 157 240, 160 262, 170 274 C 163 272, 156 273, 152 276 Z"
+            fill="#241E20" opacity="0.65"/>
+      <path d="M 164 206 C 184 192, 206 196, 226 186 C 248 176, 274 182, 296 192 M 154 234 C 172 222, 192 228, 210 218 M 204 172 C 232 162, 264 166, 292 174 C 312 180, 326 190, 338 202 M 252 204 C 274 198, 298 202, 318 212 C 332 218, 344 226, 350 236 M 322 216 C 331 224, 336 234, 334 244"
+            fill="none" stroke="#281812" stroke-width="2.6" stroke-linecap="round"/></g>
+</svg>

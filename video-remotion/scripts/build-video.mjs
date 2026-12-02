@@ -1,18 +1,20 @@
 import { spawnSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 process.chdir(fileURLToPath(new URL('..', import.meta.url)));
 const manifest = JSON.parse(readFileSync('public/audio/voiceover/manifest.json', 'utf8'));
 const wordTimings = JSON.parse(readFileSync('src/config/word-timings.json', 'utf8'));
-const remotion = './node_modules/.bin/remotion';
+const remotionCli = './node_modules/@remotion/cli/remotion-cli.js';
 const entrypoint = 'src/index.ts';
-const [mode = 'draft', selectedChapter] = process.argv.slice(2);
+const rawArgs = process.argv.slice(2);
+const resume = rawArgs.includes('--resume');
+const [mode = 'draft', selectedChapter] = rawArgs.filter((arg) => arg !== '--resume');
 const chapters = manifest.chapters.filter((chapter) => !selectedChapter || chapter.chapterId === selectedChapter);
 
 if (!['draft', 'stills', 'master', 'chapters'].includes(mode) || chapters.length === 0 ||
     (selectedChapter && ['master', 'chapters'].includes(mode))) {
-  throw new Error('Cách dùng: build-video.mjs draft [ch00..ch08] | stills [ch00..ch08] | master | chapters');
+  throw new Error('Cách dùng: build-video.mjs draft [ch00..ch08] | stills [ch00..ch08] | master [--resume] | chapters');
 }
 
 mkdirSync('out', { recursive: true });
@@ -32,6 +34,18 @@ function capture(command, args) {
   return result;
 }
 
+function runRemotion(args) {
+  run(process.execPath, [remotionCli, ...args]);
+}
+
+function readMusicCredits() {
+  const creditsPath = 'public/audio/bgm/CREDITS.md';
+  if (!existsSync(creditsPath)) return '';
+  const md = readFileSync(creditsPath, 'utf8');
+  const blocks = [...md.matchAll(/```text\r?\n([\s\S]*?)```/g)].map((m) => m[1].trim()).filter(Boolean);
+  return blocks.length ? `\n---\nMusic Credits:\n\n${blocks.join('\n\n')}\n` : '';
+}
+
 function writeChapters() {
   let frames = 0;
   const lines = manifest.chapters.map((chapter) => {
@@ -40,12 +54,33 @@ function writeChapters() {
     frames += chapter.durationFrames;
     return `${time} ${chapter.title}`;
   });
-  writeFileSync('out/youtube-chapters.txt', lines.join('\n') + '\n');
+  writeFileSync('out/youtube-chapters.txt', lines.join('\n') + '\n' + readMusicCredits(), 'utf8');
+}
+
+function isChapterComplete(filename, chapter) {
+  if (!existsSync(filename)) return false;
+  try {
+    const probe = JSON.parse(capture('ffprobe', ['-v', 'error', '-show_streams', '-of', 'json', filename]).stdout);
+    const video = probe.streams.find((stream) => stream.codec_type === 'video');
+    const audio = probe.streams.find((stream) => stream.codec_type === 'audio');
+    if (!video || !audio) return false;
+    const [fpsNumerator, fpsDenominator] = video.r_frame_rate.split('/').map(Number);
+    return video.width === 1920 && video.height === 1080 &&
+      fpsNumerator / fpsDenominator === manifest.fps &&
+      Number(video.nb_frames) === chapter.durationFrames &&
+      Number(audio.sample_rate) === manifest.sampleRate;
+  } catch {
+    return false;
+  }
 }
 
 function renderChapter(chapter) {
   const path = `out/${chapter.chapterId}`;
-  run(remotion, [
+  if (resume && isChapterComplete(`${path}.mp4`, chapter)) {
+    console.log(`Bỏ qua ${chapter.chapterId}.mp4 (đã hoàn thành đủ ${chapter.durationFrames} frames).`);
+    return;
+  }
+  runRemotion([
     'render', entrypoint, chapter.compositionId, `${path}.tmp.mp4`,
     '--codec=h264', '--crf=15', '--pixel-format=yuv420p', '--color-space=bt709',
     '--x264-preset=slow', '--image-format=png',
@@ -127,7 +162,7 @@ function renderStills(chapter) {
   mkdirSync(dir, { recursive: true });
   const staging = mkdtempSync('out/qc/render-');
   try {
-    run(remotion, [
+    runRemotion([
       'render', entrypoint, chapter.compositionId, staging, '--sequence', '--image-format=png',
       `--frames=${index.map(({ chapterFrame }) => chapterFrame).sort((a, b) => a - b).join(',')}`,
       '--concurrency=3', '--log=warn',

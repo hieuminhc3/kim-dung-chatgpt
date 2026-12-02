@@ -1,0 +1,40 @@
+{
+  "name": "Lý Tự Thành",
+  "slug": "ly-tu-thanh",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E2AE93",
+    "skinShadow": "#C69278",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#6D4238",
+    "robeShadow": "#4F2E27",
+    "lapel": "#96684E",
+    "innerCollar": "#DDD2BC",
+    "belt": "#4A3A32",
+    "beltShadow": "#332721",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "headband",
+    "accessoryColor": "#9C3D32",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "angry"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Trục Thời Gian Bắc Tống – Nam Tống – Nguyên",
+  "slug": "truc-thoi-gian-tong-nguyen",
+  "group": "D2_timeline_scroll",
+  "mode": "procedural_vector",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 736,
+    "yStand": 736
+  },
+  "timeline": {
+    "parchmentCenter": "#EBDDC1",
+    "parchmentCorner": "#C2B59E",
+    "axisY": 736,
+    "axisHeight": 14,
+    "dynasties": [
+      { "label": "Bắc Tống", "startX": 0, "endX": 560, "color": "#49627A" },
+      { "label": "Nam Tống", "startX": 568, "endX": 1680, "color": "#55708A" },
+      { "label": "Nguyên", "startX": 1688, "endX": 1920, "color": "#948B72" }
+    ],
+    "bookSpans": [
+      { "title": "Thiên Long Bát Bộ", "startX": 80, "endX": 460, "color": "#6A4B6E" },
+      { "title": "Thần Điêu Đại Hiệp", "startX": 740, "endX": 1240, "color": "#9E4B3B" }
+    ],
+    "milestones": [
+      { "year": "1093", "x": 160, "tagY": 510, "caption": "Nhạn Môn Quan" },
+      { "year": "1127", "x": 460, "tagY": 320, "caption": "Tĩnh Khang chi sỉ" },
+      { "year": "1236", "x": 780, "tagY": 575 },
+      { "year": "1259", "x": 1120, "tagY": 575 },
+      { "year": "1273", "x": 1420, "tagY": 380, "caption": "Tương Dương thất thủ" },
+      { "year": "1279", "x": 1684, "tagY": 240, "caption": "Nam Tống mất" }
+    ]
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

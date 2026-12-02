@@ -3,6 +3,7 @@ import { AbsoluteFill, Easing, Img, Series, staticFile, useCurrentFrame, useVide
 import { SceneFinish } from '../components/SceneFinish';
 import { combatCue } from '../components/CombatSound';
 import { AudioController, type SfxCue } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { HangLongPalm, PALM_RECOVERY, PALM_WINDUP, palmShake } from '../components/HangLongPalm';
 import { HostStudio } from '../components/HostStudio';
 import { ParallaxStage } from '../components/ParallaxStage';
@@ -17,11 +18,11 @@ import { duelOffsets, guardDropLags, PalaceAction, PalaceAnticipation, PalaceBam
 import {
   CharacterRimGlow,
   ContourQiAura,
+  CrossedSwordsIcon,
   ImpactFrameFlash,
   InkBrushIntroCard,
   NonLinearCounter,
   ParchmentCard,
-  RubberStamp,
   SceneTransitionOverlay,
   StepProgressPill,
   WoodenSkillPlaque,
@@ -96,7 +97,6 @@ const Scene01: React.FC = () => {
         eyebrow="473 TCN"
         name="Cung Ngô · Cô Tô"
         subtitle="Vương cung nước Ngô · Cô Tô"
-        stampText="XUÂN THU"
         align="right"
         top={108}
       />
@@ -173,12 +173,11 @@ const Scene02: React.FC = () => {
         endFrame={reveal + 130}
         eyebrow="1780"
         name="Đỉnh Tuyết Sơn"
-        stampText="TUYẾT SƠN"
         align="right"
         top={108}
       />
       <WoodenSkillPlaque
-        text="HỒ GIA ĐAO ⚔ MIÊU GIA KIẾM"
+        text={<>HỒ GIA ĐAO<CrossedSwordsIcon />MIÊU GIA KIẾM</>}
         startFrame={summit}
         endFrame={snowBurstAt - 8}
         x={960}
@@ -252,9 +251,6 @@ const OpeningQuestion: React.FC = () => (
       whiteSpace: 'nowrap',
     }}
   >
-    <div style={{ marginBottom: 12 }}>
-      <RubberStamp text="NGHỊCH LÝ" startFrame={hostQuestion + 8} inline size="sm" angle={-4} />
-    </div>
     <SpokenText startFrame={hostQuestion} color="#2E2111" accentColor="#B8352A">Vì sao võ công</SpokenText>
     <div style={{ marginTop: 6 }}>
       <SpokenText startFrame={hostQuestion + 13} color="#8E2820" accentColor="#C29023">càng về sau càng suy tàn?</SpokenText>
@@ -286,9 +282,6 @@ const HostDiagram: React.FC<{ frame: number }> = ({ frame }) => {
             {real ? 'Thế giới thực' : 'Thế giới Kim Dung'}
           </SpokenText>
         </div>
-        {!real && (
-          <RubberStamp text="MAI MỘT" startFrame={stampAt} inline size="sm" angle={-5} />
-        )}
       </div>
       <div style={{ marginTop: 8, font: `640 44px/1.02 ${scrollSerif}` }}>
         {real ? (
@@ -336,7 +329,6 @@ const Scene03: React.FC = () => {
     <AbsoluteFill>
       <SceneAudio scene="SC-03" cues={[
         sfx('lamp_click', 16, 0.44),
-        sfx('seal_stamp', hostQuestion + 8, 0.18),
         sfx('chart_draw', hostPoint - 4, 0.23),
         { ...sfx('ch00_pond', memoryStart, 0.18, memoryLength), fadeInFrames: 4, fadeOutFrames: 7 },
         sfx('sword_clash', memoryStart + memoryLength + 12, 0.34),
@@ -345,7 +337,6 @@ const Scene03: React.FC = () => {
         sfx('qi_wave', palmRelease, 0.38),
         combatCue('qi', palmRelease, 0.18),
         sfx('dragon_roar', palmRelease + 4, 0.22),
-        sfx('seal_stamp', cueFrame('SC-03', 'tuyệt học càng mai một', 811), 0.18),
       ]} />
       {inMemory ? (
         memory < memoryLength ? <PalaceBambooDetail age={memory} duration={memoryLength} />
@@ -437,14 +428,9 @@ const CoupletText: React.FC<{ frame: number }> = ({ frame }) => {
           transformOrigin: 'left', scale: `${rule} 1`,
         }} />
         <div style={{
-          display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12,
-        }}>
-          <div style={{
-            color: '#6E3B18', font: `660 26px/1.12 ${detailFont}`,
-            opacity: footer, translate: `0 ${8 * (1 - footer)}px`,
-          }}>Việt Nữ Kiếm · 1970</div>
-          <RubberStamp text="1970" startFrame={vietNuAt + 6} inline size="sm" angle={-4} />
-        </div>
+          color: '#6E3B18', font: `660 26px/1.12 ${detailFont}`,
+          opacity: footer, translate: `0 ${8 * (1 - footer)}px`,
+        }}>Việt Nữ Kiếm · 1970</div>
       </div>
     </>
   );
@@ -453,7 +439,6 @@ const CoupletText: React.FC<{ frame: number }> = ({ frame }) => {
 const AuthorShelf: React.FC<{ frame: number }> = ({ frame }) => {
   const showCouplet = frame >= coupletAt;
   const age = showCouplet ? frame - coupletAt : frame;
-  const shelfStampAt = cueFrame('SC-04', 'mười lăm bộ tiểu thuyết', 126) + 12;
   return (
     <ParchmentCard
       accentBarColor="#9D6B4E"
@@ -466,9 +451,6 @@ const AuthorShelf: React.FC<{ frame: number }> = ({ frame }) => {
     >
       {showCouplet ? <CoupletText frame={frame} /> : (
         <>
-          <div style={{ position: 'absolute', top: 14, right: 14, pointerEvents: 'none', zIndex: 2 }}>
-            <RubberStamp text="15 BỘ TRUYỆN" startFrame={shelfStampAt} endFrame={coupletAt} inline size="sm" angle={-5} />
-          </div>
           <div style={{ display: 'flex', gap: 20, alignItems: 'center' }}>
             <Img src={portrait('kim-dung')} style={{ width: 98, height: 98, borderRadius: '50%', border: '2px solid #9D6B4E' }} />
             <div>
@@ -528,7 +510,6 @@ const OpeningChapter: React.FC<{ age: number }> = ({ age }) => {
           <path d="M 38 34 L 1038 34" stroke="#d2a869" strokeOpacity="0.45" strokeWidth="1.5" />
         </svg>
       </div>
-      <RubberStamp text="CHƯƠNG I" startFrame={titleAt + 16} x={960} y={288} size="lg" angle={-4} />
       <div style={{ position: 'relative', zIndex: 1, opacity: appear, transform: `translateY(${(1 - appear) * 26}px)` }}>
         <div style={{ font: `650 31px/1.13 ${detailFont}`, color: gold, letterSpacing: '0.095em', marginBottom: 34 }}>
           CUỐI THỜI XUÂN THU
@@ -549,13 +530,10 @@ const Scene04: React.FC = () => {
   return (
     <AbsoluteFill>
       <SceneAudio scene="SC-04" cues={[
-        sfx('seal_stamp', cueFrame('SC-04', 'mười lăm bộ tiểu thuyết', 126) + 12, 0.18),
         sfx('page_turn', coupletAt + 1, 0.39),
-        sfx('seal_stamp', vietNuAt + 6, 0.18),
         sfx('ch00_parchment', scrollAt, 0.49),
         ...timelinePages.slice(1, 4).map((offset) => sfx('page_turn', scrollAt + offset + 1, 0.21)),
         sfx('war_drum', titleAt, 0.53),
-        sfx('seal_stamp', titleAt + 16, 0.22),
       ]} />
       {frame < scrollAt ? (
         <HostStudio sceneId="SC-04" roomSlug="phong-nguoi-dan-ke-sach-go" hostX={537} hostScale={1.1}
@@ -576,6 +554,7 @@ const Scene04: React.FC = () => {
 
 export const Ch00ColdOpen: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: '#1e1b22' }}>
+    <BgmController mode="chapter" chapterId="ch00" />
     <Series>
       <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-01']} name="Cung Ngô" premountFor={VIDEO_FPS}>
         <SceneFinish sceneId="SC-01">

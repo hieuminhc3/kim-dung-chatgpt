@@ -1,0 +1,40 @@
+{
+  "name": "Lý Văn Tú",
+  "slug": "ly-van-tu",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F2C6B4",
+    "skinShadow": "#D8AA98",
+    "hair": "#342A2C",
+    "hairShadow": "#231B1D",
+    "hairRibbon": "#B23A32",
+    "robe": "#D8C3A5",
+    "robeShadow": "#B8A284",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#D8AA98",
+    "belt": "#B23A32",
+    "beltShadow": "#8A2922",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "headband",
+    "accessoryColor": "#B23A32",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "loose_long",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "sad"
+  }
+}

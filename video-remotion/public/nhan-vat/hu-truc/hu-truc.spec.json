@@ -1,0 +1,38 @@
+{
+  "name": "Hư Trúc",
+  "slug": "hu-truc",
+  "archetype": "monk",
+  "palette": {
+    "skin": "#EBC0A4",
+    "skinShadow": "#D1A388",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#7E786E",
+    "robeShadow": "#605B53",
+    "lapel": "#968E82",
+    "innerCollar": "#E6DEC8",
+    "belt": "#B36A3C",
+    "beltShadow": "#8C4E28",
+    "blush": "#DF8878"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "monk_dots_6",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "bald_monk"
+  },
+  "torso": {
+    "collarStyle": "monk_kasaya",
+    "beltStyle": "none"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "surprised"
+  }
+}

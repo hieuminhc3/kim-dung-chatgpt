@@ -1,0 +1,40 @@
+{
+  "name": "Thiết Mộc Chân",
+  "slug": "thiet-moc-chan",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#DFA98E",
+    "skinShadow": "#C28C72",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#78493A",
+    "robeShadow": "#593428",
+    "lapel": "#B88C58",
+    "innerCollar": "#E6DEC8",
+    "belt": "#4A3528",
+    "beltShadow": "#33241B",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "accessoryColor": "#78493A",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "fur_cap"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "angry"
+  }
+}

@@ -157,18 +157,18 @@ export const CH02_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-10",
-    "text": "và Bát Hoang Lục Hợp Duy Ngã Độc Tôn",
+    "text": "và Bát Hoang Lục Hợp Duy Ngã Độc Tôn Công",
     "startFrame": 903,
-    "endFrame": 968,
+    "endFrame": 972,
     "chapterStartFrame": 1442,
-    "chapterEndFrame": 1507
+    "chapterEndFrame": 1511
   },
   {
     "sceneId": "SC-10",
-    "text": "Công giúp Thiên Sơn Đồng Lão phản lão hoàn đồng.",
-    "startFrame": 968,
+    "text": "giúp Thiên Sơn Đồng Lão phản lão hoàn đồng.",
+    "startFrame": 972,
     "endFrame": 1040,
-    "chapterStartFrame": 1507,
+    "chapterStartFrame": 1511,
     "chapterEndFrame": 1579
   },
   {
@@ -223,32 +223,32 @@ export const CH02_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-11",
     "text": "Hư Trúc gom trọn hơn hai trăm năm",
     "startFrame": 168,
-    "endFrame": 225,
+    "endFrame": 221,
     "chapterStartFrame": 2103,
-    "chapterEndFrame": 2160
+    "chapterEndFrame": 2156
   },
   {
     "sceneId": "SC-11",
     "text": "nội lực của ba lão nhân phái Tiêu Dao;",
-    "startFrame": 225,
-    "endFrame": 289,
-    "chapterStartFrame": 2160,
-    "chapterEndFrame": 2224
+    "startFrame": 221,
+    "endFrame": 290,
+    "chapterStartFrame": 2156,
+    "chapterEndFrame": 2225
   },
   {
     "sceneId": "SC-11",
-    "text": "Đoàn Dự mang trong mình cả Bắc",
-    "startFrame": 289,
-    "endFrame": 338,
-    "chapterStartFrame": 2224,
-    "chapterEndFrame": 2273
+    "text": "Đoàn Dự mang trong mình cả Bắc Minh Thần Công",
+    "startFrame": 290,
+    "endFrame": 357,
+    "chapterStartFrame": 2225,
+    "chapterEndFrame": 2292
   },
   {
     "sceneId": "SC-11",
-    "text": "Minh Thần Công lẫn Lục Mạch Thần Kiếm;",
-    "startFrame": 338,
+    "text": "lẫn Lục Mạch Thần Kiếm;",
+    "startFrame": 357,
     "endFrame": 395,
-    "chapterStartFrame": 2273,
+    "chapterStartFrame": 2292,
     "chapterEndFrame": 2330
   },
   {

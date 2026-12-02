@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g id="hand_front_palm" transform="translate(402, 420) rotate(10)">
+    <path d="M -19 5 C -24 -2, -21 -12, -14 -12 C -10 -12, -8 -7, -7 -4 C -7 -16, -1 -22, 4 -21 C 9 -20, 9 -12, 8 -7 C 11 -18, 18 -21, 22 -17 C 26 -13, 22 -4, 19 0 C 24 -7, 30 -7, 31 -2 C 32 3, 26 10, 20 14 C 14 21, 3 23, -7 21 C -16 19, -20 13, -19 5 Z"
+          fill="#E7B99E" stroke="#3E1D10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M -15 9 C -8 18, 6 20, 17 12 C 12 19, 2 21, -7 19 C -13 18, -16 14, -15 9 Z" fill="#CC9D82"/>
+  </g>
+</svg>

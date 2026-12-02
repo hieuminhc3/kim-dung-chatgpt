@@ -1,0 +1,38 @@
+{
+  "name": "Dương Quá",
+  "slug": "duong-qua",
+  "archetype": "male",
+  "palette": {
+    "skin": "#EEC0A2",
+    "skinShadow": "#D4A186",
+    "hair": "#423B38",
+    "hairShadow": "#2E2927",
+    "robe": "#485B57",
+    "robeShadow": "#33423F",
+    "lapel": "#3D4E4A",
+    "innerCollar": "#EAE2CE",
+    "belt": "#2D3436",
+    "beltShadow": "#1F2426",
+    "blush": "#E67A68"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "wavy_mullet",
+    "frontStyle": "wavy_warrior"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "heavy_iron_sword",
+    "actionExpression": "angry"
+  }
+}

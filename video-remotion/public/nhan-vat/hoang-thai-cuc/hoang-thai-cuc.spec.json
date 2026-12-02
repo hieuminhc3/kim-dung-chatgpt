@@ -1,0 +1,39 @@
+{
+  "name": "Hoàng Thái Cực",
+  "slug": "hoang-thai-cuc",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E8B79D",
+    "skinShadow": "#CC9B82",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#3C4C63",
+    "robeShadow": "#2B374A",
+    "lapel": "#CFA044",
+    "innerCollar": "#EEE6D1",
+    "belt": "#8F3B32",
+    "beltShadow": "#6B2A23",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "goatee",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "qing_braid",
+    "frontStyle": "qing_cap"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

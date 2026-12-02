@@ -1,0 +1,38 @@
+{
+  "name": "Lệnh Hồ Xung",
+  "slug": "lenh-ho-xung",
+  "archetype": "male",
+  "palette": {
+    "skin": "#EEC0A6",
+    "skinShadow": "#D2A288",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#4B6885",
+    "robeShadow": "#364D63",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#DDD4BE",
+    "belt": "#9E4438",
+    "beltShadow": "#783127",
+    "blush": "#E28374"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "wavy_mullet",
+    "frontStyle": "wavy_warrior"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "happy"
+  }
+}

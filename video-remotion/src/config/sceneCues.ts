@@ -15,11 +15,38 @@ const speechByScene = new Map(manifest.scenes.map((scene) => {
     const timestamps = aligned?.[utteranceIndex];
     const frames = timestamps?.text === utterance.text && timestamps.startFrame === utterance.startFrame &&
       timestamps.endFrame === utterance.endFrame ? timestamps.frames : undefined;
-    const tokens = spoken.map((word, index) => ({
-      word,
-      frame: frames?.[index] ?? Math.round(utterance.startFrame +
-        (utterance.endFrame - utterance.startFrame) * index / spoken.length),
-    }));
+    const tokens = spoken.map((word, index) => {
+      const exact = frames?.[index];
+      if (exact !== null && exact !== undefined) return { word, frame: exact };
+      if (!frames) {
+        return {
+          word,
+          frame: Math.round(utterance.startFrame +
+            (utterance.endFrame - utterance.startFrame) * index / spoken.length),
+        };
+      }
+      let prevIdx = -1;
+      for (let k = index - 1; k >= 0; k--) {
+        if (frames[k] !== null && frames[k] !== undefined) {
+          prevIdx = k;
+          break;
+        }
+      }
+      let nextIdx = spoken.length;
+      for (let k = index + 1; k < spoken.length; k++) {
+        if (frames[k] !== null && frames[k] !== undefined) {
+          nextIdx = k;
+          break;
+        }
+      }
+      const anchorPrevIdx = prevIdx >= 0 ? prevIdx : 0;
+      const prevFrame = prevIdx >= 0 ? frames[prevIdx]! : utterance.startFrame;
+      const nextFrame = nextIdx < spoken.length ? frames[nextIdx]! : utterance.endFrame;
+      const frame = anchorPrevIdx === nextIdx
+        ? prevFrame
+        : Math.round(prevFrame + (nextFrame - prevFrame) * (index - anchorPrevIdx) / (nextIdx - anchorPrevIdx));
+      return { word, frame };
+    });
     return { startFrame: utterance.startFrame, endFrame: utterance.endFrame, tokens };
   });
   return [scene.sceneId, { utterances, tokens: utterances.flatMap((utterance) => utterance.tokens) }] as const;

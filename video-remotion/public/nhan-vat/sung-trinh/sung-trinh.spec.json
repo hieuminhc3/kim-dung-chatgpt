@@ -1,0 +1,39 @@
+{
+  "name": "Vua Sùng Trinh",
+  "slug": "sung-trinh",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#EBC0A8",
+    "skinShadow": "#CFA28B",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#6E2E35",
+    "robeShadow": "#4F1F24",
+    "lapel": "#C4984B",
+    "innerCollar": "#EEE6D1",
+    "belt": "#C4984B",
+    "beltShadow": "#997332",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "goatee",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "scholar_hat"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "fearful"
+  }
+}

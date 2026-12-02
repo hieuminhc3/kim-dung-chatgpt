@@ -5,6 +5,7 @@ import { ActionLayer, actionPose, weaponPoint, WeaponTrail, type MotionKey } fro
 import { strikeZoom } from '../components/CombatFX';
 import { combatCue } from '../components/CombatSound';
 import { AudioController } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { CharacterRig } from '../components/CharacterRig';
 import { HangLongPalm, PALM_RECOVERY, PALM_WINDUP, palmShake, qiCues } from '../components/HangLongPalm';
 import { HostStudio } from '../components/HostStudio';
@@ -40,7 +41,6 @@ const Scene40FullScroll: React.FC = () => {
         totalDurationFrames={dur}
         sfxCues={[
           { src: 'audio/sfx/sfx_ch00_parchment.wav', frame: reveal, volume: 0.58 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: reveal + 18, volume: 0.18 },
         ]}
       />
 
@@ -48,15 +48,6 @@ const Scene40FullScroll: React.FC = () => {
         0, firstPage, firstPage + pageDuration, firstPage + 2 * pageDuration, firstPage + 3 * pageDuration,
       ]} />
 
-      <RubberStamp
-        text="2.200 NĂM · TOÀN CẢNH KIM DUNG"
-        startFrame={reveal + 18}
-        endFrame={dur - 8}
-        x={960}
-        y={190}
-        angle={-3}
-        size="lg"
-      />
       <SceneTransitionOverlay mode="iris-open" startFrame={0} durationInFrames={18} />
     </AbsoluteFill>
   );
@@ -76,19 +67,17 @@ const Scene41FourLaws: React.FC = () => {
       title: '1. Phễu rò rỉ truyền thừa',
       start: cueFrame('SC-41', 'Thứ nhất', 0),
       accentColor: '#C16E54',
-      stampText: 'RÒ RỈ TRUYỀN THỪA',
       details: [
         { text: '18', at: palmsAt[0] },
-        { text: '➔ 14', at: palmsAt[1] },
-        { text: '➔ 12 chưởng', at: palmsAt[2] },
-        { text: '· Lục Mạch ➔ Nhất Dương Chỉ', at: cueFrame('SC-41', 'từ Lục Mạch Thần Kiếm', 617) },
+        { text: '→ 14', at: palmsAt[1] },
+        { text: '→ 12 chưởng', at: palmsAt[2] },
+        { text: '· Lục Mạch → Nhất Dương Chỉ', at: cueFrame('SC-41', 'từ Lục Mạch Thần Kiếm', 617) },
       ],
     },
     {
       title: '2. Ba đại đứt gãy chiến tranh',
-      start: cueFrame('SC-41', 'Thứ hai', 620),
+      start: cueFrame('SC-41', 'Thứ hai', 766),
       accentColor: '#D4945B',
-      stampText: 'ĐỨT GÃY CHIẾN TRANH',
       details: [
         { text: '1127 Tĩnh Khang', at: cueFrame('SC-41', 'Họa Tĩnh Khang', 855) },
         { text: '· 1273 Tương Dương', at: cueFrame('SC-41', 'đêm Tương Dương', 928) },
@@ -97,9 +86,8 @@ const Scene41FourLaws: React.FC = () => {
     },
     {
       title: '3. Hoàng quyền thuần hóa giang hồ',
-      start: cueFrame('SC-41', 'Thứ ba', 960),
+      start: cueFrame('SC-41', 'Thứ ba', 1296),
       accentColor: '#C29023',
-      stampText: 'HOÀNG QUYỀN THUẦN HÓA',
       details: [
         { text: 'Chu Nguyên Chương (1368)', at: cueFrame('SC-41', 'Chu Nguyên Chương', 1562) },
         { text: '· Đại hội Càn Long (1770)', at: cueFrame('SC-41', 'Đại hội Chưởng môn', 1621) },
@@ -107,9 +95,8 @@ const Scene41FourLaws: React.FC = () => {
     },
     {
       title: '4. Hỏa khí cận đại khai tử thần công',
-      start: cueFrame('SC-41', 'Và thứ tư', 1350),
+      start: cueFrame('SC-41', 'Và thứ tư', 1803),
       accentColor: '#2B5B84',
-      stampText: 'HỎA KHÍ KHAI TỬ',
       details: [
         { text: 'Hồng Y Đại Pháo', at: cueFrame('SC-41', 'Trước Hồng Y Đại Pháo', 1915) },
         { text: '& Súng kíp triều Thanh', at: cueFrame('SC-41', 'hay hạm đội pháo binh', 1969) },
@@ -126,7 +113,7 @@ const Scene41FourLaws: React.FC = () => {
     'dao-cu/co-than-long.svg',
   ][currentLaw];
 
-  const activeChưởng = frame >= palmsAt[2] ? 12 : frame >= palmsAt[1] ? 14 : 18;
+  const activePalm = frame >= palmsAt[2] ? 12 : frame >= palmsAt[1] ? 14 : 18;
   const meterLabel = frame >= palmsAt[2]
     ? 'Đời Sử Hỏa Long'
     : frame >= palmsAt[1]
@@ -164,7 +151,6 @@ const Scene41FourLaws: React.FC = () => {
             align="left"
             startFrame={activeLaw.start}
             accentBarColor={activeLaw.accentColor}
-            stampText={activeLaw.stampText}
             description={activeLaw.details.map(({ text, at }, index) => (
               <React.Fragment key={text}>
                 {index > 0 && ' '}
@@ -181,7 +167,7 @@ const Scene41FourLaws: React.FC = () => {
                 <PowerMeterBar
                   label={meterLabel}
                   totalSegments={18}
-                  activeSegments={activeChưởng}
+                  activeSegments={activePalm}
                   startFrame={laws[0].start + 18}
                   accentColor={meterColor}
                 />
@@ -232,19 +218,21 @@ const Scene42GrandFinaleMontage: React.FC = () => {
   const attackZoom = openingPalm ? strikeZoom(age, 0.102) : swordShot ? strikeZoom(frame - swordAt, 0.114) : 0;
 
   const heroes = [
-    { slug: 'a-thanh', arch: 'female' as const, x: 180, y: 920, s: 0.78, flip: false },
-    { slug: 'kieu-phong', arch: 'male' as const, x: 315, y: 935, s: 0.84, flip: false },
-    { slug: 'doan-du', arch: 'youth' as const, x: 445, y: 925, s: 0.8, flip: false },
-    { slug: 'hu-truc', arch: 'monk' as const, x: 575, y: 935, s: 0.8, flip: false },
-    { slug: 'quach-tinh-tre', arch: 'male' as const, x: 705, y: 945, s: 0.84, flip: false },
-    { slug: 'hoang-dung-tre', arch: 'female' as const, x: 830, y: 945, s: 0.82, flip: false },
-    { slug: 'duong-qua', arch: 'male' as const, x: 960, y: 952, s: 0.88, flip: false },
-    { slug: 'tieu-long-nu', arch: 'female' as const, x: 1090, y: 948, s: 0.84, flip: true },
-    { slug: 'truong-tam-phong', arch: 'elder' as const, x: 1220, y: 942, s: 0.84, flip: true, beard: true },
-    { slug: 'truong-vo-ky', arch: 'male' as const, x: 1350, y: 935, s: 0.82, flip: true },
-    { slug: 'lenh-ho-xung', arch: 'male' as const, x: 1480, y: 930, s: 0.82, flip: true },
-    { slug: 'vi-tieu-bao', arch: 'youth' as const, x: 1610, y: 925, s: 0.8, flip: true },
-    { slug: 'ho-phi', arch: 'male' as const, x: 1740, y: 920, s: 0.8, flip: true },
+    // Back row (6 heroes at y=896, staggered in gaps)
+    { slug: 'a-thanh', arch: 'female' as const, x: 260, y: 896, s: 0.73, flip: false },
+    { slug: 'doan-du', arch: 'youth' as const, x: 540, y: 896, s: 0.73, flip: false },
+    { slug: 'hu-truc', arch: 'monk' as const, x: 820, y: 896, s: 0.73, flip: false },
+    { slug: 'truong-tam-phong', arch: 'elder' as const, x: 1100, y: 896, s: 0.74, flip: true, beard: true },
+    { slug: 'lenh-ho-xung', arch: 'male' as const, x: 1380, y: 896, s: 0.73, flip: true },
+    { slug: 'vi-tieu-bao', arch: 'youth' as const, x: 1660, y: 896, s: 0.73, flip: true },
+    // Front row (7 heroes at y=966, interleaved clear of back faces)
+    { slug: 'kieu-phong', arch: 'male' as const, x: 160, y: 966, s: 0.80, flip: false },
+    { slug: 'quach-tinh-tre', arch: 'male' as const, x: 410, y: 966, s: 0.80, flip: false },
+    { slug: 'hoang-dung-tre', arch: 'female' as const, x: 680, y: 966, s: 0.79, flip: false },
+    { slug: 'duong-qua', arch: 'male' as const, x: 960, y: 966, s: 0.84, flip: false },
+    { slug: 'tieu-long-nu', arch: 'female' as const, x: 1240, y: 966, s: 0.80, flip: true },
+    { slug: 'truong-vo-ky', arch: 'male' as const, x: 1510, y: 966, s: 0.80, flip: true },
+    { slug: 'ho-phi', arch: 'male' as const, x: 1770, y: 966, s: 0.80, flip: true },
   ];
 
   const flags = [
@@ -271,7 +259,6 @@ const Scene42GrandFinaleMontage: React.FC = () => {
             durationInFrames: ensembleAt - choiceAt, loop: true, fadeInFrames: 22, fadeOutFrames: 29 },
           { src: 'audio/sfx/sfx_flag_flutter.wav', frame: ensembleAt + 12, volume: 0.34 },
           { src: 'audio/sfx/sfx_temple_bell.wav', frame: honorAt, volume: 0.27 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: honorAt + 24, volume: 0.18 },
         ]}
       />
 
@@ -280,7 +267,7 @@ const Scene42GrandFinaleMontage: React.FC = () => {
           layerMode="plate"
           slug={frame < palmAt ? 'rung-truc-nang-suong-master' : openingPalm ? 'san-chua-thieu-lam'
             : frame < choiceAt ? 'dinh-nui-bien-may-hoang-hon' : 'vach-nui-tuyet-bien-may'}
-          overscan={frame >= choiceAt}
+          overscan={frame < palmAt || frame >= choiceAt}
           showFxLayer={false}
           zoom={1.075 + 0.18 * revealText(frame - memoryStart, 175) + attackZoom}
           transformOrigin={openingPalm ? '786px 698px' : '876px 664px'}
@@ -295,7 +282,7 @@ const Scene42GrandFinaleMontage: React.FC = () => {
               expression="neutral" action="hold" handPose="grip" propType="bamboo_staff" showProp showFaceFx={false} />
           ) : openingPalm ? (
             casting ? (
-              <ContourQiAura x={682} yStand={924} scale={1.12} active tone="gold" variant="dragon_flame" intensity={1.18} seed="sc42-hanglong">
+              <ContourQiAura x={682} yStand={924} scale={1.12} active applyContourFilter={false} tone="gold" variant="dragon_flame" intensity={1.18} seed="sc42-hanglong">
                 <HangLongPalm age={age} x={682} yStand={924} scale={1.12} />
               </ContourQiAura>
             ) : (
@@ -382,15 +369,6 @@ const Scene42GrandFinaleMontage: React.FC = () => {
         top={78}
         accentColor="#FFE4A8"
       />
-      <RubberStamp
-        text="CHỮ HIỆP TRƯỜNG TỒN"
-        startFrame={honorAt + 24}
-        endFrame={dur - 25}
-        x={960}
-        y={270}
-        angle={-3}
-        size="lg"
-      />
     </AbsoluteFill>
   );
 };
@@ -465,6 +443,7 @@ const Scene43Outro: React.FC = () => {
 
 export const Ch08TongKet: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+    <BgmController mode="chapter" chapterId="ch08" />
     <Series>
       <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-40']} name="SC-40 · Cuộn trục 2.200 năm" premountFor={VIDEO_FPS}>
         <SceneFinish sceneId="SC-40">

@@ -1,8 +1,8 @@
 import React from 'react';
 import { AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig } from 'remotion';
-import { sceneDirection, shotAccents, type Ambience, type SceneLook } from '../config/sceneDirection';
+import { sceneDirection, shotAccents, type SceneLook } from '../config/sceneDirection';
 import { SCENE_DURATIONS, SCENE_SPEECH_INTERVALS, type SceneId } from '../config/timings';
-import { AudioController, SceneSpeechContext, type SfxCue } from './AudioController';
+import { SceneSpeechContext } from './AudioController';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const sceneBackground = '#1E1B22';
@@ -16,13 +16,6 @@ const looks: Record<SceneLook, { light: string; shade: string; position: string 
   ember: { light: '#FFB35933', shade: '#351D285F', position: '31% 66%' },
   snow: { light: '#C9E4F62C', shade: '#24354D6E', position: '61% 15%' },
   studio: { light: '#FFCD8C28', shade: '#2323325E', position: '35% 29%' },
-};
-
-const ambienceVolumes: Record<Ambience, number> = {
-  bamboo: 0.22,
-  ridge: 0.19,
-  fire: 0.23,
-  shore: 0.21,
 };
 
 const Accent: React.FC<{ sceneId: SceneId; frame: number; fps: number }> = ({ sceneId, frame, fps }) => {
@@ -76,9 +69,8 @@ const Accent: React.FC<{ sceneId: SceneId; frame: number; fps: number }> = ({ sc
 export const SceneFinish: React.FC<React.PropsWithChildren<{ sceneId: SceneId }>> = ({ sceneId, children }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const sharpenId = `wuxia-sharpen-${React.useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const duration = SCENE_DURATIONS[sceneId];
-  const { look, drift = 0, ambience } = sceneDirection[sceneId];
+  const { look, drift = 0 } = sceneDirection[sceneId];
   const palette = looks[look];
 
   // Keep stage edges covered and leave room for the original framing and text.
@@ -92,53 +84,15 @@ export const SceneFinish: React.FC<React.PropsWithChildren<{ sceneId: SceneId }>
   const scale = (drift === 0 ? 1 : 1.012 + Math.abs(drift) * 0.0011 * move) + rush;
   const isIdentityTransform = drift === 0 && rush === 0;
   const glowPan = 1.5 * Math.sin(frame / (fps * 2.7)) * Math.sign(drift);
-  const cues: SfxCue[] = [];
-  const windows = typeof ambience === 'string' ? [{ sound: ambience }] : ambience ?? [];
-  for (const { sound: bed, from = 0, to = duration } of windows) {
-    const start = Math.max(0, from);
-    const length = Math.min(to, duration) - start;
-    if (length <= 0) continue;
-    cues.push({
-      src: `audio/sfx/ambience_${bed}.wav`,
-      frame: start,
-      durationInFrames: length,
-      volume: ambienceVolumes[bed],
-      loop: true,
-    });
-  }
 
   return (
     <SceneSpeechContext.Provider value={SCENE_SPEECH_INTERVALS[sceneId]}>
       <AbsoluteFill style={{ overflow: 'hidden', backgroundColor: sceneBackground, isolation: 'isolate' }}>
-        {/* sRGB alpha-preserving unsharp mask to keep 2D cel-shaded ink outlines razor sharp */}
-        <svg
-          width={0}
-          height={0}
-          style={{ position: 'absolute', pointerEvents: 'none' }}
-          aria-hidden
-        >
-          <defs>
-            <filter
-              id={sharpenId}
-              colorInterpolationFilters="sRGB"
-              x="0%"
-              y="0%"
-              width="100%"
-              height="100%"
-            >
-              <feConvolveMatrix
-                order="3"
-                kernelMatrix="0 -0.22 0 -0.22 1.88 -0.22 0 -0.22 0"
-                preserveAlpha="true"
-              />
-            </filter>
-          </defs>
-        </svg>
         <AbsoluteFill style={{
           translate: isIdentityTransform ? undefined : `${panX.toFixed(2)}px ${panY.toFixed(2)}px`,
           scale: isIdentityTransform ? undefined : scale.toFixed(4),
           transformOrigin: accent?.style === 'rush' ? `${accent.x}px ${accent.y}px` : undefined,
-          filter: `url(#${sharpenId}) contrast(1.035) saturate(1.025)`,
+          filter: 'contrast(1.035) saturate(1.025)',
         }}>
           {children}
         </AbsoluteFill>
@@ -147,7 +101,6 @@ export const SceneFinish: React.FC<React.PropsWithChildren<{ sceneId: SceneId }>
           background: `radial-gradient(ellipse at ${palette.position}, ${palette.light}, transparent 62%), radial-gradient(ellipse at ${50 + glowPan}% 51%, transparent 52%, ${palette.shade} 100%)`,
         }} />
         <Accent sceneId={sceneId} frame={frame} fps={fps} />
-        {cues.length > 0 && <AudioController sfxCues={cues} />}
       </AbsoluteFill>
     </SceneSpeechContext.Provider>
   );

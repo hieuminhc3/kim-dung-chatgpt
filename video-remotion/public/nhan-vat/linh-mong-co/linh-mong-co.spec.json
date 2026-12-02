@@ -1,0 +1,40 @@
+{
+  "name": "Lính Mông Cổ",
+  "slug": "linh-mong-co",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E0AC92",
+    "skinShadow": "#C49178",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#5C473D",
+    "robeShadow": "#42322B",
+    "lapel": "#8C6F52",
+    "innerCollar": "#DDD2BC",
+    "belt": "#7A3A30",
+    "beltShadow": "#592821",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "short_stubble",
+    "headAccessory": "none",
+    "accessoryColor": "#6B5648",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "fur_cap"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "angry"
+  }
+}

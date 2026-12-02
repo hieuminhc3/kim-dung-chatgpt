@@ -351,7 +351,7 @@ export const InkBrushIntroCard: React.FC<InkBrushIntroCardProps> = ({
 // 3. WoodenSkillPlaque
 // ---------------------------------------------------------------------------
 export interface WoodenSkillPlaqueProps {
-  text: string;
+  text: React.ReactNode;
   subtext?: string;
   startFrame: number;
   endFrame: number;
@@ -436,6 +436,10 @@ export const WoodenSkillPlaque: React.FC<WoodenSkillPlaqueProps> = ({
         <div
           style={{
             position: 'relative',
+            display: 'inline-flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: 10,
             fontFamily: titleFont,
             fontSize: 36,
             fontWeight: 760,
@@ -1933,6 +1937,8 @@ export type ContourQiAuraProps = React.PropsWithChildren<{
   variant?: ContourQiVariant;
   intensity?: number;
   seed?: string;
+  /** Whether to apply the CSS contour drop-shadow filter on Layer 2 (disable when wrapping full-screen FX). */
+  applyContourFilter?: boolean;
 }>;
 
 const CONTOUR_QI_PALETTES: Record<ContourQiTone, AuraPalette> = {
@@ -1953,6 +1959,7 @@ export const ContourQiAura: React.FC<ContourQiAuraProps> = ({
   variant,
   intensity = 1,
   seed = 'qi-aura',
+  applyContourFilter = true,
 }) => {
   const frame = useCurrentFrame();
   const reactId = React.useId().replace(/[^a-zA-Z0-9_-]/g, '');
@@ -1977,7 +1984,9 @@ export const ContourQiAura: React.FC<ContourQiAuraProps> = ({
 
   const cx = x;
   const cy = yStand - 185 * effectiveScale;
-  const contourFilter = getVariantContourFilter(resolvedVariant, effectiveScale, pulse, palette);
+  const contourFilter = applyContourFilter
+    ? getVariantContourFilter(resolvedVariant, effectiveScale, pulse, palette)
+    : undefined;
 
   const auraCtx = {
     variant: resolvedVariant,

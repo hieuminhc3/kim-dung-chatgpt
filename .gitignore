@@ -6,6 +6,7 @@ Thumbs.db
 node_modules/
 
 # Remotion build & render outputs
+.remotion/
 video-remotion/out/
 video-remotion/cache_tts/
 video-remotion/.remotion/

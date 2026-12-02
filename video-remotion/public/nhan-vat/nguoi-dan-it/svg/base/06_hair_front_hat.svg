@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g id="hair_front_hat"><path d="M 178 278 C 179 292, 181 303, 187 307 C 193 304, 196 291, 197 274 L 198 240 C 216 218, 254 212, 290 220 C 296 222, 300 232, 303 240 C 309 230, 314 221, 322 223 C 338 227, 350 241, 357 262 C 367 230, 362 188, 338 164 C 314 142, 272 138, 228 144 C 182 151, 148 178, 139 216 C 133 242, 139 268, 152 284 C 160 274, 170 273, 178 278 Z"
+            fill="#2E2729" stroke="#120B0A" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 154 277 C 144 256, 142 226, 152 202 C 166 172, 199 154, 238 149 C 204 161, 174 184, 164 215 C 157 238, 160 262, 170 274 C 163 273, 158 274, 154 277 Z"
+            fill="#1D181A" opacity="0.68"/>
+      <path d="M 196 188 C 232 169, 282 170, 320 190 M 234 160 C 266 154, 302 160, 328 176" fill="none" stroke="#181213" stroke-width="2.6" stroke-linecap="round"/><g stroke="#140D0C" stroke-width="8.6" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="218" y="274" width="72" height="46" rx="11" fill="#F2F6FA" fill-opacity="0.16"/>
+      <rect x="313" y="276" width="53" height="44" rx="11" fill="#F2F6FA" fill-opacity="0.16"/>
+      <line x1="290" y1="292" x2="313" y2="293" fill="none" stroke-width="7.8"/>
+      <line x1="178" y1="290" x2="218" y2="292" fill="none" stroke-width="7.5"/>
+    </g></g>
+</svg>

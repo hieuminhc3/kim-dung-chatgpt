@@ -1,0 +1,39 @@
+{
+  "name": "Hoàng Dược Sư",
+  "slug": "hoang-duoc-su",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#ECC0A6",
+    "skinShadow": "#D0A389",
+    "hair": "#464246",
+    "hairShadow": "#302C30",
+    "beard": "#464246",
+    "robe": "#486E68",
+    "robeShadow": "#33524D",
+    "lapel": "#638E87",
+    "innerCollar": "#EAE2CE",
+    "belt": "#2E403D",
+    "beltShadow": "#1F2B29",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "goatee",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "wavy_mullet",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

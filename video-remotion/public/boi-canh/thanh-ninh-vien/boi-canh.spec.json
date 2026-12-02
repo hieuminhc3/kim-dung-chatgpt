@@ -1,0 +1,34 @@
+{
+  "name": "Thành Ninh Viễn",
+  "slug": "thanh-ninh-vien",
+  "group": "A4_fortress_gate",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/thanh-ninh-vien/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 694,
+    "yStand": 948,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": [
+    "day"
+  ],
+  "artDirection": {
+    "tool": "ImageGen",
+    "brief": "Cổng thành cuối Minh trong buổi sớm lạnh, sân thoáng",
+    "style": "Nền minh họa võ hiệp 2D 16:9, nét mực nâu mảnh, bóng phẳng một cấp. Giữ phần dưới 35% làm sân trống.",
+    "prompt": "Original wide 16:9 hand-inked flat 2D wuxia animated background for chibi cutouts. Use the first image as linework and composition guidance only, second image as approved production style. Fine warm brown outlines, atmospheric layered shapes in restrained colors and one-step matte cel shading. Completely empty unobstructed bottom 35 percent stage plane, horizon around 64 percent. No text, no characters, no photographic detail, no foreground effects. A cold winter dawn at Ningyuan frontier fortress, late Ming attribution. Wide gray crenelated walls with a stone gate opening, dark gray curved tile roofs, low pine foothills, a few light gray snow patches near edges, distant mist. Unobstructed flat gray-tan courtyard below. No flames, no cannons, no people, no insignia.",
+    "references": [
+      "boi-canh/thanh-tuong-duong/layers/00_illustrated_base_plate.png",
+      "boi-canh/cung-ngo-ch00/layers/00_illustrated_base_plate.png"
+    ]
+  }
+}

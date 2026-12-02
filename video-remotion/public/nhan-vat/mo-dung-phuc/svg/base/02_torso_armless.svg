@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <clipPath id="torso-clip"><path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z"/></clipPath>
+  </defs>
+  
+    <g id="torso_armless">
+      <g clip-path="url(#torso-clip)">
+        <path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z" fill="#C7BEAC"/>
+        <path d="M 156 374 L 210 374 C 200 432, 198 500, 206 568 L 156 568 Z" fill="#A89E8B"/>
+        <path d="M 200 372 C 244 398, 306 398, 332 376 L 332 368 L 200 368 Z" fill="#A89E8B"/>
+        
+      <path d="M 234 368 L 276 422 L 308 368 Z" fill="#EEE6D1" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 316 368 L 264 440 L 282 450 L 334 378 Z" fill="#6D7E91" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 210 368 L 320 490 L 292 494 L 188 380 Z" fill="#6D7E91" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+    
+        
+      <path d="M 162 480 C 224 487, 292 487, 350 480 L 352 506 C 292 513, 224 513, 160 506 Z"
+            fill="#4D5F75" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 162 496 C 224 503, 292 503, 350 496 L 352 506 C 292 513, 224 513, 160 506 Z" fill="#384657"/>
+      <path d="M 170 493 C 226 499, 290 499, 344 493" fill="none" stroke="#552821" stroke-width="2.4" stroke-linecap="round"/>
+    
+        
+      </g>
+      <path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z" fill="none" stroke="#3E1D10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+</svg>

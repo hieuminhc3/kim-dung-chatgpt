@@ -1,0 +1,39 @@
+{
+  "name": "Viên Sùng Hoán",
+  "slug": "vien-sung-hoan",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E5B298",
+    "skinShadow": "#C9967D",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#3C4C63",
+    "robeShadow": "#2B374A",
+    "lapel": "#8F3B32",
+    "innerCollar": "#EEE6D1",
+    "belt": "#B58E4A",
+    "beltShadow": "#8C6C34",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "short_stubble",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "scholar_hat"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "angry"
+  }
+}

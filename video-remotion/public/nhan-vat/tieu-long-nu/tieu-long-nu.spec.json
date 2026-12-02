@@ -1,0 +1,39 @@
+{
+  "name": "Tiểu Long Nữ",
+  "slug": "tieu-long-nu",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F4C8B8",
+    "skinShadow": "#DFB0A0",
+    "hair": "#342A2C",
+    "hairShadow": "#231B1D",
+    "hairRibbon": "#EEE6D1",
+    "robe": "#EEE6D1",
+    "robeShadow": "#D6CCB6",
+    "lapel": "#F5EFE0",
+    "innerCollar": "#DFB0A0",
+    "belt": "#E2DAC4",
+    "beltShadow": "#C9BFA6",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "neutral"
+  }
+}

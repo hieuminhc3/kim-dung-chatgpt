@@ -1,0 +1,19 @@
+{
+  "name": "Cuộn Giấy Danh Sách 15 Tác Phẩm Trên Mặt Bàn Gỗ",
+  "slug": "cuon-giay-danh-sach-15-tac-pham",
+  "group": "D1_parchment_scroll",
+  "mode": "illustrated_plate",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 540,
+    "yStand": 540
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

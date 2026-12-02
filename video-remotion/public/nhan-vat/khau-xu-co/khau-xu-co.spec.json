@@ -1,0 +1,39 @@
+{
+  "name": "Khâu Xứ Cơ",
+  "slug": "khau-xu-co",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E7B79D",
+    "skinShadow": "#CC9B82",
+    "hair": "#464246",
+    "hairShadow": "#2E2B2E",
+    "beard": "#464246",
+    "robe": "#5D7482",
+    "robeShadow": "#445763",
+    "lapel": "#E6DEC8",
+    "innerCollar": "#D6CEB8",
+    "belt": "#3A4954",
+    "beltShadow": "#29343D",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "long_sage_beard",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "neutral"
+  }
+}

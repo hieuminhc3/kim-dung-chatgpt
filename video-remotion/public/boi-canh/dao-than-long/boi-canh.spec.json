@@ -1,0 +1,34 @@
+{
+  "name": "Đảo Thần Long",
+  "slug": "dao-than-long",
+  "group": "A5_coast",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/dao-than-long/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 694,
+    "yStand": 948,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": [
+    "day"
+  ],
+  "artDirection": {
+    "tool": "ImageGen",
+    "brief": "Vách đá, mặt biển và bờ đảo nâu ấm dưới hoàng hôn",
+    "style": "Nền minh họa võ hiệp 2D 16:9, nét mực nâu mảnh, bóng phẳng một cấp. Giữ phần dưới 35% làm sân trống.",
+    "prompt": "Original wide 16:9 hand-inked flat 2D wuxia animated background for chibi cutouts. Use the first image as linework and composition guidance only, second image as approved production style. Fine warm brown outlines, atmospheric layered shapes in restrained colors and one-step matte cel shading. Completely empty unobstructed bottom 35 percent stage plane, horizon around 64 percent. No text, no characters, no photographic detail, no foreground effects. A coastal island viewed from its broad flat shore, tall gray rock bluffs flank still dark-teal water and sea haze, low rugged pine silhouettes and a small empty harbor pavilion on the far shore within the cliffs, dusk with amber rim light and thin clouds. Broad uncluttered foreground is packed sand. No ships, no people, no weapons, no letters.",
+    "references": [
+      "boi-canh/dinh-vien-cau-da-ho-sen/layers/00_illustrated_base_plate.png",
+      "boi-canh/cung-ngo-ch00/layers/00_illustrated_base_plate.png"
+    ]
+  }
+}

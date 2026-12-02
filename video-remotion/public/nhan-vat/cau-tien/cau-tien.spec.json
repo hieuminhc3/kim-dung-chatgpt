@@ -1,0 +1,39 @@
+{
+  "name": "Câu Tiễn",
+  "slug": "cau-tien",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E3AF95",
+    "skinShadow": "#C7947C",
+    "hair": "#363032",
+    "hairShadow": "#241F21",
+    "beard": "#363032",
+    "robe": "#5E3C35",
+    "robeShadow": "#452A25",
+    "lapel": "#8F5A44",
+    "innerCollar": "#E6DEC8",
+    "belt": "#B58E4A",
+    "beltShadow": "#8C6C34",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "goatee",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "angry"
+  }
+}

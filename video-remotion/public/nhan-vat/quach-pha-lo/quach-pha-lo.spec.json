@@ -1,0 +1,38 @@
+{
+  "name": "Quách Phá Lỗ",
+  "slug": "quach-pha-lo",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E6B298",
+    "skinShadow": "#CC9B83",
+    "hair": "#363032",
+    "hairShadow": "#241F21",
+    "robe": "#527580",
+    "robeShadow": "#354d58",
+    "lapel": "#96765B",
+    "innerCollar": "#E6DEC8",
+    "belt": "#4F3B2E",
+    "beltShadow": "#38291F",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "angry"
+  }
+}

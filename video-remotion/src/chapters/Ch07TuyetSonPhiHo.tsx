@@ -4,6 +4,7 @@ import { SceneFinish } from '../components/SceneFinish';
 import { ImpactBloom, strikeZoom } from '../components/CombatFX';
 import { combatCue } from '../components/CombatSound';
 import { AudioController } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { CharacterRig } from '../components/CharacterRig';
 import { ParallaxStage } from '../components/ParallaxStage';
 import { TimelineScroll } from '../components/TimelineScroll';
@@ -13,6 +14,7 @@ import { cueFrame } from '../config/sceneCues';
 import { SCENE_DURATIONS, VIDEO_FPS } from '../config/timings';
 import {
   ContourQiAura,
+  CrossedSwordsIcon,
   CrownTitleBadge,
   FloatingPortraitBadge,
   GhostTrailLayer,
@@ -38,7 +40,7 @@ const Scene36BookAndSword: React.FC = () => {
     [0, 116, -13, 79, -49, 54], [5, 134, -4, 76, -32, 62],
     [21, 74, 0, 12, 9, 8], [45, 55, 0, -12, 10, -8],
   ]);
-  const volley = cueFrame('SC-36', 'súng kíp vây khốn', 865);
+  const volley = cueFrame('SC-36', 'súng kíp vây khốn', 933);
   const formationAt = volley - 30;
   const shotAt = volley + 10;
   const formation = frame >= formationAt;
@@ -68,7 +70,6 @@ const Scene36BookAndSword: React.FC = () => {
           { src: 'audio/sfx/sfx_bamboo_whoosh.wav', frame: spar - 2, volume: 0.32 },
           { src: 'audio/sfx/sfx_qing_formation.wav', frame: volley - 17, volume: 0.48, durationInFrames: 18 },
           { src: 'audio/sfx/sfx_musket_volley.wav', frame: shotAt, volume: 0.59 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: shotAt + 14, volume: 0.20 },
         ]}
       />
 
@@ -144,18 +145,8 @@ const Scene36BookAndSword: React.FC = () => {
         eyebrow="TỔNG ĐÀ CHỦ HỒNG HOA HỘI"
         name="Trần Gia Lạc"
         subtitle="Bí mật Hải Ninh · Quyền cước cận chiến trần trụi"
-        stampText="THƯ KIẾM ÂN CỪU LỤC"
         align="right"
         top={160}
-      />
-      <RubberStamp
-        text="VÕ LÂM TRƯỚC SÚNG KÍP"
-        startFrame={shotAt + 14}
-        endFrame={dur - 8}
-        x={960}
-        y={235}
-        angle={-4}
-        size="lg"
       />
       <ImpactFrameFlash frame={frame} impactAt={shotAt} duration={2} x={920} y={680} accent="#FFF2CE" />
       <SceneTransitionOverlay mode="push-bar" startFrame={0} durationInFrames={16} />
@@ -316,7 +307,6 @@ const Scene38HuYidaoDuel: React.FC = () => {
           })),
           ...beats.map(({ at, hold }) => ({ src: 'audio/sfx/sfx_sword_clash.wav', frame: at, volume: hold > 3 ? 0.65 : 0.57 })),
           ...beats.map(({ at, hold }) => combatCue('ring', at + 2, hold > 3 ? 0.23 : 0.15)),
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: endDuel + 6, volume: 0.20 },
         ]}
       />
 
@@ -342,7 +332,7 @@ const Scene38HuYidaoDuel: React.FC = () => {
 
       <StepProgressPill portraitSlug="ho-nhat-dao" totalSteps={4} activeStep={3} stepLabel="TUYẾT SƠN 1753" hidden={frame >= bouts} />
       <WoodenSkillPlaque
-        text="HỒ NHẤT ĐAO ⚔ MIÊU NHÂN PHƯỢNG"
+        text={<>HỒ NHẤT ĐAO<CrossedSwordsIcon />MIÊU NHÂN PHƯỢNG</>}
         subtext="Hồ Gia Đao Pháp · Miêu Gia Kiếm Pháp"
         startFrame={recall + 102}
         endFrame={bouts - 6}
@@ -359,15 +349,6 @@ const Scene38HuYidaoDuel: React.FC = () => {
         slowLastBeats={3}
         x={960}
         y={148}
-      />
-      <RubberStamp
-        text="TRI KỶ SINH TỬ"
-        startFrame={endDuel + 6}
-        endFrame={dur - 10}
-        x={960}
-        y={210}
-        angle={-4}
-        size="lg"
       />
       <ImpactFrameFlash frame={frame} impactAt={beats[1].at} duration={2} x={beats[1].point.x} y={beats[1].point.y} accent="#FFF2CE" />
       <SceneTransitionOverlay mode="ink-blot" startFrame={recall} durationInFrames={18} />
@@ -486,6 +467,7 @@ const Scene39FreezeFrame1780: React.FC = () => {
 
 export const Ch07TuyetSonPhiHo: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+    <BgmController mode="chapter" chapterId="ch07" />
     <Series>
       <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-36']} name="SC-36 · Thư Kiếm Ân Cừu Lục" premountFor={VIDEO_FPS}>
         <SceneFinish sceneId="SC-36">

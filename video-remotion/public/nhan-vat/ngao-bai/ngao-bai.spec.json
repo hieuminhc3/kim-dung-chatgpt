@@ -1,0 +1,39 @@
+{
+  "name": "Ngao Bái",
+  "slug": "ngao-bai",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E3AF95",
+    "skinShadow": "#C7937A",
+    "hair": "#464246",
+    "hairShadow": "#2E2B2E",
+    "beard": "#464246",
+    "robe": "#7D3732",
+    "robeShadow": "#5C2622",
+    "lapel": "#C4984E",
+    "innerCollar": "#E6DEC8",
+    "belt": "#3E3532",
+    "beltShadow": "#292220",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "qing_braid",
+    "frontStyle": "qing_cap"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "angry"
+  }
+}

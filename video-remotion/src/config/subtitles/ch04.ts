@@ -437,34 +437,34 @@ export const CH04_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-25",
-    "text": "Hai đỉnh cao võ học của Tiếu Ngạo",
+    "text": "Hai đỉnh cao võ học của Tiếu Ngạo Giang Hồ",
     "startFrame": 0,
-    "endFrame": 54,
+    "endFrame": 55,
     "chapterStartFrame": 4011,
-    "chapterEndFrame": 4065
+    "chapterEndFrame": 4066
   },
   {
     "sceneId": "SC-25",
-    "text": "Giang Hồ phản chiếu chính xác quy luật ấy:",
-    "startFrame": 54,
-    "endFrame": 114,
-    "chapterStartFrame": 4065,
-    "chapterEndFrame": 4125
+    "text": "phản chiếu chính xác quy luật ấy:",
+    "startFrame": 55,
+    "endFrame": 113,
+    "chapterStartFrame": 4066,
+    "chapterEndFrame": 4124
   },
   {
     "sceneId": "SC-25",
-    "text": "Một bên là Độc Cô Cửu Kiếm do tiền",
-    "startFrame": 114,
-    "endFrame": 175,
-    "chapterStartFrame": 4125,
-    "chapterEndFrame": 4186
+    "text": "Một bên là Độc Cô Cửu Kiếm",
+    "startFrame": 113,
+    "endFrame": 152,
+    "chapterStartFrame": 4124,
+    "chapterEndFrame": 4163
   },
   {
     "sceneId": "SC-25",
-    "text": "bối Phong Thanh Dương truyền lại cho Lệnh Hồ Xung.",
-    "startFrame": 175,
+    "text": "do tiền bối Phong Thanh Dương truyền lại cho Lệnh Hồ Xung.",
+    "startFrame": 152,
     "endFrame": 242,
-    "chapterStartFrame": 4186,
+    "chapterStartFrame": 4163,
     "chapterEndFrame": 4253
   },
   {
@@ -645,34 +645,34 @@ export const CH04_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-26",
-    "text": "Khi Lệnh Hồ Xung và Nhậm Doanh Doanh tấu",
+    "text": "Khi Lệnh Hồ Xung và Nhậm Doanh Doanh",
     "startFrame": 1135,
-    "endFrame": 1199,
+    "endFrame": 1183,
     "chapterStartFrame": 5845,
-    "chapterEndFrame": 5909
+    "chapterEndFrame": 5893
   },
   {
     "sceneId": "SC-26",
-    "text": "khúc Tiếu Ngạo Giang Hồ rồi rửa tay gác kiếm,",
-    "startFrame": 1199,
-    "endFrame": 1271,
-    "chapterStartFrame": 5909,
-    "chapterEndFrame": 5981
+    "text": "tấu khúc Tiếu Ngạo Giang Hồ rồi rửa tay gác kiếm,",
+    "startFrame": 1183,
+    "endFrame": 1285,
+    "chapterStartFrame": 5893,
+    "chapterEndFrame": 5995
   },
   {
     "sceneId": "SC-26",
-    "text": "những môn tuyệt kỹ như Độc Cô Cửu Kiếm hay Hấp",
-    "startFrame": 1271,
-    "endFrame": 1349,
-    "chapterStartFrame": 5981,
-    "chapterEndFrame": 6059
+    "text": "những môn tuyệt kỹ như Độc Cô Cửu Kiếm",
+    "startFrame": 1285,
+    "endFrame": 1342,
+    "chapterStartFrame": 5995,
+    "chapterEndFrame": 6052
   },
   {
     "sceneId": "SC-26",
-    "text": "Tinh Đại Pháp cũng theo đó mà đứt đoạn truyền nhân.",
-    "startFrame": 1349,
+    "text": "hay Hấp Tinh Đại Pháp cũng theo đó mà đứt đoạn truyền nhân.",
+    "startFrame": 1342,
     "endFrame": 1428,
-    "chapterStartFrame": 6059,
+    "chapterStartFrame": 6052,
     "chapterEndFrame": 6138
   }
 ];

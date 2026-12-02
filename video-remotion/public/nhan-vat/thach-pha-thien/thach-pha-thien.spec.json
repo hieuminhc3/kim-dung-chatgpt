@@ -1,0 +1,38 @@
+{
+  "name": "Thạch Phá Thiên",
+  "slug": "thach-pha-thien",
+  "archetype": "youth",
+  "palette": {
+    "skin": "#F0C3AA",
+    "skinShadow": "#D4A58C",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "robe": "#B3854D",
+    "robeShadow": "#8C6536",
+    "lapel": "#E6DEC8",
+    "innerCollar": "#D4A58C",
+    "belt": "#5E4534",
+    "beltShadow": "#423023",
+    "blush": "#E88B7E"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "curly_short"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "surprised"
+  }
+}

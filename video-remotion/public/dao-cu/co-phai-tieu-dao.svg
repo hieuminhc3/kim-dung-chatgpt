@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="440" viewBox="0 0 260 440" shape-rendering="geometricPrecision">
+  <!-- Cờ Phái Tiêu Dao (SC-08) -->
+  <rect x="44" y="42" width="12" height="384" rx="5" fill="#5D3B25" stroke="#3E1D10" stroke-width="3.8" />
+  <polygon points="50,12 62,46 38,46" fill="#C99D52" stroke="#3E1D10" stroke-width="3.2" stroke-linejoin="round" />
+  <line x1="56" y1="62" x2="224" y2="62" stroke="#5D3B25" stroke-width="8" stroke-linecap="round" />
+  <!-- Thân cờ dọc tông ngọc bích Tiêu Dao -->
+  <path d="M 68 64 L 214 64 L 214 316 L 141 286 L 68 316 Z" fill="#2B6B65" stroke="#3E1D10" stroke-width="4" stroke-linejoin="round" />
+  <path d="M 190 66 L 212 66 L 212 314 L 190 305 Z" fill="#1E4D49" />
+  <path d="M 80 76 L 202 76 L 202 296 L 141 271 L 80 296 Z" fill="none" stroke="#D9AE5B" stroke-width="3.5" />
+  <!-- Biểu tượng Ngọc Bội & Luồng Khí Bắc Minh -->
+  <g transform="translate(141, 146)" stroke="#3E1D10" stroke-width="3" fill="none">
+    <circle cx="0" cy="0" r="30" fill="#3B8B82" />
+    <circle cx="0" cy="0" r="20" stroke="#EBDDC1" stroke-width="2.4" />
+    <path d="M -14 -4 Q -4 -17 11 -10 Q 5 -2 -5 -1 Z" fill="#F2E4C8" stroke="none" />
+    <path d="M 14 4 Q 4 17 -11 10 Q -5 2 5 1 Z" fill="#D9AE5B" stroke="none" />
+    <circle cx="0" cy="0" r="5.5" fill="#FFD45C" stroke="#3E1D10" stroke-width="2" />
+  </g>
+  <text x="141" y="218" text-anchor="middle" font-family='"Crimson Pro", "Source Sans 3", serif' font-weight="800" font-size="21" fill="#F2E4C8">TIÊU DAO</text>
+  <text x="141" y="244" text-anchor="middle" font-family='"Source Sans 3", "Crimson Pro", serif' font-weight="700" font-size="13" fill="#D9AE5B">BẮC MINH</text>
+</svg>

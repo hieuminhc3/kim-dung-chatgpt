@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <clipPath id="torso-clip"><path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z"/></clipPath>
+  </defs>
+  
+    <g id="torso_armless">
+      <g clip-path="url(#torso-clip)">
+        <path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z" fill="#A84638"/>
+        <path d="M 156 374 L 210 374 C 200 432, 198 500, 206 568 L 156 568 Z" fill="#843227"/>
+        <path d="M 200 372 C 244 398, 306 398, 332 376 L 332 368 L 200 368 Z" fill="#843227"/>
+        
+        <path d="M 224 374 L 274 458 L 316 374 Z" fill="#E6DBC4"/>
+        <path d="M 232 374 L 274 414 L 308 374 Z" fill="#D8BEB0"/>
+        <line x1="274" y1="412" x2="274" y2="458" stroke="#4D2719" stroke-width="2.8"/>
+        <circle cx="274" cy="430" r="3.2" fill="#6D2820"/>
+        <path d="M 220 374 L 274 462 L 318 374" fill="none" stroke="#6D2820" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 220 374 L 274 462 L 318 374" fill="none" stroke="#4D2719" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 216 374 L 253 419 L 274 407 L 236 374 Z" fill="#EEE6D1" stroke="#4D2719" stroke-width="3.4" stroke-linejoin="round"/>
+        <path d="M 316 374 L 296 419 L 274 407 L 302 374 Z" fill="#EEE6D1" stroke="#4D2719" stroke-width="3.4" stroke-linejoin="round"/>
+        <g id="storyteller_mic">
+          <rect x="242" y="424" width="11" height="17" rx="4" transform="rotate(-24 247 432)" fill="#262224" stroke="#140D0C" stroke-width="2.4"/>
+          <circle cx="244" cy="422" r="4.2" fill="#7D8894" stroke="#140D0C" stroke-width="2.2"/>
+        </g>
+        <g id="chest_pocket">
+          <path d="M 294 470 L 326 470 L 326 498 C 326 506, 294 506, 294 498 Z" fill="#843227" stroke="#4D2719" stroke-width="2.8" stroke-linejoin="round"/>
+          <line x1="304" y1="456" x2="306" y2="472" stroke="#D8AE52" stroke-width="4.4" stroke-linecap="round"/>
+          <line x1="304" y1="456" x2="306" y2="472" stroke="#4D2719" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+        <path d="M 162 530 C 224 540, 292 540, 350 530 L 352 552 C 292 562, 224 562, 160 552 Z" fill="#6D2820" stroke="#4D2719" stroke-width="3.0"/>
+      
+        
+        
+      </g>
+      <path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z" fill="none" stroke="#120B0A" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+</svg>

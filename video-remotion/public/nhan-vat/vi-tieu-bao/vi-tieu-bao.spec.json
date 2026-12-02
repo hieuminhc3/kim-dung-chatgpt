@@ -1,0 +1,39 @@
+{
+  "name": "Vi Tiểu Bảo",
+  "slug": "vi-tieu-bao",
+  "archetype": "youth",
+  "palette": {
+    "skin": "#F4C9B6",
+    "skinShadow": "#DCAD9A",
+    "hair": "#342C2E",
+    "hairShadow": "#221C1E",
+    "robe": "#3F6E6E",
+    "robeShadow": "#2D5252",
+    "lapel": "#D6A64E",
+    "innerCollar": "#EEE6D1",
+    "belt": "#8F3B32",
+    "beltShadow": "#6B2A23",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "qing_braid",
+    "frontStyle": "qing_cap"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "dagger",
+    "customPropSvg": "<g transform=\"rotate(28)\"><path d=\"M -7 -26 L -9 -108 L 0 -134 L 9 -108 L 7 -26 Z\" fill=\"#DCE4EC\" stroke=\"#3E1D10\" stroke-width=\"4.8\" stroke-linejoin=\"round\"/><path d=\"M 0 -130 L 8 -108 L 6 -26 L 0 -26 Z\" fill=\"#B4C0CC\"/><path d=\"M -19 -28 L 19 -28 L 15 -19 L -15 -19 Z\" fill=\"#D6A64E\" stroke=\"#3E1D10\" stroke-width=\"4.2\" stroke-linejoin=\"round\"/><rect x=\"-5\" y=\"-19\" width=\"10\" height=\"38\" rx=\"3\" fill=\"#3B2B24\" stroke=\"#3E1D10\" stroke-width=\"4.0\"/><circle cx=\"0\" cy=\"24\" r=\"7\" fill=\"#D6A64E\" stroke=\"#3E1D10\" stroke-width=\"4.0\"/></g>",
+    "actionExpression": "happy"
+  }
+}

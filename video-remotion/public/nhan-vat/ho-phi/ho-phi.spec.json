@@ -1,0 +1,38 @@
+{
+  "name": "Hồ Phỉ",
+  "slug": "ho-phi",
+  "archetype": "male",
+  "palette": {
+    "skin": "#EBC0A4",
+    "skinShadow": "#D0A187",
+    "hair": "#352E30",
+    "hairShadow": "#221D1F",
+    "robe": "#3C4C5E",
+    "robeShadow": "#2B3745",
+    "lapel": "#52667D",
+    "innerCollar": "#E6DEC8",
+    "belt": "#7C4C3A",
+    "beltShadow": "#5C3628",
+    "blush": "#D87B6B"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "wavy_mullet",
+    "frontStyle": "wavy_warrior"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "angry"
+  }
+}

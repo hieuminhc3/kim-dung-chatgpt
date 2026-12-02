@@ -1,0 +1,40 @@
+{
+  "name": "Đại Hãn Mông Kha",
+  "slug": "dai-han-mong-kha",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#DFA98E",
+    "skinShadow": "#C28D72",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#8E3F35",
+    "robeShadow": "#6B2D25",
+    "lapel": "#C29858",
+    "innerCollar": "#E6DEC8",
+    "belt": "#4D382B",
+    "beltShadow": "#36261D",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "accessoryColor": "#8E3F35",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "fur_cap"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "fearful"
+  }
+}

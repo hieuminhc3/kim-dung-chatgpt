@@ -1,0 +1,39 @@
+{
+  "name": "Phạm Lãi",
+  "slug": "pham-lai",
+  "archetype": "male",
+  "palette": {
+    "skin": "#ECC1A8",
+    "skinShadow": "#D1A58C",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#4B6275",
+    "robeShadow": "#374958",
+    "lapel": "#678196",
+    "innerCollar": "#EEE6D1",
+    "belt": "#9E8254",
+    "beltShadow": "#7A633E",
+    "blush": "#D97F70"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "short_stubble",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "scholar_hat"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "folding_fan",
+    "actionExpression": "neutral"
+  }
+}

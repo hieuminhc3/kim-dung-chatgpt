@@ -1,0 +1,24 @@
+{
+  "name": "Sân Đại Điện Võ Đang Trên Mây",
+  "slug": "san-dai-dien-vo-dang",
+  "group": "A3_wudang_courtyard",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/san-dai-dien-vo-dang/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 686,
+    "yStand": 950,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "mist"
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

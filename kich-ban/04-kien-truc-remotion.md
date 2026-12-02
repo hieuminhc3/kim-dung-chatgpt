@@ -1,5 +1,5 @@
 # KIẾN TRÚC DỰ ÁN DỰNG VIDEO BẰNG REMOTION & VIENEU-TTS
-## Dự án: Toàn cảnh 2.200 năm Vũ trụ Kim Dung (`1920×1080 @ 30fps` — `34:00` · `61.200 frames`)
+## Dự án: Toàn cảnh 2.200 năm Vũ trụ Kim Dung (`1920×1080 @ 30fps` — `24:00` · `43.204 frames`)
 
 Kiến trúc **Remotion 4.x (React + TypeScript)** dưới đây là cấu trúc đích trong `video-remotion/`, tính từ gốc workspace `kim-dung-chatgpt`. Khởi tạo theo [kế hoạch sản xuất](./05-ke-hoach-san-xuat-vieneu-tts.md). Chạy các lệnh Remotion trong tài liệu này từ `video-remotion/` sau khi khởi tạo và triển khai các composition tương ứng.
 
@@ -21,7 +21,7 @@ video-remotion/
 │   └── generate-tts.py    # Chạy bằng Python của VieNeu-TTS, sinh WAV + timings.ts
 ├── src/
 │   ├── index.ts           # Entrypoint do script khởi tạo tạo ra
-│   ├── Root.tsx           # Đăng ký MasterVideo (61.200 frames) + 9 Sub-Compositions chương + Preview
+│   ├── Root.tsx           # Đăng ký MasterVideo (43.204 frames) + 9 Sub-Compositions chương + Preview
 │   ├── config/
 │   │   ├── characterAnimations.ts # Từ template (6 biểu cảm × 15 hành động + pivot chuẩn)
 │   │   └── timings.ts             # Bảng quy đổi giây <-> frame (tự cập nhật từ voiceover/manifest.json)
@@ -37,15 +37,15 @@ video-remotion/
 │   │   ├── CuuAmChanKinhScene.tsx     # Mẫu trong skill nhân vật
 │   │   └── MasterVideo.tsx            # Ghép 9 chương bằng <Series> và điều phối âm thanh
 │   └── chapters/
-│       ├── Ch00ColdOpen.tsx           # 00:00 – 03:00 (5.400 frames: SC-01 .. SC-04)
-│       ├── Ch01VietNuKiem.tsx         # 03:00 – 06:00 (5.400 frames: SC-05 .. SC-08)
-│       ├── Ch02ThienLong.tsx          # 06:00 – 10:00 (7.200 frames: SC-09 .. SC-13)
-│       ├── Ch03XaDieuThanDieu.tsx     # 10:00 – 14:30 (8.100 frames: SC-14 .. SC-20)
-│       ├── Ch04YThienTieuNgao.tsx     # 14:30 – 19:15 (8.550 frames: SC-21 .. SC-26)
-│       ├── Ch05OcDaoGiauNghe.tsx      # 19:15 – 23:00 (6.750 frames: SC-27 .. SC-30)
-│       ├── Ch06DaiBacLocDinh.tsx      # 23:00 – 27:15 (7.650 frames: SC-31 .. SC-35)
-│       ├── Ch07TuyetSonPhiHo.tsx      # 27:15 – 30:30 (5.850 frames: SC-36 .. SC-39)
-│       └── Ch08TongKet.tsx            # 30:30 – 34:00 (6.300 frames: SC-40 .. SC-43)
+│       ├── Ch00ColdOpen.tsx           # 00:00 – 02:06 (3.789 frames: SC-01 .. SC-04)
+│       ├── Ch01VietNuKiem.tsx         # 02:06 – 04:14 (3.841 frames: SC-05 .. SC-08)
+│       ├── Ch02ThienLong.tsx          # 04:14 – 06:41 (4.404 frames: SC-09 .. SC-13)
+│       ├── Ch03XaDieuThanDieu.tsx     # 06:41 – 09:52 (5.736 frames: SC-14 .. SC-20)
+│       ├── Ch04YThienTieuNgao.tsx     # 09:52 – 13:19 (6.199 frames: SC-21 .. SC-26)
+│       ├── Ch05OcDaoGiauNghe.tsx      # 13:19 – 16:11 (5.167 frames: SC-27 .. SC-30)
+│       ├── Ch06DaiBacLocDinh.tsx      # 16:11 – 19:07 (5.269 frames: SC-31 .. SC-35)
+│       ├── Ch07TuyetSonPhiHo.tsx      # 19:07 – 21:29 (4.254 frames: SC-36 .. SC-39)
+│       └── Ch08TongKet.tsx            # 21:29 – 24:00 (4.545 frames: SC-40 .. SC-43)
 └── remotion.config.ts
 ```
 
@@ -100,4 +100,4 @@ Do `tao-boi-canh-2d` và `tao-nguoi-dan-ke-chuyen` xuất số lượng lớp kh
    - Soi khung hình đỉnh động tác bằng [verify-states.mjs](../.agents/skills/tao-nhan-vat-2d/scripts/verify-states.mjs) hoặc `npx remotion still <CompId> --frame=<N>`.
 4. **Xuất Video Hoàn chỉnh (`Render`):**
    - Render thử từng chương: `npx remotion render src/index.ts Ch01VietNuKiem out/ch01.mp4 --codec=h264 --crf=18`
-   - Render bản Master `~34 phút`: `npx remotion render src/index.ts MasterVideo out/kim-dung-2200-nam-1080p.mp4 --codec=h264 --crf=18` *(hoặc render rời 9 chương rồi ghép `ffmpeg -f concat` không nén lại để an toàn bộ nhớ và dễ sửa lẻ từng chương)*.
+   - Render bản Master `~24 phút`: `npx remotion render src/index.ts MasterVideo out/kim-dung-2200-nam-1080p.mp4 --codec=h264 --crf=18` *(hoặc render rời 9 chương rồi ghép `ffmpeg -f concat` không nén lại để an toàn bộ nhớ và dễ sửa lẻ từng chương)*.

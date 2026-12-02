@@ -1,0 +1,38 @@
+{
+  "name": "Trương Vô Kỵ",
+  "slug": "truong-vo-ky",
+  "archetype": "male",
+  "palette": {
+    "skin": "#F0C4AC",
+    "skinShadow": "#D4A68E",
+    "hair": "#362F31",
+    "hairShadow": "#241E20",
+    "robe": "#E8DEC8",
+    "robeShadow": "#CCC0A8",
+    "lapel": "#52687D",
+    "innerCollar": "#D4A68E",
+    "belt": "#8F3D32",
+    "beltShadow": "#6B2B22",
+    "blush": "#E08476"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "wavy_warrior"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "angry"
+  }
+}

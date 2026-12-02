@@ -93,18 +93,18 @@ export const CH00_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-02",
-    "text": "Thế nhưng...",
+    "text": "Thế nhưng... hãy tua nhanh",
     "startFrame": 0,
-    "endFrame": 14,
+    "endFrame": 38,
     "chapterStartFrame": 711,
-    "chapterEndFrame": 725
+    "chapterEndFrame": 749
   },
   {
     "sceneId": "SC-02",
-    "text": "hãy tua nhanh dòng thời gian đi hai ngàn hai trăm năm sau.",
-    "startFrame": 14,
+    "text": "dòng thời gian đi hai ngàn hai trăm năm sau.",
+    "startFrame": 38,
     "endFrame": 104,
-    "chapterStartFrame": 725,
+    "chapterStartFrame": 749,
     "chapterEndFrame": 815
   },
   {
@@ -119,32 +119,32 @@ export const CH00_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-02",
     "text": "trên đỉnh Tuyết Sơn lạnh buốt...",
     "startFrame": 269,
-    "endFrame": 311,
+    "endFrame": 310,
     "chapterStartFrame": 980,
-    "chapterEndFrame": 1022
+    "chapterEndFrame": 1021
   },
   {
     "sceneId": "SC-02",
     "text": "hai cao thủ đệ nhất thiên hạ đương thời là Hồ Phỉ",
-    "startFrame": 311,
-    "endFrame": 394,
-    "chapterStartFrame": 1022,
-    "chapterEndFrame": 1105
+    "startFrame": 310,
+    "endFrame": 380,
+    "chapterStartFrame": 1021,
+    "chapterEndFrame": 1091
   },
   {
     "sceneId": "SC-02",
-    "text": "và Miêu Nhân Phượng đang dốc cạn sinh tử trong từng đường đao,",
-    "startFrame": 394,
-    "endFrame": 485,
-    "chapterStartFrame": 1105,
-    "chapterEndFrame": 1196
+    "text": "và Miêu Nhân Phượng đang dốc cạn sinh tử",
+    "startFrame": 380,
+    "endFrame": 436,
+    "chapterStartFrame": 1091,
+    "chapterEndFrame": 1147
   },
   {
     "sceneId": "SC-02",
-    "text": "mũi kiếm.",
-    "startFrame": 485,
+    "text": "trong từng đường đao, mũi kiếm.",
+    "startFrame": 436,
     "endFrame": 499,
-    "chapterStartFrame": 1196,
+    "chapterStartFrame": 1147,
     "chapterEndFrame": 1210
   },
   {

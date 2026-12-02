@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g id="hair_back"><g transform="translate(270, 277) scale(0.90, 0.97) translate(-268, -296)">
+        <ellipse cx="182" cy="180" rx="30" ry="27" transform="rotate(-18 182 180)" fill="#2E2628" stroke="#3E1D10" stroke-width="6"/>
+        <path d="M 164 162 C 176 176, 192 188, 208 194" fill="none" stroke="#1E1416" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M 160 206 C 140 214, 126 232, 122 252 C 135 246, 148 234, 164 214 Z"
+              fill="#C23B4E" stroke="#4D2719" stroke-width="3.0" stroke-linejoin="round"/>
+        <path d="M 246 170 C 202 172, 166 190, 148 222 C 138 240, 136 266, 142 292 C 132 342, 125 404, 122 466 C 146 478, 184 484, 232 482 L 302 468 C 308 414, 308 346, 302 286 L 260 172 Z"
+              fill="#2E2628"/>
+        <path d="M 148 340 C 140 396, 138 442, 142 470 C 176 480, 236 478, 296 464 L 298 358 Z" fill="#1D1719"/>
+        <path d="M 148 326 C 140 378, 136 424, 135 460 M 168 346 C 162 392, 159 434, 158 468" fill="none" stroke="#1E1416" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M 246 170 C 202 172, 166 190, 148 222 C 138 240, 136 266, 142 292 C 132 342, 125 404, 122 466 C 146 478, 184 484, 232 482 L 302 468"
+              fill="none" stroke="#3E1D10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g></g>
+</svg>

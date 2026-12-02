@@ -1,7 +1,7 @@
 # KẾ HOẠCH SẢN XUẤT CHI TIẾT — TOÀN CẢNH 2.200 NĂM VŨ TRỤ KIM DUNG
 ## Pipeline Audio-First trên macOS: VieNeu-TTS v3 Turbo (`Hải Đăng` 48 kHz) + 2D Skills + Remotion 4.x
 
-- **Sản phẩm đầu ra:** Video YouTube `1920 × 1080 px`, `30 fps`, thời lượng **`~34:00`** (`~61.200 frames`, đồng bộ tự động theo độ dài WAV thực tế), âm thanh `48 kHz · -16 LUFS`, chuẩn **Bản Tam Liên**.
+- **Sản phẩm đầu ra:** Video YouTube `1920 × 1080 px`, `30 fps`, thời lượng **`~24:00`** (`43.204 frames`, đồng bộ tự động theo độ dài WAV thực tế; bản nháp ban đầu ước tính `~34:00`), âm thanh `48 kHz · -16 LUFS`, chuẩn **Bản Tam Liên**.
 - **Hạ tầng sản xuất**
   - **VieNeu-TTS:** Môi trường Python và cache mô hình nằm trong thư mục bên cạnh `../vieneu-tts/`. Mẫu giọng Hải Đăng được lưu tại `../vieneu-tts/thuyet-minh-vieneu-tts-hai-dang.wav`.
   - **Remotion 4.x:** Khởi tạo tại `video-remotion/` trong workspace `kim-dung-chatgpt`, theo [kiến trúc Remotion](./04-kien-truc-remotion.md).
@@ -77,7 +77,7 @@ Viết script `video-remotion/scripts/generate-tts.py` đọc trực tiếp từ
     2. Nếu cần chậm thêm nhẹ (`0.93× – 0.95×`) mà không méo cao độ, dùng filter `ffmpeg -af "atempo=0.94"` ở bước hậu kỳ (hoặc nghe mẫu `Ch00` trước để quyết định giữ `1.0×` nguyên bản hay `0.94×`).
 - **Cơ chế Cache & Tái sinh cục bộ (Incremental Cache):**
   - Lưu file từng câu dạng `cache_tts/SC-01_001.wav` kèm mã băm MD5 của câu text.
-  - Khi nghe QC thấy 1 câu đọc vấp/lệch ngữ điệu, chỉ cần sửa đúng câu đó (hoặc đổi `seed`/dấu câu) rồi chạy lại script → chỉ mất **3 giây** sinh lại đúng 1 câu, không bao giờ phải chạy lại cả 34 phút!
+  - Khi nghe QC thấy 1 câu đọc vấp/lệch ngữ điệu, chỉ cần sửa đúng câu đó (hoặc đổi `seed`/dấu câu) rồi chạy lại script → chỉ mất **3 giây** sinh lại đúng 1 câu, không bao giờ phải chạy lại cả 24 phút!
 
 ### Bước 1.3. Chuẩn hóa Âm lượng Broadcast (`FFmpeg 8.0`) & Tự sinh `timings.ts`
 1. **Chuẩn hóa âm thanh từng cảnh (`48 kHz`, chuẩn YouTube `-16 LUFS`):**
@@ -124,7 +124,7 @@ Viết script `video-remotion/scripts/generate-tts.py` đọc trực tiếp từ
    - **Lô 3 (Ch4–Ch5):** `san-dai-dien-vo-dang`, `noi-dien-hac-moc-nhai-dem`, `thach-that-bia-da-duoc-lua`, `thanh-co-sa-mac-tay-vuc`.
    - **Lô 4 (Ch6–Ch8):** `noi-dien-hoang-cung-nha-thanh` (`day` + `night`), `dai-canh-nui-may-cam-montage`.
    - Với mỗi cảnh: gọi `image-generator` theo [prompt-templates.md](../.agents/skills/tao-boi-canh-2d/resources/prompt-templates.md) → chạy `build-background.mjs` + `verify-background.mjs` → **Visual QC `qc_with_character_50pct.png`**.
-3. **Đạo cụ & Linh thú:** Dựng ~27 đạo cụ SVG (kệ 15 bộ truyện, câu đối, Đồ Long – Ỷ Thiên, Hồng Y Đại Pháo, 8 lá cờ môn phái...) lưu vào `video-remotion/public/dao-cu/`; sinh 3 linh thú cho `video-remotion/public/dao-cu/con-vat/` (`bach-vien-vuon-trang.png`, `de-trang-a-thanh.png`, `rong-vang-hang-long-bay.png`) bằng `image-generator` + tách nền trong suốt.
+3. **Đạo cụ & Linh thú:** Dựng đạo cụ SVG (kệ 15 bộ truyện, Hồng Y Đại Pháo, 8 lá cờ môn phái...) lưu vào `video-remotion/public/dao-cu/`; sinh 2 linh thú PNG cho `video-remotion/public/dao-cu/con-vat/` (`bach-vien-vuon-trang.png`, `de-trang-a-thanh.png`). Riêng câu đối `SC-04`, mặt cắt Đồ Long – Ỷ Thiên & 3 bí kíp (`SC-18`, `SC-22`), và rồng vàng Hàng Long (`SC-11`) đã được dựng trực tiếp bằng component TSX/SVG (`ParchmentScroll`, `ForgeSecrets.tsx`, `HangLongPalm.tsx`), thay thế 5 file tĩnh đã gỡ (`cau-doi-14-bo-truyen.svg`, `do-long-dao-doc.svg`, `y-thien-kiem-doc.svg`, `bo-3-bi-kip-trong-dao-kiem.svg`, `rong-vang-hang-long-bay.png`).
 
 ---
 
@@ -167,7 +167,7 @@ Viết script `video-remotion/scripts/generate-tts.py` đọc trực tiếp từ
    - Chạy `npm run typecheck` đảm bảo `0` lỗi kiểu.
    - Trích xuất ít nhất **2 khung hình tĩnh/cảnh** (~86 ảnh QC) bằng `npx remotion still` tại các frame đỉnh động tác (đặc biệt `SC-02`, `SC-03`, `SC-11`, `SC-19`, `SC-26`, `SC-31`, `SC-38`, `SC-39`, `SC-42`) để soi: không hở khớp cổ, Host không chìm sau bàn, thẻ chữ nằm trong vùng an toàn, không vỡ hình overscan.
 2. **Chiến lược Render an toàn trên macOS (Render theo từng chương → Ghép Lossless):**
-   Thay vì render liền 1 lệnh `61.200 frames` dễ gặp rủi ro bộ nhớ hoặc phải render lại từ đầu khi sửa 1 lỗi nhỏ ở phút 29, ta render độc lập từng chương rồi ghép tức thì bằng `ffmpeg`:
+   Thay vì render liền 1 lệnh `43.204 frames` dễ gặp rủi ro bộ nhớ hoặc phải render lại từ đầu khi sửa 1 lỗi nhỏ ở cuối video, ta render độc lập từng chương rồi ghép tức thì bằng `ffmpeg`:
    ```bash
    mkdir -p out
    : > out/concat_list.txt
@@ -183,7 +183,7 @@ Viết script `video-remotion/scripts/generate-tts.py` đọc trực tiếp từ
    ffmpeg -f concat -safe 0 -i out/concat_list.txt -c copy out/kim-dung-2200-nam-1080p.mp4
    ```
 3. **Bàn giao Xuất bản YouTube:**
-   - Tự động xuất file `out/youtube-chapters.txt` từ `timings.ts` (đúng mốc `00:00` → `34:00` thực tế sau khi có WAV) để dán thẳng vào mô tả YouTube.
+   - Tự động xuất file `out/youtube-chapters.txt` từ `timings.ts` (đúng mốc `00:00` → `24:00` thực tế sau khi có WAV) để dán thẳng vào mô tả YouTube.
    - Kiểm tra 1 lượt âm thanh cuối bằng `ffprobe` & `ffmpeg -af ebur128` xác nhận bản Master đạt chuẩn `1920×1080 @ 30fps`, `48 kHz`, `-16 ± 1 LUFS`.
 
 ---

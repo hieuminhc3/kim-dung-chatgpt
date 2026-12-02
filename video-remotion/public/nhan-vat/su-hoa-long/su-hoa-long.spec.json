@@ -1,0 +1,39 @@
+{
+  "name": "Sử Hỏa Long",
+  "slug": "su-hoa-long",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#E3AF95",
+    "skinShadow": "#C7947C",
+    "hair": "#423B3D",
+    "hairShadow": "#2C2728",
+    "beard": "#423B3D",
+    "robe": "#6D5A4C",
+    "robeShadow": "#524237",
+    "lapel": "#857060",
+    "innerCollar": "#DDD2BC",
+    "belt": "#9A8268",
+    "beltShadow": "#78624D",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "short_stubble",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "rope_belt"
+  },
+  "prop": {
+    "type": "bamboo_staff",
+    "actionExpression": "angry"
+  }
+}

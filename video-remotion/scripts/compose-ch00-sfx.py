@@ -24,6 +24,7 @@ def time(seconds):
 
 
 def save(name, samples, peak_db):
+    OUT.mkdir(parents=True, exist_ok=True)
     samples = np.clip(samples / np.max(np.abs(samples)) * (10 ** (peak_db / 20)), -1, 1)
     with wave.open(str(OUT / f"sfx_ch00_{name}.wav"), "wb") as output:
         output.setparams((1, 2, RATE, len(samples), "NONE", "not compressed"))

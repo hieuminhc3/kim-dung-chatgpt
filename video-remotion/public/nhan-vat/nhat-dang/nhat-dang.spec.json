@@ -1,0 +1,39 @@
+{
+  "name": "Nhất Đăng",
+  "slug": "nhat-dang",
+  "archetype": "monk",
+  "palette": {
+    "skin": "#E8BA9E",
+    "skinShadow": "#CC9E82",
+    "hair": "#CECDCB",
+    "hairShadow": "#AEADAB",
+    "beard": "#CECDCB",
+    "robe": "#B36A3C",
+    "robeShadow": "#8C4E28",
+    "lapel": "#CC824E",
+    "innerCollar": "#E6DEC8",
+    "belt": "#8F4A28",
+    "beltShadow": "#6B3419",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "long_sage_beard",
+    "headAccessory": "monk_dots_6",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "bald_monk"
+  },
+  "torso": {
+    "collarStyle": "monk_kasaya",
+    "beltStyle": "none"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

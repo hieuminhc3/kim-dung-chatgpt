@@ -1,0 +1,28 @@
+{
+  "name": "Chân Núi Tuyết & Rừng Tùng Cổ Phong",
+  "slug": "chan-nui-tuyet-co-tung",
+  "group": "A1_outdoor_snow_mountain",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/chan-nui-tuyet-co-tung/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 662,
+    "yStand": 948,
+    "leftActorX": 620,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "snow",
+    "count": 112,
+    "seed": 2026
+  },
+  "timeVariants": [
+    "day",
+    "sunset",
+    "night"
+  ]
+}

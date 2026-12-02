@@ -1,0 +1,39 @@
+{
+  "name": "Người Dẫn",
+  "slug": "nguoi-dan-it",
+  "archetype": "modern_host",
+  "palette": {
+    "skin": "#FFE3D0",
+    "skinShadow": "#D8BEB0",
+    "hair": "#2E2729",
+    "hairShadow": "#1D181A",
+    "robe": "#A84638",
+    "robeShadow": "#843227",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#E6DBC4",
+    "belt": "#6D2820",
+    "beltShadow": "#541E17",
+    "blush": "#EB9180"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "glasses_3q",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "modern_sidepart"
+  },
+  "torso": {
+    "collarStyle": "modern_shirt",
+    "storytellerVest": true,
+    "beltStyle": "none"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "happy"
+  }
+}

@@ -180,7 +180,7 @@ export const renderVariantBackLayer = (ctx: AuraRenderContext): React.ReactNode 
         <stop offset="56%" stopColor={palette.outer} stopOpacity={0.16 * eff} />
         <stop offset="100%" stopColor={palette.outer} stopOpacity={0} />
       </radialGradient>
-      <linearGradient id={streakGradId} x1="0" y1="1" x2="0" y2="0">
+      <linearGradient id={streakGradId} gradientUnits="userSpaceOnUse" x1={cx} y1={yStand} x2={cx} y2={yStand - 405 * scale}>
         <stop offset="0%" stopColor={palette.outer} stopOpacity="0" />
         <stop offset="35%" stopColor={palette.glow} stopOpacity="0.88" />
         <stop offset="82%" stopColor={palette.inner} stopOpacity="0.92" />
@@ -853,19 +853,20 @@ export const renderVariantFrontLayer = (ctx: AuraRenderContext): React.ReactNode
     strokeOuter = palette.outer,
     strokeInner = palette.inner,
   ) => {
+    const arcId = `${Math.round(tiltDeg)}-${Math.round(rx)}-${Math.round(yCenter)}`;
     const perim = ellipsePerimeter(rx, ry);
-    const offset = (frame * speed + random(`${seed}-fa-${tiltDeg}`) * perim) % perim;
+    const offset = (frame * speed + random(`${seed}-fa-${arcId}`) * perim) % perim;
     const dash = `${(perim * dashFrac[0]).toFixed(1)} ${(perim * dashFrac[1]).toFixed(1)}`;
     return (
       <>
         <defs>
-          <clipPath id={`${frontClipId}-${Math.round(tiltDeg)}`}>
+          <clipPath id={`${frontClipId}-${arcId}`}>
             <rect x={-rx - 30} y={0} width={(rx + 30) * 2} height={ry + 30} />
           </clipPath>
         </defs>
         <g
           transform={`translate(${cx}, ${yCenter}) rotate(${tiltDeg.toFixed(1)})`}
-          clipPath={`url(#${frontClipId}-${Math.round(tiltDeg)})`}
+          clipPath={`url(#${frontClipId}-${arcId})`}
         >
           <ellipse
             cx={0}

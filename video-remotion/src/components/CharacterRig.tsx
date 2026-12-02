@@ -489,7 +489,7 @@ export const CharacterRig: React.FC<CharacterRigProps> = ({
     blinkMin + random(`blink-cycle-${motionSeed}`) * (blinkMax - blinkMin)
   );
   const blinkCycleIndex = Math.floor((globalFrame + phaseOffsetFrames) / blinkCycle);
-  const blinkPos = (globalFrame + phaseOffsetFrames) % blinkCycle;
+  const blinkPos = (((globalFrame + phaseOffsetFrames) % blinkCycle) + blinkCycle) % blinkCycle;
   const isDoubleBlinkCycle = blinkCycleIndex % 3 === 2;
   const dur = exprSpec.blinkDurationFrames;
   const isBlinking =

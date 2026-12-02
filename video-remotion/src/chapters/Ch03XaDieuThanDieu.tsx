@@ -5,6 +5,7 @@ import { SceneFinish } from '../components/SceneFinish';
 import { ImpactBloom, strikeZoom } from '../components/CombatFX';
 import { combatCue } from '../components/CombatSound';
 import { AudioController, isSpeechIntervalActive } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { CharacterRig } from '../components/CharacterRig';
 import { ForgeCloseup, WeaponManuscripts } from '../components/ForgeSecrets';
 import { WORKS } from '../components/BookTimeline';
@@ -25,7 +26,6 @@ import {
   KeywordCallout,
   PhantomSilhouettes,
   PowerMeterBar,
-  RubberStamp,
   SceneTransitionOverlay,
   StepProgressPill,
   SvgPropShowcase,
@@ -35,8 +35,8 @@ import {
 const sc15Cues = (dur: number) => ({
   brothersAt: cueFrame('SC-15', 'Song Thủ Hỗ Bác của Chu Bá Thông', dur - 260),
   duanAt: cueFrame('SC-15', 'phóng ra sáu luồng kiếm khí', 575),
-  thienAt: cueFrame('SC-15', 'vẫn phóng được chỉ lực', 997),
-  quachAt: cueFrame('SC-15', 'Hàng Long Thập Bát Chưởng từ Hồng Thất Công', 1560) + 16,
+  thienAt: cueFrame('SC-15', 'vẫn phóng được chỉ lực', 961),
+  quachAt: cueFrame('SC-15', 'Hàng Long Thập Bát Chưởng từ Hồng Thất Công', 1537) + 16,
 });
 
 const sc16Cues = () => ({
@@ -45,7 +45,7 @@ const sc16Cues = () => ({
 });
 
 const sc17Cues = (dur: number) => {
-  const throwAt = cueFrame('SC-17', 'Dương Quá phi đá', 160);
+  const throwAt = cueFrame('SC-17', 'Dương Quá phi đá', 95);
   return {
     throwAt,
     hitAt: throwAt + 25,
@@ -56,8 +56,8 @@ const sc17Cues = (dur: number) => {
 const sc18Cues = () => ({
   openGate: cueFrame('SC-18', 'Năm 1273', 88),
   fictionAt: cueFrame('SC-18', 'Biết trước ngày thành vỡ', 350),
-  forge: cueFrame('SC-18', 'đã nung chảy thanh Huyền Thiết Trọng Kiếm', 320),
-  exhibit: cueFrame('SC-18', 'Đồ Long Đao và Ỷ Thiên Kiếm', 465),
+  forge: cueFrame('SC-18', 'đã nung chảy thanh Huyền Thiết Trọng Kiếm', 455),
+  exhibit: cueFrame('SC-18', 'Đồ Long Đao và Ỷ Thiên Kiếm', 653),
 });
 
 const Scene14MongolSteppe: React.FC = () => {
@@ -72,7 +72,6 @@ const Scene14MongolSteppe: React.FC = () => {
         totalDurationFrames={dur}
         sfxCues={[
           { src: 'audio/sfx/sfx_blizzard_wind.wav', frame: 8, volume: 0.7 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: 70, volume: 0.2 },
           { src: 'audio/sfx/sfx_horse_gallop.wav', frame: 205, volume: 0.85 },
         ]}
       />
@@ -83,21 +82,11 @@ const Scene14MongolSteppe: React.FC = () => {
           <SvgPropShowcase src="dao-cu/giay-chu-tinh-khang.svg" x={1220} y={530} width={360} height={240} appearFrame={45} label="Tĩnh (靖) – Khang (康)" />
         </ParallaxStage>
       ) : (
-        <ParallaxStage layerMode="plate" slug="thao-nguyen-mong-co" panX={interpolate(frame, [200, dur], [-30, 30])}>
+        <ParallaxStage layerMode="plate" slug="thao-nguyen-mong-co" panX={interpolate(frame, [200, dur], [-30, 30], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}>
           <CharacterRig slug="quach-tinh-tre" archetype="male" x={580} yStand={950} scale={1.06} expression="neutral" action="idle" showFaceFx={false} />
           <FloatingPortraitBadge slug="thiet-moc-chan" name="Thiết Mộc Chân" subtitle="Thành Cát Tư Hãn" x={1320} y={500} appearFrame={220} />
         </ParallaxStage>
       )}
-
-      <RubberStamp
-        text="TĨNH – KHANG"
-        startFrame={70}
-        endFrame={198}
-        x={1220}
-        y={340}
-        size="lg"
-        angle={-4}
-      />
 
       <InkBrushIntroCard
         startFrame={208}
@@ -105,7 +94,6 @@ const Scene14MongolSteppe: React.FC = () => {
         eyebrow="ANH HÙNG XẠ ĐIÊU"
         name="Quách Tĩnh"
         subtitle="Thiếu niên đại mạc trưởng thành nơi thảo nguyên"
-        stampText="ĐẠI MẠC"
         align="right"
         top={115}
       />
@@ -176,8 +164,8 @@ const Scene15FiveGreats: React.FC = () => {
         <ParallaxStage layerMode="plate" slug="dinh-nui-bien-may-hoang-hon" showFxLayer={false} particleType="mist" particleCount={18} particleIntensity={0.38}>
           {frame < duanAt && fiveGreats.map((fg, i) => {
             const angle = (i / 5 - 0.25) * Math.PI * 2;
-            const cx = 960 + Math.cos(angle) * 260;
-            const cy = 375 + Math.sin(angle) * 155;
+            const cx = 960 + Math.cos(angle) * 295;
+            const cy = 365 + Math.sin(angle) * 175;
             return (
               <FloatingPortraitBadge
                 key={fg.slug}
@@ -204,18 +192,6 @@ const Scene15FiveGreats: React.FC = () => {
           <CrownTitleBadge text="Quách Tĩnh" x={580} y={452} startFrame={1085} endFrame={quachAt - PALM_WINDUP - 6} tone="gold" />
           <CrownTitleBadge text="Hoàng Dung" x={1320} y={452} startFrame={1085} endFrame={quachAt - PALM_WINDUP - 6} tone="jade" />
         </ParallaxStage>
-      )}
-
-      {!technique && (
-        <RubberStamp
-          text="HOA SƠN NGŨ TUYỆT"
-          startFrame={62}
-          endFrame={duanAt - PALM_WINDUP - 6}
-          x={960}
-          y={132}
-          size="lg"
-          angle={-3}
-        />
       )}
 
       <ImpactFrameFlash frame={frame} impactAt={quachAt} duration={2} x={795} y={725} accent="#FFF2CE" />
@@ -451,8 +427,6 @@ const Scene17Xiangyang1259: React.FC = () => {
           <FloatingPortraitBadge slug="duong-qua" name="Tây Cuồng Dương Quá" x={750} y={540} appearFrame={summit} />
           <FloatingPortraitBadge slug="quach-tinh-gia" name="Bắc Hiệp Quách Tĩnh" x={1170} y={540} appearFrame={summit + 10} />
           <KeywordCallout text="Ngũ Tuyệt thế hệ mới" frame={frame} startFrame={summit} endFrame={dur} top={195} />
-          <RubberStamp text="TÂY CUỒNG" startFrame={summit + 12} endFrame={dur - 8} x={750} y={720} size="md" angle={-4} />
-          <RubberStamp text="BẮC HIỆP" startFrame={summit + 22} endFrame={dur - 8} x={1170} y={720} size="md" angle={4} />
         </ParallaxStage>
       )}
       <KeywordCallout text="1259 · Tương Dương" subtext="Trong tiểu thuyết"
@@ -519,15 +493,6 @@ const Scene18ForgeSecrets: React.FC = () => {
           </ParallaxStage>
           <KeywordCallout text="Chuyện rèn đao kiếm" subtext="Trong tiểu thuyết"
             frame={frame} startFrame={fictionAt} endFrame={exhibit} top={108} />
-          <RubberStamp
-            text="NUNG CHẢY TRỌNG KIẾM"
-            startFrame={forge + 8}
-            endFrame={exhibit - 4}
-            x={960}
-            y={254}
-            size="md"
-            angle={-3}
-          />
           <ImpactFrameFlash frame={frame} impactAt={forge + 4} duration={2} x={960} y={720} accent="#FFE7A8" />
         </>
       ) : (
@@ -582,19 +547,10 @@ const Scene19XiangyangFall1273: React.FC = () => {
         top={108}
         accentColor="#F2B84B"
       />
-      <RubberStamp
-        text="1273 · TƯƠNG DƯƠNG THẤT THỦ"
-        startFrame={24}
-        endFrame={dur - 15}
-        x={960}
-        y={292}
-        size="md"
-        angle={-3}
-      />
       <div
         style={{
           position: 'absolute',
-          bottom: 32,
+          bottom: 112,
           left: '50%',
           transform: 'translateX(-50%)',
           zIndex: 46,
@@ -607,7 +563,6 @@ const Scene19XiangyangFall1273: React.FC = () => {
           activeSegments={14}
           startFrame={palmsAt}
           accentColor="#C29023"
-          stampText="TÀN KHUYẾT"
         />
       </div>
     </AbsoluteFill>
@@ -657,7 +612,6 @@ const Scene20MidpointHost: React.FC = () => {
         wallSlot={
           <StudioTextPanel title={showGate ? 'Đêm Tương Dương' : book.title}
             eyebrow={showGate ? '1273' : book.year} startFrame={slideAt}
-            stampText="TỔNG KẾT NỬA ĐẦU"
             accentBarColor="#C29023"
             titleWordFrames={showGate ? cueWordFrames('SC-20', 'đêm Tương Dương') : undefined}>
             <div style={{ marginTop: 20 }}>
@@ -733,6 +687,7 @@ export const Ch03XaDieuThanDieu: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+      <BgmController mode="chapter" chapterId="ch03" />
       <Series>
         <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-14']} name="SC-14 · Thảo nguyên Mông Cổ" premountFor={VIDEO_FPS}>
           <SceneFinish sceneId="SC-14">

@@ -1,0 +1,38 @@
+{
+  "name": "Viên Thừa Chí",
+  "slug": "vien-thua-chi",
+  "archetype": "male",
+  "palette": {
+    "skin": "#EEC1A7",
+    "skinShadow": "#D2A389",
+    "hair": "#362F31",
+    "hairShadow": "#241E20",
+    "robe": "#3E6B63",
+    "robeShadow": "#2C4F49",
+    "lapel": "#EEE6D1",
+    "innerCollar": "#DDD4BE",
+    "belt": "#8F6A3A",
+    "beltShadow": "#6B4E28",
+    "blush": "#DF8274"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "sad"
+  }
+}

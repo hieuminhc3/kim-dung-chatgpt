@@ -1,0 +1,38 @@
+{
+  "name": "Kim Dung",
+  "slug": "kim-dung",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#F2CEB8",
+    "skinShadow": "#D4AE98",
+    "hair": "#737074",
+    "hairShadow": "#545155",
+    "robe": "#404B5C",
+    "robeShadow": "#2E3644",
+    "lapel": "#556378",
+    "innerCollar": "#EEE6D1",
+    "belt": "#323A47",
+    "beltShadow": "#232933",
+    "blush": "#E08E80"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "none",
+    "headAccessory": "glasses_3q",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "modern_sidepart"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "happy"
+  }
+}

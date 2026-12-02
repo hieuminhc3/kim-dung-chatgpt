@@ -1,0 +1,40 @@
+{
+  "name": "Vô Danh Thần Tăng",
+  "slug": "vo-danh-than-tang",
+  "archetype": "monk",
+  "palette": {
+    "skin": "#E8BEA4",
+    "skinShadow": "#CCA086",
+    "hair": "#D0CFCD",
+    "hairShadow": "#B0AFAD",
+    "beard": "#D0CFCD",
+    "robe": "#746F68",
+    "robeShadow": "#58544E",
+    "lapel": "#8D877E",
+    "innerCollar": "#E6DEC8",
+    "belt": "#A36B42",
+    "beltShadow": "#7D502E",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": false,
+    "browStyle": "monk_gentle",
+    "beardStyle": "long_sage_beard",
+    "headAccessory": "monk_dots_6",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "none",
+    "frontStyle": "bald_monk"
+  },
+  "torso": {
+    "collarStyle": "monk_kasaya",
+    "beltStyle": "none"
+  },
+  "prop": {
+    "type": "bamboo_broom",
+    "customPropSvg": "<g transform=\"rotate(28)\"><rect x=\"-5.5\" y=\"-205\" width=\"11\" height=\"235\" rx=\"4\" fill=\"#B8935A\" stroke=\"#3E1D10\" stroke-width=\"4.5\"/><line x1=\"-6\" y1=\"-140\" x2=\"6\" y2=\"-140\" stroke=\"#4D2719\" stroke-width=\"3\"/><line x1=\"-6\" y1=\"-75\" x2=\"6\" y2=\"-75\" stroke=\"#4D2719\" stroke-width=\"3\"/><path d=\"M -8 -205 L -34 -268 C -14 -278, 14 -278, 34 -268 L 8 -205 Z\" fill=\"#C9A65B\" stroke=\"#3E1D10\" stroke-width=\"4.8\" stroke-linejoin=\"round\"/><path d=\"M -14 -216 L -22 -266 M 0 -216 L 0 -270 M 14 -216 L 22 -266\" stroke=\"#6B4E24\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><rect x=\"-10\" y=\"-210\" width=\"20\" height=\"10\" rx=\"3\" fill=\"#7D4B32\" stroke=\"#3E1D10\" stroke-width=\"3.6\"/></g>",
+    "actionExpression": "neutral"
+  }
+}

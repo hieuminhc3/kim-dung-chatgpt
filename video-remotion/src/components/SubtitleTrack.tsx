@@ -1,5 +1,6 @@
 import React from 'react';
 import { useCurrentFrame } from 'remotion';
+import { detailFont } from './typography';
 
 export interface SubtitleUtterance {
   text: string;
@@ -40,7 +41,7 @@ export const SubtitleTrack: React.FC<SubtitleTrackProps> = ({
   const active = utterances.find((u) => {
     const start = useChapterFrames ? (u.chapterStartFrame ?? u.startFrame) : u.startFrame;
     const end = useChapterFrames ? (u.chapterEndFrame ?? u.endFrame) : u.endFrame;
-    return lookupFrame >= start && lookupFrame <= end;
+    return lookupFrame >= start && lookupFrame < end;
   });
 
   if (!active || !active.text.trim()) return null;
@@ -53,9 +54,9 @@ export const SubtitleTrack: React.FC<SubtitleTrackProps> = ({
       style={{
         position: 'absolute',
         left: 192,
-        top: 900,
+        top: 876,
         width: 1536,
-        height: 68,
+        height: 92,
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -65,7 +66,7 @@ export const SubtitleTrack: React.FC<SubtitleTrackProps> = ({
       <div
         style={{
           maxWidth: 1460,
-          maxHeight: 68,
+          maxHeight: 92,
           padding: '8px 26px',
           borderRadius: 10,
           backgroundColor: 'rgba(30, 27, 34, 0.78)',
@@ -75,7 +76,7 @@ export const SubtitleTrack: React.FC<SubtitleTrackProps> = ({
           lineHeight: 1.24,
           fontWeight: 600,
           textAlign: 'center',
-          fontFamily: 'system-ui, -apple-system, sans-serif',
+          fontFamily: detailFont,
           letterSpacing: 0.2,
           textShadow: '0 2px 4px rgba(0, 0, 0, 0.5)',
           overflow: 'hidden',

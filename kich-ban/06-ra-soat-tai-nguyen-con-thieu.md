@@ -2,7 +2,7 @@
 
 Bản dựng Remotion hiện có **9 chương, 43 cảnh, 43.204 khung hình ở 30 fps**, dài **24 phút và 4 khung hình**. Mốc 34 phút trong storyboard là thời lượng dự kiến. Các mốc bên dưới lấy từ timeline hiện hành. [Bản dựng Remotion](../video-remotion/src/compositions/MasterVideo.tsx) · [Mốc dựng theo WAV](../video-remotion/src/config/timings.ts) · [Storyboard](./02-bang-phan-canh-storyboard.md)
 
-Kho đã có **26/26 bộ bối cảnh**, **71/71 bộ nhân vật** kèm spec, metadata và chân dung, **28/28 SVG** và **3/3 linh thú** theo danh mục gốc. Tổng kho hiện có 40 thư mục bối cảnh và 33 SVG đạo cụ. Trong thư mục âm thanh có đủ **43 WAV lời bình, 13 BGM và 42 SFX**. Các dòng “Cần tạo” ở danh mục nhân vật phản ánh kế hoạch ban đầu. [Danh mục sản xuất](./03-danh-muc-nhan-vat-boi-canh-2d.md) · [Manifest lời bình](../video-remotion/public/audio/voiceover/manifest.json)
+Kho đã có **26/26 bộ bối cảnh**, **71/71 bộ nhân vật** kèm spec, metadata và chân dung, **24/28 SVG** và **2/3 linh thú** theo danh mục gốc (tổng kho hiện có 40 thư mục bối cảnh và 29 SVG đạo cụ; 4 SVG và 1 linh thú đã gỡ là `cau-doi-14-bo-truyen.svg`, `do-long-dao-doc.svg`, `y-thien-kiem-doc.svg`, `bo-3-bi-kip-trong-dao-kiem.svg`, `rong-vang-hang-long-bay.png` vì đã được thay thế trực tiếp bằng component TSX/SVG `CoupletText` / `ForgeSecrets.tsx` / `HangLongPalm.tsx`). Trong thư mục âm thanh có đủ **43 WAV lời bình, 13 BGM và 42 SFX**. Các dòng “Cần tạo” ở danh mục nhân vật phản ánh kế hoạch ban đầu. [Danh mục sản xuất](./03-danh-muc-nhan-vat-boi-canh-2d.md) · [Manifest lời bình](../video-remotion/public/audio/voiceover/manifest.json)
 
 ## P0 — Việc cần chốt trước khi xuất bản
 

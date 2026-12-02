@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" shape-rendering="geometricPrecision">
+  <defs>
+  <radialGradient id="desk-lamp-pool" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#EBB45F" stop-opacity="0.72"/>
+    <stop offset="72%" stop-color="#D99848" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#D99848" stop-opacity="0"/>
+  </radialGradient></defs>
+  
+  <g id="layer-desk-fg">
+    <rect x="-4" y="753" width="1928" height="109" fill="#755038" stroke="#241710" stroke-width="4.2"/>
+    <ellipse cx="468" cy="806" rx="260" ry="44" fill="url(#desk-lamp-pool)"/>
+    <g stroke="#5A3B28" stroke-width="2.1" stroke-linecap="round" fill="none" opacity="0.65">
+      <path d="M 78 784 C 240 779, 410 788, 590 783"/>
+      <path d="M 760 778 C 910 784, 1080 776, 1210 782"/>
+      <path d="M 690 834 C 890 828, 1090 838, 1280 832"/>
+      <path d="M 1520 780 C 1640 785, 1760 778, 1880 783"/>
+      <path d="M 140 838 C 320 834, 490 842, 640 836"/>
+    </g>
+    <rect x="-4" y="862" width="1928" height="38" fill="#503525" stroke="#241710" stroke-width="4.2"/>
+    <line x1="0" y1="866" x2="1920" y2="866" stroke="#8C6449" stroke-width="2.4" opacity="0.55"/>
+    <rect x="-4" y="900" width="1928" height="184" fill="#624330" stroke="#241710" stroke-width="4.2"/>
+    <rect x="0" y="902" width="1920" height="22" fill="#412B1E" opacity="0.65"/>
+    <line x1="480" y1="902" x2="480" y2="1080" stroke="#4A3122" stroke-width="3.0"/>
+    <line x1="1440" y1="902" x2="1440" y2="1080" stroke="#4A3122" stroke-width="3.0"/>
+
+    <ellipse cx="212" cy="816" rx="88" ry="16" fill="#4E3322" opacity="0.55"/>
+    <ellipse cx="472" cy="816" rx="54" ry="12" fill="#4E3322" opacity="0.5"/>
+    <ellipse cx="602" cy="818" rx="44" ry="10" fill="#4E3322" opacity="0.48"/>
+    <path d="M 1244 824 L 1388 844 L 1646 822 L 1546 792 Z" fill="#4E3322" opacity="0.52"/>
+    <rect x="1696" y="810" width="174" height="18" rx="6" fill="#4E3322" opacity="0.52"/>
+
+    <g id="desk-lamp">
+      <ellipse cx="206" cy="806" rx="76" ry="18" fill="#A17021" stroke="#241710" stroke-width="4.0"/>
+      <ellipse cx="206" cy="798" rx="68" ry="15" fill="#C99232" stroke="#241710" stroke-width="3.6"/>
+      <rect x="188" y="782" width="36" height="16" rx="6" fill="#B57E26" stroke="#241710" stroke-width="3.4"/>
+      <line x1="196" y1="784" x2="128" y2="632" stroke="#241710" stroke-width="13" stroke-linecap="round"/>
+      <line x1="196" y1="784" x2="128" y2="632" stroke="#C99232" stroke-width="6.5" stroke-linecap="round"/>
+      <line x1="214" y1="784" x2="146" y2="632" stroke="#241710" stroke-width="11" stroke-linecap="round"/>
+      <line x1="214" y1="784" x2="146" y2="632" stroke="#A67422" stroke-width="5" stroke-linecap="round"/>
+      <line x1="136" y1="632" x2="294" y2="496" stroke="#241710" stroke-width="13" stroke-linecap="round"/>
+      <line x1="136" y1="632" x2="294" y2="496" stroke="#C99232" stroke-width="6.5" stroke-linecap="round"/>
+      <line x1="148" y1="642" x2="306" y2="506" stroke="#241710" stroke-width="11" stroke-linecap="round"/>
+      <line x1="148" y1="642" x2="306" y2="506" stroke="#A67422" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="136" cy="634" r="15" fill="#B88128" stroke="#241710" stroke-width="3.8"/>
+      <circle cx="136" cy="634" r="5" fill="#6D4B18"/>
+      <circle cx="298" cy="500" r="13" fill="#B88128" stroke="#241710" stroke-width="3.6"/>
+      <ellipse cx="366" cy="566" rx="22" ry="18" transform="rotate(-38 366 566)" fill="#F5DE95" stroke="#241710" stroke-width="3.2"/>
+      <g transform="rotate(-38 340 532)">
+        <rect x="314" y="458" width="52" height="36" rx="8" fill="#B57E26" stroke="#241710" stroke-width="3.8"/>
+        <path d="M 310 492 L 370 492 L 404 568 C 362 582, 318 582, 276 568 Z" fill="#CD9634" stroke="#241710" stroke-width="4.0" stroke-linejoin="round"/>
+        <path d="M 310 492 L 336 492 L 324 574 C 304 574, 290 572, 276 568 Z" fill="#A67320"/>
+        <path d="M 310 492 L 370 492 L 404 568 C 362 582, 318 582, 276 568 Z" fill="none" stroke="#241710" stroke-width="4.0" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <g id="coffee-mug">
+      <ellipse cx="468" cy="810" rx="52" ry="11" fill="#8C6244" stroke="#241710" stroke-width="3.2"/>
+      <path d="M 430 732 C 402 732, 402 786, 430 786" fill="none" stroke="#241710" stroke-width="15" stroke-linecap="round"/>
+      <path d="M 430 732 C 402 732, 402 786, 430 786" fill="none" stroke="#DDD1BA" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 426 710 L 510 710 L 510 796 C 510 808, 426 808, 426 796 Z" fill="#E8DEC7" stroke="#241710" stroke-width="3.8" stroke-linejoin="round"/>
+      <path d="M 428 748 L 508 748 L 508 770 L 428 770 Z" fill="#A84638"/>
+      <path d="M 484 712 L 508 712 L 508 796 C 508 803, 496 806, 484 806 Z" fill="#C9BC9F" opacity="0.55"/>
+      <path d="M 426 710 L 510 710 L 510 796 C 510 808, 426 808, 426 796 Z" fill="none" stroke="#241710" stroke-width="3.8" stroke-linejoin="round"/>
+      <ellipse cx="468" cy="710" rx="42" ry="9.5" fill="#F0E7D4" stroke="#241710" stroke-width="3.4"/>
+      <ellipse cx="468" cy="712" rx="34" ry="5.5" fill="#8C593A"/>
+    </g>
+
+    
+    <g id="desk-mini-plant">
+      <path d="M 576 774 L 628 774 L 620 814 L 584 814 Z" fill="#B25A40" stroke="#241710" stroke-width="3.4" stroke-linejoin="round"/>
+      <rect x="571" y="763" width="62" height="13" rx="3" fill="#C46A4D" stroke="#241710" stroke-width="3.2"/>
+      <path d="M 584 776 L 598 776 L 594 814 L 584 814 Z" fill="#8E432D"/>
+      <ellipse cx="602" cy="744" rx="18" ry="22" fill="#5D7D59" stroke="#241710" stroke-width="3.2"/>
+      <ellipse cx="585" cy="752" rx="11" ry="14" transform="rotate(-24 585 752)" fill="#5D7D59" stroke="#241710" stroke-width="3.0"/>
+      <ellipse cx="619" cy="752" rx="11" ry="14" transform="rotate(24 619 752)" fill="#4D6B49" stroke="#241710" stroke-width="3.0"/>
+      <circle cx="602" cy="723" r="5" fill="#E39A54" stroke="#241710" stroke-width="2.2"/>
+    </g>
+
+    <g id="laptop">
+      <path d="M 1244 800 L 1384 776 L 1632 802 L 1384 824 Z" fill="#C4CDD6" stroke="#241710" stroke-width="3.8" stroke-linejoin="round"/>
+      <path d="M 1244 800 L 1384 824 L 1384 834 L 1244 810 Z" fill="#95A1AD" stroke="#241710" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 1384 824 L 1632 802 L 1632 812 L 1384 834 Z" fill="#7D8996" stroke="#241710" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 1296 798 L 1396 783 L 1466 792 L 1366 809 Z" fill="#8C97A3"/>
+      <path d="M 1382 820 L 1432 596 C 1434 586, 1442 581, 1452 580 L 1646 572 C 1656 572, 1662 578, 1660 588 L 1612 806 Z" fill="#CFD7E0" stroke="#241710" stroke-width="4.0" stroke-linejoin="round"/>
+      <path d="M 1638 574 L 1656 574 L 1610 804 L 1384 818 L 1388 806 L 1596 792 Z" fill="#A5B1BD"/>
+      <path d="M 1382 820 L 1432 596 C 1434 586, 1442 581, 1452 580 L 1646 572 C 1656 572, 1662 578, 1660 588 L 1612 806 Z" fill="none" stroke="#241710" stroke-width="4.0" stroke-linejoin="round"/>
+      <circle cx="1526" cy="692" r="14" fill="#B5C0CB" stroke="#8C98A6" stroke-width="2.2"/>
+    </g>
+
+    
+    <g id="desk-books-right">
+      <path d="M 1696 782 L 1864 782 L 1872 814 L 1696 814 Z" fill="#964237" stroke="#241710" stroke-width="3.6" stroke-linejoin="round"/>
+      <rect x="1704" y="789" width="154" height="17" fill="#E6DAC2" stroke="#35241B" stroke-width="2.2"/>
+      <path d="M 1706 752 L 1854 752 L 1862 782 L 1706 782 Z" fill="#526B5F" stroke="#241710" stroke-width="3.6" stroke-linejoin="round"/>
+      <rect x="1714" y="758" width="136" height="16" fill="#E6DAC2" stroke="#35241B" stroke-width="2.2"/>
+      <g id="pen-cup">
+        <line x1="1768" y1="692" x2="1760" y2="652" stroke="#241710" stroke-width="9" stroke-linecap="round"/>
+        <line x1="1768" y1="692" x2="1760" y2="652" stroke="#D5A64A" stroke-width="4" stroke-linecap="round"/>
+        <line x1="1792" y1="694" x2="1804" y2="658" stroke="#241710" stroke-width="9" stroke-linecap="round"/>
+        <line x1="1792" y1="694" x2="1804" y2="658" stroke="#A84638" stroke-width="4" stroke-linecap="round"/>
+        <line x1="1780" y1="694" x2="1782" y2="660" stroke="#241710" stroke-width="8" stroke-linecap="round"/>
+        <line x1="1780" y1="694" x2="1782" y2="660" stroke="#7A94A8" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M 1752 692 L 1812 692 L 1806 752 L 1758 752 Z" fill="#4C5866" stroke="#241710" stroke-width="3.4" stroke-linejoin="round"/>
+        <path d="M 1790 694 L 1810 694 L 1805 750 L 1788 750 Z" fill="#3B4552"/>
+        <path d="M 1752 692 L 1812 692 L 1806 752 L 1758 752 Z" fill="none" stroke="#241710" stroke-width="3.4" stroke-linejoin="round"/>
+        <ellipse cx="1782" cy="692" rx="30" ry="6.5" fill="#637182" stroke="#241710" stroke-width="3.0"/>
+      </g>
+    </g>
+  </g>
+</svg>

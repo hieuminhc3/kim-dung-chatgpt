@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <clipPath id="torso-clip"><path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z"/></clipPath>
+  </defs>
+  
+    <g id="torso_armless">
+      <g clip-path="url(#torso-clip)">
+        <path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z" fill="#6E5A4C"/>
+        <path d="M 156 374 L 210 374 C 200 432, 198 500, 206 568 L 156 568 Z" fill="#524237"/>
+        <path d="M 200 372 C 244 398, 306 398, 332 376 L 332 368 L 200 368 Z" fill="#524237"/>
+        
+      <path d="M 234 368 L 276 422 L 308 368 Z" fill="#DDD4BE" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 316 368 L 264 440 L 282 450 L 334 378 Z" fill="#856E5E" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 210 368 L 320 490 L 292 494 L 188 380 Z" fill="#856E5E" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+    
+        
+      <path d="M 162 484 C 224 491, 292 491, 350 484 L 351 504 C 292 511, 224 511, 161 504 Z"
+            fill="#9C846C" stroke="#4D2719" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="M 182 486 L 198 505 M 214 488 L 230 507 M 248 489 L 264 508 M 310 488 L 326 506" stroke="#4D2719" stroke-width="3.0"/>
+      <circle cx="286" cy="498" r="13" fill="#9C846C" stroke="#4D2719" stroke-width="3.6"/>
+      <path d="M 280 508 L 270 544 L 284 545 L 290 508 Z" fill="#9C846C" stroke="#4D2719" stroke-width="3.4"/>
+      <path d="M 290 508 L 298 540 L 311 538 L 299 508 Z" fill="#7A6550" stroke="#4D2719" stroke-width="3.4"/>
+    
+        
+      </g>
+      <path d="M 188 380 C 222 372, 290 372, 320 382 C 332 388, 340 420, 345 470 L 350 546 C 318 566, 194 566, 162 546 L 169 470 C 174 420, 180 388, 188 380 Z" fill="none" stroke="#3E1D10" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  
+</svg>

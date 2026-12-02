@@ -14,6 +14,7 @@ import {
 } from 'remotion';
 import { CharacterRig } from '../components/CharacterRig';
 import { WeaponClashFX } from '../components/WeaponClashFX';
+import { detailFont, titleFont } from '../components/typography';
 import type { ActionState, ExpressionState, HandPose } from '../config/characterAnimations';
 
 export const CUU_AM_TOTAL_FRAMES = 720; // 24s @ 30fps
@@ -98,8 +99,14 @@ const YinYangQiAura: React.FC<{
   const sealScale = (0.35 + 0.65 * strength) * pulse;
   const waveOffset = (frame * 6) % 80;
 
-  const shockRadius = interpolate(breakthroughProgress, [0, 1], [60, 760]);
-  const shockOpacity = interpolate(breakthroughProgress, [0, 0.15, 1], [0, 0.9, 0]);
+  const shockRadius = interpolate(breakthroughProgress, [0, 1], [60, 760], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const shockOpacity = interpolate(breakthroughProgress, [0, 0.15, 1], [0, 0.9, 0], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
 
   return (
     <svg
@@ -390,7 +397,7 @@ export const CuuAmChanKinhScene: React.FC = () => {
     frame,
     [0, 120, 270, 485, 520, 720],
     [1.06, 1.0, 1.02, 1.07, 1.04, 1.0],
-    { extrapolateRight: 'clamp' }
+    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }
   );
   const clashShake1 = frame >= 433 && frame <= 440 ? (1 - (frame - 433) / 7) * 5.0 : 0;
   const clashShake2 = frame >= 469 && frame <= 476 ? (1 - (frame - 469) / 7) * 5.5 : 0;
@@ -431,6 +438,8 @@ export const CuuAmChanKinhScene: React.FC = () => {
   const breakthroughProgress =
     frame >= 485 && frame <= 535
       ? interpolate(frame, [485, 535], [0, 1], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
           easing: Easing.out(Easing.cubic),
         })
       : 0;
@@ -475,8 +484,14 @@ export const CuuAmChanKinhScene: React.FC = () => {
       fps,
       config: { damping: 16, stiffness: 120 },
     });
-    dqX = interpolate(stepIn, [0, 1], [630, 665]);
-    tlnX = interpolate(stepIn, [0, 1], [1290, 1255]);
+    dqX = interpolate(stepIn, [0, 1], [630, 665], {
+      extrapolateLeft: 'clamp',
+      extrapolateRight: 'clamp',
+    });
+    tlnX = interpolate(stepIn, [0, 1], [1290, 1255], {
+      extrapolateLeft: 'clamp',
+      extrapolateRight: 'clamp',
+    });
     dqExpr = frame < 360 ? 'neutral' : 'angry';
     dqAct = 'hold';
     dqHand = 'palm';
@@ -512,8 +527,14 @@ export const CuuAmChanKinhScene: React.FC = () => {
       fps,
       config: { damping: 18, stiffness: 100 },
     });
-    dqX = interpolate(stepBack, [0, 1], [665, 635]);
-    tlnX = interpolate(stepBack, [0, 1], [1255, 1285]);
+    dqX = interpolate(stepBack, [0, 1], [665, 635], {
+      extrapolateLeft: 'clamp',
+      extrapolateRight: 'clamp',
+    });
+    tlnX = interpolate(stepBack, [0, 1], [1255, 1285], {
+      extrapolateLeft: 'clamp',
+      extrapolateRight: 'clamp',
+    });
     dqExpr = 'happy';
     dqAct = frame < 635 ? 'nod' : 'idle';
     dqStart = frame < 635 ? 570 : 635;
@@ -536,15 +557,24 @@ export const CuuAmChanKinhScene: React.FC = () => {
   // Flash sáng khi phá cảnh (485..504f)
   const flashOpacity =
     frame >= 485 && frame <= 504
-      ? interpolate(frame, [485, 488, 504], [0, 0.52, 0])
+      ? interpolate(frame, [485, 488, 504], [0, 0.52, 0], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
+        })
       : 0;
 
   // Fade-in mở đầu & Fade-out kết thúc
   const fadeBlackOpacity =
     frame < 16
-      ? interpolate(frame, [0, 16], [1, 0])
+      ? interpolate(frame, [0, 16], [1, 0], {
+          extrapolateLeft: 'clamp',
+          extrapolateRight: 'clamp',
+        })
       : frame > CUU_AM_TOTAL_FRAMES - 22
-        ? interpolate(frame, [CUU_AM_TOTAL_FRAMES - 22, CUU_AM_TOTAL_FRAMES], [0, 1])
+        ? interpolate(frame, [CUU_AM_TOTAL_FRAMES - 22, CUU_AM_TOTAL_FRAMES], [0, 1], {
+            extrapolateLeft: 'clamp',
+            extrapolateRight: 'clamp',
+          })
         : 0;
 
   const activeSub = SUBTITLES.find((s) => frame >= s.from && frame <= s.to);
@@ -554,22 +584,22 @@ export const CuuAmChanKinhScene: React.FC = () => {
       {/* === HỆ THỐNG ÂM THANH ĐỒNG BỘ THEO FRAME === */}
       {/* SFX 1: Bia đá mật tích Cửu Âm phát sáng (frame 55) */}
       <Sequence from={55} durationInFrames={96}>
-        <Audio src={staticFile('audio/cuu-am/sfx-stone-glow.wav')} volume={0.62} />
+        <Audio src={staticFile('audio/sfx/sfx_ch00_stone_1.wav')} volume={0.62} />
       </Sequence>
       {/* SFX 2: Song tu vận nội công hội tụ chân khí (frame 270) */}
       <Sequence from={270} durationInFrames={135}>
-        <Audio src={staticFile('audio/cuu-am/sfx-qi-gather.wav')} volume={0.68} />
+        <Audio src={staticFile('audio/sfx/sfx_ch00_palm_charge.wav')} volume={0.68} />
       </Sequence>
       {/* SFX 3: Kiếm ý hợp bích lượt 1 & 2 (frames 430 & 466 -> chạm kiếm tại 433 & 469) */}
       <Sequence from={430} durationInFrames={48}>
-        <Audio src={staticFile('audio/cuu-am/sfx-sword-ki.wav')} volume={0.75} />
+        <Audio src={staticFile('audio/sfx/sfx_combat_blade_pass.wav')} volume={0.75} />
       </Sequence>
       <Sequence from={466} durationInFrames={48}>
-        <Audio src={staticFile('audio/cuu-am/sfx-sword-ki.wav')} volume={0.72} />
+        <Audio src={staticFile('audio/sfx/sfx_combat_blade_pass.wav')} volume={0.72} />
       </Sequence>
       {/* SFX 4: Phá cảnh đại thành — tiếng chuông cổ + sóng chân khí (frame 485) */}
       <Sequence from={485} durationInFrames={126}>
-        <Audio src={staticFile('audio/cuu-am/sfx-breakthrough.wav')} volume={0.85} />
+        <Audio src={staticFile('audio/sfx/sfx_combat_qi_release.wav')} volume={0.85} />
       </Sequence>
 
       {/* === SÂN KHẤU CHÍNH (CÓ CAMERA ZOOM & RUNG CHẤN) === */}
@@ -655,6 +685,7 @@ export const CuuAmChanKinhScene: React.FC = () => {
           x={dqX}
           yStand={925}
           scale={1.08}
+          preserveScale
           expression={dqExpr}
           action={dqAct}
           handPose={dqHand}
@@ -670,6 +701,7 @@ export const CuuAmChanKinhScene: React.FC = () => {
           x={tlnX}
           yStand={925}
           scale={1.08}
+          preserveScale
           flipX
           expression={tlnExpr}
           action={tlnAct}
@@ -711,7 +743,7 @@ export const CuuAmChanKinhScene: React.FC = () => {
             border: '3px solid #D8B172',
             textAlign: 'center',
             color: '#FBF1DF',
-            fontFamily: 'Georgia, "Times New Roman", serif',
+            fontFamily: titleFont,
             boxShadow: '0 8px 24px rgba(0,0,0,0.35)',
           }}
         >
@@ -723,7 +755,7 @@ export const CuuAmChanKinhScene: React.FC = () => {
               fontSize: 19,
               marginTop: 6,
               color: '#DCEEEB',
-              fontFamily: 'system-ui, -apple-system, sans-serif',
+              fontFamily: detailFont,
             }}
           >
             Dương Quá &amp; Tiểu Long Nữ — Song tu nội công · Kiếm ý hợp bích
@@ -748,7 +780,7 @@ export const CuuAmChanKinhScene: React.FC = () => {
             fontSize: 27,
             fontWeight: 600,
             textAlign: 'center',
-            fontFamily: 'system-ui, -apple-system, sans-serif',
+            fontFamily: detailFont,
             letterSpacing: 0.3,
           }}
         >

@@ -1,0 +1,39 @@
+{
+  "name": "Hàn Tiểu Oanh",
+  "slug": "han-tieu-oanh",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F2C5B4",
+    "skinShadow": "#DAAC9C",
+    "hair": "#342A2C",
+    "hairShadow": "#231B1D",
+    "hairRibbon": "#78946D",
+    "robe": "#78946D",
+    "robeShadow": "#5A7250",
+    "lapel": "#EAE2CE",
+    "innerCollar": "#DAAC9C",
+    "belt": "#59483B",
+    "beltShadow": "#403329",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "loose_long",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "neutral"
+  }
+}

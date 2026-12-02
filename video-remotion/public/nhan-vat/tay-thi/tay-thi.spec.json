@@ -1,0 +1,39 @@
+{
+  "name": "Tây Thi",
+  "slug": "tay-thi",
+  "archetype": "female",
+  "palette": {
+    "skin": "#F6CCBC",
+    "skinShadow": "#DFB2A2",
+    "hair": "#32282A",
+    "hairShadow": "#21191B",
+    "hairRibbon": "#D98A82",
+    "robe": "#D89A94",
+    "robeShadow": "#B87872",
+    "lapel": "#F2E9D8",
+    "innerCollar": "#DFB2A2",
+    "belt": "#A64B46",
+    "beltShadow": "#823531",
+    "blush": "#EA8D86"
+  },
+  "face": {
+    "eyeType": "type_b_solid",
+    "eyelash": true,
+    "browStyle": "slender_arch",
+    "beardStyle": "none",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "long_silk_chignon",
+    "frontStyle": "parted_curtain_sidelock"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "sash_with_ribbons"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "sad"
+  }
+}

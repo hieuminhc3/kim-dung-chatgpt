@@ -1,0 +1,39 @@
+{
+  "name": "Hồ Nhất Đao",
+  "slug": "ho-nhat-dao",
+  "archetype": "male",
+  "palette": {
+    "skin": "#E3AE94",
+    "skinShadow": "#C7937A",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#4D423E",
+    "robeShadow": "#382F2C",
+    "lapel": "#695A54",
+    "innerCollar": "#E6DEC8",
+    "belt": "#784434",
+    "beltShadow": "#593024",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "full_beard",
+    "headAccessory": "none",
+    "blushEnabled": true
+  },
+  "hair": {
+    "backStyle": "wavy_mullet",
+    "frontStyle": "wavy_warrior"
+  },
+  "torso": {
+    "collarStyle": "fur_collar",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "saber_dao",
+    "actionExpression": "happy"
+  }
+}

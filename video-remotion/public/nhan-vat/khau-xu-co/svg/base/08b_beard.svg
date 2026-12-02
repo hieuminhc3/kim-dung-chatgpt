@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <defs>
+    <filter id="blur-blush" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="blur-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    
+  </defs>
+  <g transform="translate(284, 350) scale(0.88, 0.98) translate(-284, -350)"><g id="sage_beard">
+        <path d="M 196 336 C 200 390, 214 446, 248 474 L 266 456 L 284 476 C 314 452, 334 408, 340 356 C 316 376, 240 376, 196 336 Z"
+              fill="#464246" stroke="#3E1D10" stroke-width="5.5" stroke-linejoin="round"/>
+        <path d="M 294 330 C 272 326, 244 336, 226 354 C 250 354, 274 346, 294 338 C 312 346, 332 354, 350 352 C 338 336, 314 326, 294 330 Z"
+              fill="#464246" stroke="#3E1D10" stroke-width="4.5" stroke-linejoin="round"/>
+      </g></g>
+</svg>

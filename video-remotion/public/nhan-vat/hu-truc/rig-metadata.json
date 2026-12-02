@@ -1,0 +1,53 @@
+{
+  "character": "Hư Trúc",
+  "slug": "hu-truc",
+  "archetype": "monk",
+  "artboard": {
+    "width": 512,
+    "height": 640,
+    "resolutionTarget": "1920x1080"
+  },
+  "orientation": "3/4_right",
+  "armlessTorso": true,
+  "unifiedHeadHairBlock": true,
+  "proportions": {
+    "headPercent": 55.4,
+    "torsoPercent": 44.6
+  },
+  "pivots": {
+    "groundShadow": [
+      256,
+      564
+    ],
+    "torso": [
+      256,
+      558
+    ],
+    "headBase": [
+      248,
+      378
+    ],
+    "hairBack": [
+      248,
+      378
+    ],
+    "handFrontDefault": [
+      392,
+      444
+    ]
+  },
+  "expressions": [
+    "neutral",
+    "happy",
+    "sad",
+    "angry",
+    "surprised",
+    "fearful"
+  ],
+  "floatingHands": [
+    "hand_front_grip",
+    "hand_front_point",
+    "hand_front_palm",
+    "hand_front_hold"
+  ]
+}

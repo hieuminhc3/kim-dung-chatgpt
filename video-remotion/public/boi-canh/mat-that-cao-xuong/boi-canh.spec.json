@@ -1,0 +1,32 @@
+{
+  "name": "Mật thất Cao Xương",
+  "slug": "mat-that-cao-xuong",
+  "group": "B3_stone_chamber",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/mat-that-cao-xuong/raw_plate.png",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 726,
+    "yStand": 947,
+    "leftActorX": 622,
+    "rightActorX": 1300
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": [
+    "day"
+  ],
+  "artDirection": {
+    "tool": "ImageGen",
+    "prompt": "Generate a new 16:9 wide background illustration for a 2D wuxia animation: the hidden library chamber inside the Tang-era sandstone fort at Gaochang on the Silk Road, late-afternoon amber light. Use reference 1 for the adobe and sandstone ochre color family and Silk Road carved motifs. Use reference 2 only for the project's thin warm brown ink and clean 2D cel-shaded linework, not its altar nor its three pale panels. Front-on symmetrical one-point perspective, quiet ancient room of warm weathered honey-colored sandstone. Single shallow ornamental blind arch and elegant low recessed shelf niches on back wall, dusty carved geometrical borders, and a distinctive slit high on each side admitting muted amber light. No altar, statues, tablets, scrolls, books, furniture or strokes resembling writing — props will be added in animation. No people or animals. Wall-floor join around 64% from top; bottom 36% wide uninterrupted flat clean ochre stage with just a few low-contrast stone joints edging the picture. Leave center, and stage x=30% to 75%, visually open. Rich matte shapes and one-step cel shadows only; fine hand-drawn brown linework, sparse sandstone cracks, warm local light in flat shapes, light indigo/umber shade for depth. No pure white, pure black, baked dust particles, cinematic blur, photorealism, gradients on solids, or typography. Create a fresh distinct room for the same video.",
+    "references": [
+      "boi-canh/thanh-co-sa-mac-tay-vuc-master/layers/00_illustrated_base_plate.png",
+      "boi-canh/thach-that-bia-da-duoc-lua-master/layers/00_illustrated_base_plate.png"
+    ]
+  }
+}

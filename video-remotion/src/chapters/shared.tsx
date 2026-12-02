@@ -168,3 +168,56 @@ export const FloatingPortraitBadge: React.FC<{
 };
 
 export * from '../components/WuxiaOverlayKit';
+
+/** Inline crossed-swords glyph for plaques (U+2694 is absent from bundled TTFs). */
+export const CrossedSwordsIcon: React.FC<{ size?: number; color?: string }> = ({
+  size = 28,
+  color = '#F5D27B',
+}) => (
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    aria-hidden
+    style={{ display: 'inline-block', verticalAlign: '-0.14em', margin: '0 6px' }}
+  >
+    <path
+      d="M4 19l2 2 3-3 1.5 1.5 1.4-1.4-1.5-1.5L19 8l1-4-4 1-8.6 8.6-1.5-1.5-1.4 1.4 1.5 1.5L4 19z"
+      fill={color}
+      stroke="#23120A"
+      strokeWidth="1.2"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M20 19l-2 2-3-3-1.5 1.5-1.4-1.4 1.5-1.5L5 8 4 4l4 1 8.6 8.6 1.5-1.5 1.4 1.4-1.5 1.5L20 19z"
+      fill={color}
+      stroke="#23120A"
+      strokeWidth="1.2"
+      strokeLinejoin="round"
+    />
+  </svg>
+);
+
+/** Inline right arrow glyph for CrimsonPro headings (arrow codepoints are absent from CrimsonPro.ttf). */
+export const InlineArrow: React.FC<{ size?: number; color?: string }> = ({
+  size = 30,
+  color = '#9D6B4E',
+}) => (
+  <svg
+    width={size}
+    height={size * 0.72}
+    viewBox="0 0 28 20"
+    fill="none"
+    aria-hidden
+    style={{ display: 'inline-block', verticalAlign: 'middle' }}
+  >
+    <path
+      d="M2 10h22m0 0l-7-7m7 7l-7 7"
+      stroke={color}
+      strokeWidth="2.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+  </svg>
+);

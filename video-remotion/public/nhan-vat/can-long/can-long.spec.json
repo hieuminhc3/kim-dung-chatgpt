@@ -1,0 +1,39 @@
+{
+  "name": "Vua Càn Long",
+  "slug": "can-long",
+  "archetype": "angular_mature",
+  "palette": {
+    "skin": "#EEC1AA",
+    "skinShadow": "#D1A38C",
+    "hair": "#393234",
+    "hairShadow": "#262022",
+    "beard": "#393234",
+    "robe": "#C99A42",
+    "robeShadow": "#A1792E",
+    "lapel": "#425870",
+    "innerCollar": "#EEE6D1",
+    "belt": "#8F362E",
+    "beltShadow": "#6B251F",
+    "blush": "#DF8274"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "goatee",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "qing_braid",
+    "frontStyle": "qing_cap"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "none",
+    "actionExpression": "neutral"
+  }
+}

@@ -5,6 +5,7 @@ import { ActionLayer, ramp } from '../components/ActionChoreography';
 import { CannonDischarge, ImpactBloom, strikeZoom } from '../components/CombatFX';
 import { combatCue } from '../components/CombatSound';
 import { AudioController, isSpeechIntervalActive } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { CharacterRig } from '../components/CharacterRig';
 import { HostStudio } from '../components/HostStudio';
 import { ParallaxStage } from '../components/ParallaxStage';
@@ -46,7 +47,6 @@ const Scene31RedCannon: React.FC = () => {
           { src: 'audio/sfx/sfx_cannon_boom.wav', frame: fireFrame, volume: 0.89 },
           { src: 'audio/sfx/sfx_ch00_stone_2.wav', frame: fireFrame + 23, volume: 0.27 },
           combatCue('debris', fireFrame + 11, 0.27),
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: fireFrame + 24, volume: 0.20 },
         ]}
       />
 
@@ -82,15 +82,6 @@ const Scene31RedCannon: React.FC = () => {
         x={960}
         top={122}
       />
-      <RubberStamp
-        text="HỎA KHÍ LÊN NGÔI"
-        startFrame={fireFrame + 24}
-        endFrame={635}
-        x={960}
-        y={258}
-        angle={-4}
-        size="md"
-      />
       <ImpactFrameFlash frame={frame} impactAt={fireFrame} duration={3} x={721} y={644} accent="#FFF2CE" />
       <SceneTransitionOverlay mode="push-bar" startFrame={0} durationInFrames={16} />
     </AbsoluteFill>
@@ -100,8 +91,8 @@ const Scene31RedCannon: React.FC = () => {
 const Scene32FallOfMing1644: React.FC = () => {
   const frame = useCurrentFrame();
   const dur = SCENE_DURATIONS['SC-32'];
-  const princessAt = cueFrame('SC-32', 'Công chúa Trường Bình', 110);
-  const turn = cueFrame('SC-32', 'Ngô Tam Quế mở cửa Sơn Hải Quan', 380);
+  const princessAt = cueFrame('SC-32', 'Công chúa Trường Bình', 310);
+  const turn = cueFrame('SC-32', 'Ngô Tam Quế mở cửa Sơn Hải Quan', 445);
   const cutToTimeline = frame >= turn;
 
   return (
@@ -128,7 +119,7 @@ const Scene32FallOfMing1644: React.FC = () => {
           ]}
           milestones={[
             { id: 'sc32-1644', year: '1644', title: 'Giáp Thân quốc biến', caption: 'Nhà Minh sụp đổ', x: 984, appearFrame: 390 },
-            { id: 'sc32-vtc', year: 'Ra khơi', title: 'Viên Thừa Chí', caption: 'Minh chủ 7 tỉnh lánh ra Nam Dương', x: 1420, portraitSlug: 'vien-thua-chi', appearFrame: 460 },
+            { id: 'sc32-vtc', year: 'Ra khơi', title: 'Viên Thừa Chí', caption: 'Lánh ra Nam Dương', x: 1420, portraitSlug: 'vien-thua-chi', appearFrame: 460 },
           ]}
         />
       )}
@@ -138,7 +129,7 @@ const Scene32FallOfMing1644: React.FC = () => {
         text="1644 · GIÁP THÂN QUỐC BIẾN"
         startFrame={turn + 5}
         endFrame={dur - 8}
-        x={960}
+        x={540}
         y={185}
         angle={-4}
         size="lg"
@@ -149,8 +140,8 @@ const Scene32FallOfMing1644: React.FC = () => {
         eyebrow="BÍCH HUYẾT KIẾM"
         name="Viên Thừa Chí"
         subtitle="Minh chủ 7 tỉnh · Giương buồm sang Nam Dương"
-        align="left"
-        top={810}
+        align="right"
+        top={96}
       />
     </AbsoluteFill>
   );
@@ -160,7 +151,7 @@ const Scene33MandarinDuckBlades: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const dur = SCENE_DURATIONS['SC-33'];
-  const bladesAt = cueFrame('SC-33', 'Uyên Ương Đao', 25);
+  const bladesAt = cueFrame('SC-33', 'Uyên Ương Đao', 61);
   const joinAt = cueFrame('SC-33', 'ghép hai thanh đao lại', 335);
   const maximAt = cueFrame('SC-33', 'Nhân giả vô địch', 436);
   const detail = revealText(frame - joinAt, fps * 1.15);
@@ -174,7 +165,6 @@ const Scene33MandarinDuckBlades: React.FC = () => {
           { src: 'audio/sfx/sfx_sword_ring.wav', frame: joinAt + 4, volume: 0.45 },
           combatCue('ring', joinAt + 5, 0.21),
           { src: 'audio/sfx/sfx_ch00_parchment.wav', frame: maximAt, volume: 0.37 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: maximAt + 6, volume: 0.20 },
         ]}
       />
 
@@ -205,15 +195,6 @@ const Scene33MandarinDuckBlades: React.FC = () => {
       />
       <KeywordCallout text="“Nhân giả vô địch”" subtext="Người có lòng nhân từ mới không có kẻ thù"
         frame={frame} startFrame={maximAt} endFrame={dur - 8} top={108} />
-      <RubberStamp
-        text="NHÂN GIẢ VÔ ĐỊCH"
-        startFrame={maximAt + 6}
-        endFrame={dur - 8}
-        x={1490}
-        y={320}
-        angle={-5}
-        size="lg"
-      />
       <ImpactFrameFlash frame={frame} impactAt={joinAt + 4} duration={2} x={960} y={560} accent="#FFF2CE" />
     </AbsoluteFill>
   );
@@ -286,7 +267,6 @@ const Scene34WeiXiaobaoPalace: React.FC = () => {
         eyebrow="LỘC ĐỈNH KÝ · 1669"
         name="Vi Tiểu Bảo"
         subtitle="Xuất thân Lệ Xuân Viện · Nhân vật kỳ quặc nhất võ lâm"
-        stampText="ĐỈNH CAO VÔ VÕ"
         align="right"
         top={145}
       />
@@ -306,7 +286,7 @@ const Scene35CannonsVsKungfu: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const dur = SCENE_DURATIONS['SC-35'];
-  const battle = cueFrame('SC-35', 'một hạm đội Đại bác Hồng Y', 620);
+  const battle = cueFrame('SC-35', 'một hạm đội Đại bác Hồng Y', 766);
   const treatyAt = cueFrame('SC-35', 'Hiệp ước Nerchinsk', 251);
   const gearAt = cueFrame('SC-35', 'bộ đồ nghề', 473);
   const armorAt = cueFrame('SC-35', 'Bảo y đao thương', 568);
@@ -357,7 +337,6 @@ const Scene35CannonsVsKungfu: React.FC = () => {
               eyebrow="Lộc Đỉnh Ký"
               startFrame={treatyAt}
               align="left"
-              stampText="VŨ KHÍ THỜI ĐẠI"
               accentBarColor="#2B5B84"
             >
               <div style={{ display: 'grid', gridTemplateRows: `${listOpen}fr` }}>
@@ -418,6 +397,7 @@ const Scene35CannonsVsKungfu: React.FC = () => {
 
 export const Ch06DaiBacLocDinh: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+    <BgmController mode="chapter" chapterId="ch06" />
     <Series>
       <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-31']} name="SC-31 · Ninh Viễn 1626" premountFor={VIDEO_FPS}>
         <SceneFinish sceneId="SC-31">

@@ -181,34 +181,34 @@ export const CH08_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-41",
-    "text": "Thứ ba — Bàn tay sắt của Hoàng quyền tập trung: Càng về thời Minh –",
+    "text": "Thứ ba — Bàn tay sắt của Hoàng quyền tập trung:",
     "startFrame": 1296,
-    "endFrame": 1398,
+    "endFrame": 1378,
     "chapterStartFrame": 1744,
-    "chapterEndFrame": 1846
+    "chapterEndFrame": 1826
   },
   {
     "sceneId": "SC-41",
-    "text": "Thanh,",
-    "startFrame": 1398,
-    "endFrame": 1406,
-    "chapterStartFrame": 1846,
-    "chapterEndFrame": 1854
+    "text": "Càng về thời Minh – Thanh,",
+    "startFrame": 1378,
+    "endFrame": 1421,
+    "chapterStartFrame": 1826,
+    "chapterEndFrame": 1869
   },
   {
     "sceneId": "SC-41",
     "text": "bộ máy nhà nước trung ương càng hoàn thiện",
-    "startFrame": 1406,
-    "endFrame": 1471,
-    "chapterStartFrame": 1854,
-    "chapterEndFrame": 1919
+    "startFrame": 1421,
+    "endFrame": 1473,
+    "chapterStartFrame": 1869,
+    "chapterEndFrame": 1921
   },
   {
     "sceneId": "SC-41",
     "text": "và tinh vi trong việc kiểm soát xã hội:",
-    "startFrame": 1471,
+    "startFrame": 1473,
     "endFrame": 1537,
-    "chapterStartFrame": 1919,
+    "chapterStartFrame": 1921,
     "chapterEndFrame": 1985
   },
   {

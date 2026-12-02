@@ -18,8 +18,8 @@ Chức năng chính:
 
 from __future__ import annotations
 
+from contextlib import contextmanager
 import argparse
-import fcntl
 import hashlib
 import json
 import math
@@ -30,6 +30,16 @@ import sys
 import wave
 from pathlib import Path
 from typing import Any
+
+try:
+    import fcntl
+except ImportError:
+    fcntl = None  # type: ignore[assignment]
+
+try:
+    import msvcrt
+except ImportError:
+    msvcrt = None  # type: ignore[assignment]
 
 import numpy as np
 
@@ -692,7 +702,13 @@ class TTSRunner:
     def ensure_loaded(self) -> None:
         if self._tts is not None:
             return
-        from vieneu import Vieneu
+        try:
+            from vieneu import Vieneu
+        except ModuleNotFoundError as exc:
+            raise RuntimeError(
+                f"Không tìm thấy thư viện 'vieneu' (VIENEU_TTS_DIR={VIENEU_TTS_DIR}, tồn tại={VIENEU_TTS_DIR.exists()}). "
+                "Hãy cài đặt gói vieneu-tts hoặc đặt biến môi trường VIENEU_TTS_DIR trỏ tới thư mục chứa vieneu-tts."
+            ) from exc
         print(f"[TTS] Đang tải mô hình VieNeu-TTS ({TTS_PARAMS['mode']}, preset='{VOICE_PRESET}')...", flush=True)
         self._tts = Vieneu(mode=TTS_PARAMS["mode"])
         if self._tts.sample_rate != SAMPLE_RATE:
@@ -1257,8 +1273,32 @@ def main() -> int:
     return 0
 
 
+@contextmanager
+def acquire_pipeline_lock(lock_path: Path):
+    lock_path.parent.mkdir(parents=True, exist_ok=True)
+    with lock_path.open("a+b") as lock:
+        if fcntl is not None:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            try:
+                yield
+            finally:
+                fcntl.flock(lock, fcntl.LOCK_UN)
+        elif msvcrt is not None:
+            lock.seek(0)
+            if lock.tell() == 0 and lock_path.stat().st_size == 0:
+                lock.write(b"\0")
+                lock.flush()
+            lock.seek(0)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK, 1)
+            try:
+                yield
+            finally:
+                lock.seek(0)
+                msvcrt.locking(lock.fileno(), msvcrt.LK_UNLCK, 1)
+        else:
+            yield
+
+
 if __name__ == "__main__":
-    CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    with (CACHE_DIR / "pipeline.lock").open("a") as lock:
-        fcntl.flock(lock, fcntl.LOCK_EX)
+    with acquire_pipeline_lock(CACHE_DIR / "pipeline.lock"):
         sys.exit(main())

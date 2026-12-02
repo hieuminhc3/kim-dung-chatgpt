@@ -1,0 +1,40 @@
+{
+  "name": "Phòng Người Dẫn — Kệ Sách Gỗ",
+  "slug": "phong-nguoi-dan-ke-sach-go",
+  "group": "C_host_studio_desk",
+  "mode": "illustrated_plate",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 753,
+    "yDesk": 753,
+    "yStand": 852,
+    "leftActorX": 960,
+    "rightActorX": 960,
+    "actorScale": 1.08
+  },
+  "studioProps": {
+    "wallTop": "#5C544E",
+    "wallMid": "#696058",
+    "wallBottom": "#5E554F",
+    "wainscot": "#514944",
+    "deskWood": "#755038",
+    "deskLip": "#503525",
+    "deskPanel": "#624330",
+    "mugBandColor": "#A84638",
+    "centerWallProp": "none",
+    "deskAccentProp": "mini_plant"
+  },
+  "fxOverlay": {
+    "type": "desk_lamp",
+    "lampCx": 0.22,
+    "lampCy": 0.60,
+    "steamX": 468,
+    "steamY": 698,
+    "seed": 2027
+  },
+  "timeVariants": ["day"]
+}

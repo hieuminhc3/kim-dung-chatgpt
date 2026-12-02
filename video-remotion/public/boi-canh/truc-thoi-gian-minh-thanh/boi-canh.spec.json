@@ -1,0 +1,41 @@
+{
+  "name": "Trục Thời Gian Minh – Thanh",
+  "slug": "truc-thoi-gian-minh-thanh",
+  "group": "D2_timeline_scroll",
+  "mode": "procedural_vector",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "overscan": false
+  },
+  "stage": {
+    "yHorizon": 736,
+    "yStand": 736
+  },
+  "timeline": {
+    "parchmentCenter": "#EBDDC1",
+    "parchmentCorner": "#C2B59E",
+    "axisY": 736,
+    "axisHeight": 14,
+    "dynasties": [
+      { "label": "Đại Minh", "startX": 0, "endX": 620, "color": "#9E4739" },
+      { "label": "Đại Thanh", "startX": 628, "endX": 1920, "color": "#C49A52" }
+    ],
+    "bookSpans": [
+      { "title": "Bích Huyết Kiếm", "startX": 140, "endX": 590, "color": "#9E4B3B" },
+      { "title": "Lộc Đỉnh Ký", "startX": 740, "endX": 1180, "color": "#3E6B52" },
+      { "title": "Thư Kiếm – Phi Hồ", "startX": 1240, "endX": 1780, "color": "#6A4B6E" }
+    ],
+    "milestones": [
+      { "year": "1626", "x": 180, "tagY": 520, "caption": "Thành Ninh Viễn" },
+      { "year": "1644", "x": 624, "tagY": 270, "caption": "Giáp Thân quốc biến" },
+      { "year": "1689", "x": 1020, "tagY": 520, "caption": "Hiệp ước Nerchinsk" },
+      { "year": "1758", "x": 1420, "tagY": 420, "caption": "Càn Long" },
+      { "year": "1780", "x": 1750, "tagY": 280, "caption": "Đỉnh Tuyết Sơn" }
+    ]
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": ["day"]
+}

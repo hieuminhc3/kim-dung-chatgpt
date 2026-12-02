@@ -5,6 +5,7 @@ import { SceneFinish } from '../components/SceneFinish';
 import { EnergyWake, ImpactBloom, strikeZoom } from '../components/CombatFX';
 import { combatCue } from '../components/CombatSound';
 import { AudioController, isSpeechIntervalActive } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { CharacterRig } from '../components/CharacterRig';
 import { ParallaxStage } from '../components/ParallaxStage';
 import { TimelineScroll } from '../components/TimelineScroll';
@@ -19,7 +20,6 @@ import {
   InkBrushIntroCard,
   PowerMeterBar,
   RoleSpeechTag,
-  RubberStamp,
   SceneTransitionOverlay,
   StepProgressPill,
   SvgPropShowcase,
@@ -36,7 +36,6 @@ const Scene05SpringAutumn: React.FC = () => {
         totalDurationFrames={dur}
         sfxCues={[
           { src: 'audio/sfx/sfx_time_rewind_scroll.wav', frame: 8, volume: 0.85 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: 168, volume: 0.2 },
         ]}
       />
 
@@ -45,7 +44,7 @@ const Scene05SpringAutumn: React.FC = () => {
         subtitle="Cuối thời Xuân Thu"
         dynasties={[
           { label: 'Xuân Thu (Ngô – Việt)', startX: 160, endX: 1220, color: '#8A5636' },
-          { label: 'Chiến Quốc ➔ Hán', startX: 1228, endX: 1760, color: '#6E5A46' },
+          { label: 'Chiến Quốc → Hán', startX: 1228, endX: 1760, color: '#6E5A46' },
         ]}
         milestones={[
           {
@@ -76,14 +75,6 @@ const Scene05SpringAutumn: React.FC = () => {
           height={134}
           appearFrame={150}
         />
-        <RubberStamp
-          text="NẰM GAI NẾM MẬT"
-          startFrame={168}
-          x={1420}
-          y={648}
-          angle={-4}
-          size="md"
-        />
       </TimelineScroll>
 
       <StepProgressPill
@@ -112,7 +103,7 @@ const Scene06BambooForest: React.FC = () => {
   const speech = SCENE_SPEECH_INTERVALS['SC-06'];
   const talking = isSpeechIntervalActive(frame, speech);
 
-  const swingStart = cueFrame('SC-06', 'cầm gậy trúc đùa nghịch', 430);
+  const swingStart = cueFrame('SC-06', 'cầm gậy trúc đùa nghịch', 374);
   const parry = cueFrame('SC-06', 'Chính sự phản xạ hồn nhiên', 551) + 14;
   const formationStart = cueFrame('SC-06', 'Chỉ bằng vài động tác múa trúc', Math.round(dur * 0.72));
   const inFormation = frame >= formationStart;
@@ -141,7 +132,6 @@ const Scene06BambooForest: React.FC = () => {
           ...[19, 35, 50].map((offset) => ({
             src: 'audio/sfx/sfx_bamboo_whoosh.wav', frame: formationStart + offset, volume: 0.46,
           })),
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: formationStart + 26, volume: 0.18 },
         ]}
       />
 
@@ -178,15 +168,6 @@ const Scene06BambooForest: React.FC = () => {
               y={485}
               startFrame={formationStart + 8}
               endFrame={dur - 15}
-            />
-            <RubberStamp
-              text="HỌC LỎM TRƯỚC CỬA"
-              startFrame={formationStart + 26}
-              endFrame={dur - 15}
-              x={1570}
-              y={650}
-              angle={-5}
-              size="md"
             />
           </>
         ) : (<>
@@ -289,7 +270,6 @@ const Scene06BambooForest: React.FC = () => {
         eyebrow="473 TCN · NƯỚC VIỆT"
         name="A Thanh"
         subtitle="Thiếu nữ chăn dê nước Việt"
-        stampText="VIỆT NỮ KIẾM"
         align="right"
         top={120}
       />
@@ -297,7 +277,7 @@ const Scene06BambooForest: React.FC = () => {
       <WoodenSkillPlaque
         text="VÔ CHIÊU THẮNG HỮU CHIÊU"
         subtext="Phản xạ hồn nhiên hòa làm một với thiên địa"
-        startFrame={cueFrame('SC-06', 'vô chiêu mà thắng hữu chiêu', 520)}
+        startFrame={cueFrame('SC-06', 'vô chiêu mà thắng hữu chiêu', 720)}
         endFrame={formationStart - 4}
         x={960}
         top={106}
@@ -319,16 +299,16 @@ const Scene07WestShi: React.FC = () => {
   const speech = SCENE_SPEECH_INTERVALS['SC-07'];
   const talking = isSpeechIntervalActive(frame, speech);
 
-  const halt = cueFrame('SC-07', 'A Thanh sững sờ thu trúc lại', 360);
-  const strikeFrame = cueFrame('SC-07', 'luồng kiếm khí vô hình', 440);
+  const halt = cueFrame('SC-07', 'A Thanh sững sờ thu trúc lại', 441);
+  const strikeFrame = cueFrame('SC-07', 'luồng kiếm khí vô hình', 562);
   const rush = cueFrame('SC-07', 'xông thẳng vào cung Ngô', halt - 64);
   const age = frame - strikeFrame;
   const getPose = (at: number) => {
     const motion = actionPose(at - halt, [
-      [rush - halt - 14, -62, 0, 0, 9, -22], [rush - halt + 18, 83, -18, 35, -10, 46],
-      [-9, 110, 0, 52, -22, 56], [0, 137, 6, 45, -28, 62], [9, 108, 0, -39, -64, -35],
-      [31, 54, 0, -32, -21, -49], [strikeFrame - halt + 33, 54, 0, -32, -21, -49],
-      [strikeFrame - halt + 79, -298, 0, -20, 8, -21],
+      [rush - halt - 14, -62, 0, 0, 9, 14], [rush - halt + 18, 83, -18, 35, -10, 46],
+      [-9, 110, 0, 52, -22, 56], [0, 137, 6, 45, -28, 62], [9, 108, 0, 18, -22, 18],
+      [31, 54, 0, 12, -10, 22], [strikeFrame - halt + 33, 54, 0, 12, -10, 22],
+      [strikeFrame - halt + 79, -298, 0, 8, 8, 12],
     ]);
     return { x: 538 + motion.step, yStand: 944 + motion.rise, scale: 1.06, archetype: 'female' as const, hand: motion.hand };
   };
@@ -349,7 +329,6 @@ const Scene07WestShi: React.FC = () => {
           { src: 'audio/sfx/sfx_bamboo_whoosh.wav', frame: halt - 5, volume: 0.36 },
           { src: 'audio/sfx/sfx_qi_wave.wav', frame: strikeFrame, volume: 0.45 },
           combatCue('qi', strikeFrame, 0.17),
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: strikeFrame + 28, volume: 0.18 },
         ]}
       />
 
@@ -428,15 +407,6 @@ const Scene07WestShi: React.FC = () => {
         x={960}
         top={106}
       />
-      <RubberStamp
-        text="KIẾM KHÍ VÔ HÌNH"
-        startFrame={strikeFrame + 28}
-        endFrame={dur - 20}
-        x={960}
-        y={252}
-        angle={-3}
-        size="md"
-      />
       <StepProgressPill
         portraitSlug="a-thanh"
         totalSteps={4}
@@ -465,7 +435,6 @@ const Scene08ThousandYearGap: React.FC = () => {
         totalDurationFrames={dur}
         sfxCues={[
           { src: 'audio/sfx/sfx_time_rewind_scroll.wav', frame: 60, volume: 0.85 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: 260, volume: 0.18 },
         ]}
       />
 
@@ -510,33 +479,25 @@ const Scene08ThousandYearGap: React.FC = () => {
           },
         ]}
       >
-        <RubberStamp
-          text="1.500 NĂM THẤT TRUYỀN"
-          startFrame={260}
-          x={980}
-          y={555}
-          angle={-3}
-          size="md"
-        />
         {/* Cờ Thiếu Lâm & Tiêu Dao sáng lên dấu mốc Nội công kinh mạch */}
         <SvgPropShowcase
           src="dao-cu/co-phai-thieu-lam.svg"
           x={1320}
-          y={501}
-          width={124}
-          height={111}
+          y={528}
+          width={88}
+          height={78}
           appearFrame={620}
-          label="Thiếu Lâm (Đạt Ma)"
+          label="Thiếu Lâm"
           labelOnPaper
         />
         <SvgPropShowcase
-          src="dao-cu/co-phai-toan-chan.svg"
+          src="dao-cu/co-phai-tieu-dao.svg"
           x={1540}
-          y={501}
-          width={124}
-          height={111}
+          y={528}
+          width={88}
+          height={78}
           appearFrame={680}
-          label="Tiêu Dao · Nội công"
+          label="Tiêu Dao"
           labelOnPaper
         />
       </TimelineScroll>
@@ -545,19 +506,18 @@ const Scene08ThousandYearGap: React.FC = () => {
         style={{
           position: 'absolute',
           left: '50%',
-          bottom: 62,
+          bottom: 112,
           transform: 'translateX(-50%)',
           zIndex: 44,
           pointerEvents: 'none',
         }}
       >
         <PowerMeterBar
-          label="TRỰC GIÁC TỰ NHIÊN ➔ NỘI CÔNG KINH MẠCH"
+          label="TRỰC GIÁC TỰ NHIÊN → NỘI CÔNG KINH MẠCH"
           totalSegments={10}
           activeSegments={8}
           startFrame={620}
           accentColor="#7D947A"
-          stampText="NỘI CÔNG"
         />
       </div>
 
@@ -574,6 +534,7 @@ const Scene08ThousandYearGap: React.FC = () => {
 
 export const Ch01VietNuKiem: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+    <BgmController mode="chapter" chapterId="ch01" />
     <Series>
       <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-05']} name="SC-05 · Cuối thời Xuân Thu" premountFor={VIDEO_FPS}>
         <SceneFinish sceneId="SC-05">

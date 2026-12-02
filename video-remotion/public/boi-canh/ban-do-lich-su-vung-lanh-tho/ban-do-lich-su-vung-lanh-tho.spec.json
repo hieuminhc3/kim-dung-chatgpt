@@ -1,0 +1,24 @@
+{
+  "name": "Bản Đồ Lịch Sử Vùng Lãnh Thổ Tống – Liêu – Đại Lý – Tây Hạ",
+  "slug": "ban-do-lich-su-vung-lanh-tho",
+  "group": "D3_historical_map",
+  "mode": "illustrated_plate",
+  "rawPlate": "boi-canh/ban-do-lich-su-vung-lanh-tho/00_illustrated_base_plate.png",
+  "canvas": {
+    "width": 2160,
+    "height": 1215,
+    "overscan": true
+  },
+  "stage": {
+    "yHorizon": 790,
+    "yStand": 1020,
+    "leftActorX": 698,
+    "rightActorX": 1462
+  },
+  "fxOverlay": {
+    "type": "none"
+  },
+  "timeVariants": [
+    "day"
+  ]
+}

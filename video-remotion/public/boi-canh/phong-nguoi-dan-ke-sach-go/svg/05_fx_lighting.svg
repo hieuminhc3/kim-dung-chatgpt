@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" shape-rendering="geometricPrecision">
+  <defs>
+      <radialGradient id="lamp-cone" cx="22%" cy="60%" r="34%">
+        <stop offset="0%" stop-color="#F6C868" stop-opacity="0.18" />
+        <stop offset="100%" stop-color="#F6C868" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="lamp-beam" x1="0" y1="0" x2="0.25" y2="1">
+        <stop offset="0%" stop-color="#F9D67A" stop-opacity="0.34" />
+        <stop offset="68%" stop-color="#F6C460" stop-opacity="0.15" />
+        <stop offset="100%" stop-color="#F6C460" stop-opacity="0.02" />
+      </linearGradient></defs>
+  
+      <polygon points="326,580 398,524 686,804 256,806" fill="url(#lamp-beam)" />
+      <ellipse cx="422" cy="648" rx="461" ry="259" fill="url(#lamp-cone)" />
+      <path d="M 455 696 C 443 670, 469 648, 457 620 M 481 700 C 469 674, 493 652, 483 626"
+            fill="none" stroke="#FAF0DC" stroke-width="5.2" stroke-linecap="round" opacity="0.46" />
+</svg>

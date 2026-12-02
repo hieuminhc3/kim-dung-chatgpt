@@ -37,26 +37,34 @@ export const CH07_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-36",
-    "text": "tổng đà chủ Hồng Hoa Hội Trần Gia Lạc mưu tính lật đổ",
+    "text": "tổng đà chủ Hồng Hoa Hội Trần Gia Lạc",
     "startFrame": 314,
-    "endFrame": 402,
+    "endFrame": 367,
     "chapterStartFrame": 314,
-    "chapterEndFrame": 402
+    "chapterEndFrame": 367
   },
   {
     "sceneId": "SC-36",
-    "text": "nhà Thanh dựa trên bí mật thân thế kinh động cung đình Hải",
-    "startFrame": 402,
-    "endFrame": 491,
-    "chapterStartFrame": 402,
-    "chapterEndFrame": 491
+    "text": "mưu tính lật đổ nhà Thanh dựa trên bí mật thân thế",
+    "startFrame": 367,
+    "endFrame": 446,
+    "chapterStartFrame": 367,
+    "chapterEndFrame": 446
   },
   {
     "sceneId": "SC-36",
-    "text": "Ninh rằng Càn Long thực chất mang dòng máu người Hán họ Trần.",
-    "startFrame": 491,
+    "text": "kinh động cung đình Hải Ninh",
+    "startFrame": 446,
+    "endFrame": 481,
+    "chapterStartFrame": 446,
+    "chapterEndFrame": 481
+  },
+  {
+    "sceneId": "SC-36",
+    "text": "rằng Càn Long thực chất mang dòng máu người Hán họ Trần.",
+    "startFrame": 481,
     "endFrame": 579,
-    "chapterStartFrame": 491,
+    "chapterStartFrame": 481,
     "chapterEndFrame": 579
   },
   {
@@ -245,34 +253,50 @@ export const CH07_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-38",
-    "text": "Hai mươi bảy năm trước, tức năm 1753, cũng giữa trời tuyết trắng xóa,",
+    "text": "Hai mươi bảy năm trước, tức năm 1753,",
     "startFrame": 312,
-    "endFrame": 452,
+    "endFrame": 403,
     "chapterStartFrame": 2229,
+    "chapterEndFrame": 2320
+  },
+  {
+    "sceneId": "SC-38",
+    "text": "cũng giữa trời tuyết trắng xóa,",
+    "startFrame": 403,
+    "endFrame": 452,
+    "chapterStartFrame": 2320,
     "chapterEndFrame": 2369
   },
   {
     "sceneId": "SC-38",
-    "text": "hai bậc kỳ tài trọng nghĩa khinh sinh là \"Liêu Đông Đại",
+    "text": "hai bậc kỳ tài trọng nghĩa khinh sinh là",
     "startFrame": 462,
-    "endFrame": 542,
+    "endFrame": 514,
     "chapterStartFrame": 2379,
-    "chapterEndFrame": 2459
+    "chapterEndFrame": 2431
   },
   {
     "sceneId": "SC-38",
-    "text": "Hiệp\" Hồ Nhất Đao và \"Đánh khắp thiên hạ vô địch thủ\"",
-    "startFrame": 542,
-    "endFrame": 623,
-    "chapterStartFrame": 2459,
-    "chapterEndFrame": 2540
+    "text": "\"Liêu Đông Đại Hiệp\" Hồ Nhất Đao và",
+    "startFrame": 514,
+    "endFrame": 566,
+    "chapterStartFrame": 2431,
+    "chapterEndFrame": 2483
   },
   {
     "sceneId": "SC-38",
-    "text": "Miêu Nhân Phượng từng tỉ thí suốt năm ngày năm đêm bằng",
-    "startFrame": 623,
+    "text": "\"Đánh khắp thiên hạ vô địch thủ\" Miêu Nhân Phượng",
+    "startFrame": 566,
+    "endFrame": 633,
+    "chapterStartFrame": 2483,
+    "chapterEndFrame": 2550
+  },
+  {
+    "sceneId": "SC-38",
+    "text": "từng tỉ thí suốt năm ngày năm đêm bằng",
+    "startFrame": 633,
     "endFrame": 703,
-    "chapterStartFrame": 2540,
+    "chapterStartFrame": 2550,
     "chapterEndFrame": 2620
   },
   {
@@ -319,24 +343,24 @@ export const CH07_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-39",
     "text": "Hai mươi bảy năm sau, năm 1780, Hồ Phỉ con trai Hồ Nhất Đao,",
     "startFrame": 0,
-    "endFrame": 123,
+    "endFrame": 134,
     "chapterStartFrame": 2970,
-    "chapterEndFrame": 3093
+    "chapterEndFrame": 3104
   },
   {
     "sceneId": "SC-39",
-    "text": "người đang yêu tha thiết nàng Miêu",
-    "startFrame": 123,
-    "endFrame": 185,
-    "chapterStartFrame": 3093,
-    "chapterEndFrame": 3155
+    "text": "người đang yêu tha thiết nàng Miêu Nhược Lan",
+    "startFrame": 134,
+    "endFrame": 217,
+    "chapterStartFrame": 3104,
+    "chapterEndFrame": 3187
   },
   {
     "sceneId": "SC-39",
-    "text": "Nhược Lan (con gái của Miêu Nhân Phượng)",
-    "startFrame": 185,
+    "text": "(con gái của Miêu Nhân Phượng)",
+    "startFrame": 217,
     "endFrame": 255,
-    "chapterStartFrame": 3155,
+    "chapterStartFrame": 3187,
     "chapterEndFrame": 3225
   },
   {

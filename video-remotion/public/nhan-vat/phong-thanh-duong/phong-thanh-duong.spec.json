@@ -1,0 +1,39 @@
+{
+  "name": "Phong Th. Dương",
+  "slug": "phong-thanh-duong",
+  "archetype": "elder",
+  "palette": {
+    "skin": "#ECC1A8",
+    "skinShadow": "#CFA28A",
+    "hair": "#CECDCB",
+    "hairShadow": "#AEADAB",
+    "beard": "#CECDCB",
+    "robe": "#5D6F7D",
+    "robeShadow": "#44535E",
+    "lapel": "#E6DEC8",
+    "innerCollar": "#D6CEB8",
+    "belt": "#3A4650",
+    "beltShadow": "#283138",
+    "blush": "#D57666"
+  },
+  "face": {
+    "eyeType": "type_a_sclera",
+    "eyelash": false,
+    "browStyle": "sword_bold",
+    "beardStyle": "long_sage_beard",
+    "headAccessory": "none",
+    "blushEnabled": false
+  },
+  "hair": {
+    "backStyle": "high_topknot",
+    "frontStyle": "widows_peak"
+  },
+  "torso": {
+    "collarStyle": "hanfu_y",
+    "beltStyle": "flat_sash"
+  },
+  "prop": {
+    "type": "slender_jade_sword",
+    "actionExpression": "neutral"
+  }
+}

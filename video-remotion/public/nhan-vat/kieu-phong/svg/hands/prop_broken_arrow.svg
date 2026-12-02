@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="640" viewBox="0 0 512 640">
+  <g transform="translate(392, 444) rotate(28)">
+    <!-- Lower broken shaft held in hand -->
+    <path d="M -5.5 34 L -5.5 -24 L 0 -30 L 5.5 -22 L 5.5 34 Z" fill="#8C5E3A" stroke="#3E1D10" stroke-width="4.6" stroke-linejoin="round"/>
+    <!-- Jagged splintered lower break -->
+    <path d="M -4 -26 L -1 -36 L 3 -25" fill="#D4B48C" stroke="#3E1D10" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Fletching feathers at bottom -->
+    <path d="M -5 18 L -18 36 L -5 32 Z" fill="#C94B3E" stroke="#3E1D10" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M 5 18 L 18 36 L 5 32 Z" fill="#EAE0C8" stroke="#3E1D10" stroke-width="3.4" stroke-linejoin="round"/>
+    <!-- Upper snapped half with arrowhead tilted -->
+    <g transform="translate(14, -56) rotate(24)">
+      <path d="M -5 18 L -5 -54 L 5 -54 L 5 18 L 1 10 L -2 19 Z" fill="#8C5E3A" stroke="#3E1D10" stroke-width="4.4" stroke-linejoin="round"/>
+      <path d="M -14 -50 L 0 -86 L 14 -50 L 5 -54 L -5 -54 Z" fill="#6F7A84" stroke="#3E1D10" stroke-width="4.6" stroke-linejoin="round"/>
+      <path d="M 0 -82 L 11 -52 L 0 -54 Z" fill="#4E5760"/>
+    </g>
+  </g>
+</svg>

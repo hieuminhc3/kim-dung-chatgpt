@@ -63,24 +63,24 @@ export const CH06_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-31",
     "text": "là một vị đại hiệp giống Quách Tĩnh hay Dương Quá,",
     "startFrame": 456,
-    "endFrame": 535,
+    "endFrame": 519,
     "chapterStartFrame": 456,
-    "chapterEndFrame": 535
+    "chapterEndFrame": 519
   },
   {
     "sceneId": "SC-31",
-    "text": "mà chính là những khẩu Hồng Y Đại",
-    "startFrame": 535,
-    "endFrame": 592,
-    "chapterStartFrame": 535,
-    "chapterEndFrame": 592
+    "text": "mà chính là những khẩu Hồng Y Đại Pháo",
+    "startFrame": 519,
+    "endFrame": 586,
+    "chapterStartFrame": 519,
+    "chapterEndFrame": 586
   },
   {
     "sceneId": "SC-31",
-    "text": "Pháo đúc theo kỹ thuật Bồ Đào Nha – Hà Lan!",
-    "startFrame": 592,
+    "text": "đúc theo kỹ thuật Bồ Đào Nha – Hà Lan!",
+    "startFrame": 586,
     "endFrame": 663,
-    "chapterStartFrame": 592,
+    "chapterStartFrame": 586,
     "chapterEndFrame": 663
   },
   {
@@ -125,34 +125,42 @@ export const CH06_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-31",
-    "text": "Con trai ông là Viên Thừa Chí được Thần Kiếm",
+    "text": "Con trai ông là Viên Thừa Chí",
     "startFrame": 1042,
-    "endFrame": 1110,
+    "endFrame": 1079,
     "chapterStartFrame": 1042,
-    "chapterEndFrame": 1110
+    "chapterEndFrame": 1079
   },
   {
     "sceneId": "SC-31",
-    "text": "Tiên Viên Mục Nhân Thanh nuôi dạy trên núi Hoa Sơn,",
-    "startFrame": 1110,
-    "endFrame": 1186,
-    "chapterStartFrame": 1110,
-    "chapterEndFrame": 1186
+    "text": "được Thần Kiếm Tiên Viên Mục Nhân Thanh",
+    "startFrame": 1079,
+    "endFrame": 1133,
+    "chapterStartFrame": 1079,
+    "chapterEndFrame": 1133
   },
   {
     "sceneId": "SC-31",
-    "text": "lại học thêm kiếm pháp quỷ dị của Kim Xà Lang Quân",
-    "startFrame": 1186,
-    "endFrame": 1268,
-    "chapterStartFrame": 1186,
-    "chapterEndFrame": 1268
+    "text": "nuôi dạy trên núi Hoa Sơn, lại học thêm kiếm pháp quỷ dị",
+    "startFrame": 1133,
+    "endFrame": 1231,
+    "chapterStartFrame": 1133,
+    "chapterEndFrame": 1231
   },
   {
     "sceneId": "SC-31",
-    "text": "Hạ Tuyết Nghi để trở thành Minh chủ bảy tỉnh võ lâm.",
-    "startFrame": 1268,
+    "text": "của Kim Xà Lang Quân Hạ Tuyết Nghi",
+    "startFrame": 1231,
+    "endFrame": 1291,
+    "chapterStartFrame": 1231,
+    "chapterEndFrame": 1291
+  },
+  {
+    "sceneId": "SC-31",
+    "text": "để trở thành Minh chủ bảy tỉnh võ lâm.",
+    "startFrame": 1291,
     "endFrame": 1350,
-    "chapterStartFrame": 1268,
+    "chapterStartFrame": 1291,
     "chapterEndFrame": 1350
   },
   {
@@ -197,18 +205,18 @@ export const CH06_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-32",
-    "text": "ngay sau đó Ngô Tam Quế mở cửa Sơn Hải",
+    "text": "ngay sau đó Ngô Tam Quế mở cửa Sơn Hải Quan",
     "startFrame": 424,
-    "endFrame": 495,
+    "endFrame": 504,
     "chapterStartFrame": 1799,
-    "chapterEndFrame": 1870
+    "chapterEndFrame": 1879
   },
   {
     "sceneId": "SC-32",
-    "text": "Quan rước quân Mãn Thanh tràn vào thống trị Trung Hoa.",
-    "startFrame": 495,
+    "text": "rước quân Mãn Thanh tràn vào thống trị Trung Hoa.",
+    "startFrame": 504,
     "endFrame": 574,
-    "chapterStartFrame": 1870,
+    "chapterStartFrame": 1879,
     "chapterEndFrame": 1949
   },
   {
@@ -357,18 +365,18 @@ export const CH06_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-34",
-    "text": "thượng thừa từ Tổng đà chủ Thiên Địa Hội Trần Cận",
+    "text": "thượng thừa từ Tổng đà chủ Thiên Địa Hội Trần Cận Nam",
     "startFrame": 484,
-    "endFrame": 562,
+    "endFrame": 571,
     "chapterStartFrame": 3308,
-    "chapterEndFrame": 3386
+    "chapterEndFrame": 3395
   },
   {
     "sceneId": "SC-34",
-    "text": "Nam lẫn độc thủ thần ni Cửu Nạn Sư Thái",
-    "startFrame": 562,
+    "text": "lẫn độc thủ thần ni Cửu Nạn Sư Thái",
+    "startFrame": 571,
     "endFrame": 633,
-    "chapterStartFrame": 3386,
+    "chapterStartFrame": 3395,
     "chapterEndFrame": 3457
   },
   {
@@ -493,26 +501,26 @@ export const CH06_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-35",
-    "text": "Giáo chủ Hồng An Thông của Thần Long",
+    "text": "Giáo chủ Hồng An Thông của Thần Long Giáo",
     "startFrame": 849,
-    "endFrame": 905,
+    "endFrame": 907,
     "chapterStartFrame": 4653,
-    "chapterEndFrame": 4709
+    "chapterEndFrame": 4711
   },
   {
     "sceneId": "SC-35",
-    "text": "Giáo luyện võ suốt bảy tám mươi năm,",
-    "startFrame": 905,
-    "endFrame": 961,
-    "chapterStartFrame": 4709,
-    "chapterEndFrame": 4765
+    "text": "luyện võ suốt bảy tám mươi năm,",
+    "startFrame": 907,
+    "endFrame": 955,
+    "chapterStartFrame": 4711,
+    "chapterEndFrame": 4759
   },
   {
     "sceneId": "SC-35",
     "text": "xưng hùng xưng bá một cõi,",
-    "startFrame": 961,
+    "startFrame": 955,
     "endFrame": 1003,
-    "chapterStartFrame": 4765,
+    "chapterStartFrame": 4759,
     "chapterEndFrame": 4807
   },
   {

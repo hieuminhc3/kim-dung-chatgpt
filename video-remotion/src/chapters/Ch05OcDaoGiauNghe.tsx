@@ -4,6 +4,7 @@ import { SceneFinish } from '../components/SceneFinish';
 import { ImpactBloom, strikeZoom } from '../components/CombatFX';
 import { combatCue } from '../components/CombatSound';
 import { AudioController, isSpeechIntervalActive } from '../components/AudioController';
+import { BgmController } from '../components/BgmController';
 import { ActionLayer, GroundSweep, ramp, settle } from '../components/ActionChoreography';
 import { CharacterRig } from '../components/CharacterRig';
 import { CaoXuongDoor, CaoXuongDust } from '../components/CaoXuongDoor';
@@ -19,9 +20,9 @@ import {
   FloatingPortraitBadge,
   ImpactFrameFlash,
   InkBrushIntroCard,
+  InlineArrow,
   KeywordCallout,
   ParchmentCard,
-  RubberStamp,
   SceneTransitionOverlay,
   StepProgressPill,
   SvgPropShowcase,
@@ -78,7 +79,6 @@ const Scene27ChivalrousIsland: React.FC = () => {
         totalDurationFrames={dur}
         sfxCues={[
           { src: 'audio/sfx/sfx_gong_open.wav', frame: 8, volume: 0.46 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: mastersAt + 18, volume: 0.2 },
           { src: 'audio/sfx/sfx_page_turn.wav', frame: readingAt, volume: 0.28 },
         ]}
       />
@@ -114,21 +114,11 @@ const Scene27ChivalrousIsland: React.FC = () => {
         eyebrow="Vì sao là ngoại lệ?"
         name="Thạch Phá Thiên"
         subtitle="Ngoại lệ duy nhất giữa thời mạt pháp"
-        stampText="HIỆP KHÁCH HÀNH"
         align="left"
         top={98}
       />
       <KeywordCallout text="24 thạch thất · Thơ Lý Bạch"
         frame={frame} startFrame={mastersAt} endFrame={readingAt} />
-      <RubberStamp
-        text="24 THẠCH THẤT"
-        startFrame={mastersAt + 18}
-        endFrame={readingAt}
-        x={960}
-        y={325}
-        angle={-4}
-        size="lg"
-      />
       <SceneTransitionOverlay mode="push-bar" startFrame={0} durationInFrames={16} />
     </AbsoluteFill>
   );
@@ -157,7 +147,6 @@ const Scene28ShiPotian: React.FC = () => {
           ...qiCues(release, 0.42),
           { src: 'audio/sfx/sfx_fire_collapse.wav', frame: collapse, volume: 0.8 },
           { src: 'audio/sfx/sfx_ch00_stone_3.wav', frame: collapse + 15, volume: 0.26 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: collapse + 18, volume: 0.2 },
           combatCue('debris', collapse + 9, 0.29),
         ]}
       />
@@ -210,15 +199,6 @@ const Scene28ShiPotian: React.FC = () => {
         endFrame={collapse + 55}
         top={116}
       />
-      <RubberStamp
-        text="VÔ TỰ CHÂN KINH"
-        startFrame={collapse + 18}
-        endFrame={dur}
-        x={1240}
-        y={380}
-        angle={-5}
-        size="lg"
-      />
       <ImpactFrameFlash frame={frame} impactAt={collapse} duration={3} x={1120} y={700} />
 
     </AbsoluteFill>
@@ -228,8 +208,8 @@ const Scene28ShiPotian: React.FC = () => {
 const Scene29LianchengJue: React.FC = () => {
   const frame = useCurrentFrame();
   const dur = SCENE_DURATIONS['SC-29'];
-  const editAt = cueFrame('SC-29', 'cố tình xuyên tạc Đường Thi Kiếm Pháp', 290);
-  const snowAt = cueFrame('SC-29', 'kho báu', Math.round(dur * 0.68));
+  const editAt = cueFrame('SC-29', 'cố tình xuyên tạc Đường Thi Kiếm Pháp', 1062);
+  const snowAt = cueFrame('SC-29', 'thung lũng tuyết trắng', 1567);
   const cutToSnow = frame >= snowAt;
 
   return (
@@ -239,14 +219,13 @@ const Scene29LianchengJue: React.FC = () => {
         totalDurationFrames={dur}
         sfxCues={[
           { src: 'audio/sfx/sfx_page_turn.wav', frame: editAt, volume: 0.64 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: editAt + 24, volume: 0.2 },
           { src: 'audio/sfx/sfx_blizzard_wind.wav', frame: snowAt, volume: 0.63 },
         ]}
       />
 
       {!cutToSnow ? (
         <ParallaxStage layerMode="plate" slug="nen-toi-trung-bay-bao-khi">
-          <SvgPropShowcase src="dao-cu/sach-lien-thanh-quyet.svg" x={580} y={500} width={290} height={310} appearFrame={40} label="Đường Thi ➔ Thảng Thi Kiếm Pháp" />
+          <SvgPropShowcase src="dao-cu/sach-lien-thanh-quyet.svg" x={580} y={500} width={290} height={310} appearFrame={40} label="Đường Thi → Thảng Thi Kiếm Pháp" />
           <SvgPropShowcase src="dao-cu/ruong-kho-bau.svg" x={1300} y={520} width={320} height={280} appearFrame={220} label="Kho báu tẩm kịch độc" />
         </ParallaxStage>
       ) : (
@@ -273,18 +252,9 @@ const Scene29LianchengJue: React.FC = () => {
       {frame >= editAt && frame < editAt + 160 && (
         <div style={{ position: 'absolute', top: 270, left: 840, width: 910, zIndex: 41, pointerEvents: 'none' }}>
           <ParchmentCard accentBarColor="#B8352A" style={{ padding: '32px 36px 26px', textAlign: 'center' }}>
-            <RubberStamp
-              text="THẦY GIẤU NGHỀ · XUYÊN TẠC"
-              startFrame={editAt + 24}
-              endFrame={editAt + 160}
-              x={700}
-              y={32}
-              angle={-5}
-              size="sm"
-            />
             <div style={{ display: 'flex', justifyContent: 'space-around', alignItems: 'center', font: `610 42px ${titleFont}`, marginTop: 14 }}>
               <span style={{ textDecoration: frame > editAt + 20 ? 'line-through #a94138' : undefined }}>Đường Thi</span>
-              <span style={{ color: '#9D6B4E', fontSize: 34 }}>➔</span>
+              <InlineArrow size={34} color="#9D6B4E" />
               <span style={{ color: '#a94138', opacity: frame > editAt + 20 ? 1 : 0 }}>Thảng Thi</span>
             </div>
             <svg width="804" height="125" viewBox="0 0 804 125" style={{ marginTop: 8 }}>
@@ -295,12 +265,11 @@ const Scene29LianchengJue: React.FC = () => {
         </div>
       )}
       <InkBrushIntroCard
-        startFrame={1240}
-        endFrame={1680}
+        startFrame={snowAt + 8}
+        endFrame={dur - 12}
         eyebrow="Liên Thành Quyết"
         name="Địch Vân"
         subtitle="Chẳng bao giờ truyền võ cho người đời nữa"
-        stampText="THUNG LŨNG TUYẾT"
         align="right"
         top={240}
       />
@@ -330,7 +299,6 @@ const Scene30GaochangDesert: React.FC = () => {
           { src: 'audio/sfx/sfx_blizzard_wind.wav', frame: 0, volume: 0.17, durationInFrames: doorAt, loop: true, fadeInFrames: 20, fadeOutFrames: 26 },
           { src: 'audio/sfx/sfx_cao_xuong_door.wav', frame: doorAt + 2, volume: 0.52, durationInFrames: 48, fadeOutFrames: 6 },
           { src: 'audio/sfx/sfx_page_turn.wav', frame: itemsAt + 3, volume: 0.43 },
-          { src: 'audio/sfx/sfx_seal_stamp.wav', frame: boardAt + 22, volume: 0.22 },
         ]}
       />
 
@@ -359,7 +327,7 @@ const Scene30GaochangDesert: React.FC = () => {
           <CaoXuongDust age={doorAge} />
         </ParallaxStage>
       ) : (
-        <ParallaxStage layerMode="plate" slug="thanh-co-sa-mac-tay-vuc-master" panX={interpolate(frame, [0, dur], [-20, 20])}>
+        <ParallaxStage layerMode="plate" slug="thanh-co-sa-mac-tay-vuc-master" panX={interpolate(frame, [0, dur], [-20, 20], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}>
           <CharacterRig slug="ly-van-tu" archetype="female" x={620} yStand={950} scale={1.06} expression="sad" action="idle" talking={talking} showFaceFx={false} />
           <CrownTitleBadge
             text="Lý Văn Tú"
@@ -380,17 +348,8 @@ const Scene30GaochangDesert: React.FC = () => {
         eyebrow="Bạch Mã Khiếu Tây Phong"
         name="Lý Văn Tú"
         subtitle="Truy tìm di tích cổ Cao Xương nơi sa mạc Tây Vực"
-        stampText="TÂY VỰC"
         align="right"
         top={106}
-      />
-      <RubberStamp
-        text="KHÔNG PHẢI VÕ CÔNG · LÀ VĂN HÓA"
-        startFrame={boardAt + 22}
-        x={1180}
-        y={320}
-        angle={-4}
-        size="md"
       />
 
     </AbsoluteFill>
@@ -442,6 +401,7 @@ const Chapter05ProgressPill: React.FC = () => {
 
 export const Ch05OcDaoGiauNghe: React.FC = () => (
   <AbsoluteFill style={{ backgroundColor: '#1E1B22' }}>
+    <BgmController mode="chapter" chapterId="ch05" />
     <Series>
       <Series.Sequence durationInFrames={SCENE_DURATIONS['SC-27']} name="SC-27 · Hiệp Khách Đảo" premountFor={VIDEO_FPS}>
         <SceneFinish sceneId="SC-27">

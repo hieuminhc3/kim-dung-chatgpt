@@ -37,26 +37,26 @@ export const CH03_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-14",
-    "text": "Lúc này,",
+    "text": "Lúc này, tên hai chàng thiếu niên Quách Tĩnh và Dương Khang",
     "startFrame": 192,
-    "endFrame": 206,
+    "endFrame": 275,
     "chapterStartFrame": 192,
-    "chapterEndFrame": 206
+    "chapterEndFrame": 275
   },
   {
     "sceneId": "SC-14",
-    "text": "tên hai chàng thiếu niên Quách Tĩnh và Dương Khang được đạo trưởng Khâu",
-    "startFrame": 206,
-    "endFrame": 306,
-    "chapterStartFrame": 206,
-    "chapterEndFrame": 306
+    "text": "được đạo trưởng Khâu Xứ Cơ đặt chính là",
+    "startFrame": 275,
+    "endFrame": 341,
+    "chapterStartFrame": 275,
+    "chapterEndFrame": 341
   },
   {
     "sceneId": "SC-14",
-    "text": "Xứ Cơ đặt chính là để nhắc nhớ mối nhục \"Tĩnh Khang\" chưa rửa.",
-    "startFrame": 306,
+    "text": "để nhắc nhớ mối nhục \"Tĩnh Khang\" chưa rửa.",
+    "startFrame": 341,
     "endFrame": 405,
-    "chapterStartFrame": 306,
+    "chapterStartFrame": 341,
     "chapterEndFrame": 405
   },
   {
@@ -143,24 +143,24 @@ export const CH03_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-15",
     "text": "sang thời Nam Tống,",
     "startFrame": 664,
-    "endFrame": 694,
+    "endFrame": 702,
     "chapterStartFrame": 1094,
-    "chapterEndFrame": 1124
+    "chapterEndFrame": 1132
   },
   {
     "sceneId": "SC-15",
-    "text": "hậu duệ trực hệ của Đoàn Dự là Nam",
-    "startFrame": 694,
-    "endFrame": 762,
-    "chapterStartFrame": 1124,
-    "chapterEndFrame": 1192
+    "text": "hậu duệ trực hệ của Đoàn Dự là",
+    "startFrame": 702,
+    "endFrame": 756,
+    "chapterStartFrame": 1132,
+    "chapterEndFrame": 1186
   },
   {
     "sceneId": "SC-15",
-    "text": "Đế Đoàn Trí Hưng tức Nhất Đăng Đại Sư",
-    "startFrame": 762,
+    "text": "Nam Đế Đoàn Trí Hưng tức Nhất Đăng Đại Sư",
+    "startFrame": 756,
     "endFrame": 829,
-    "chapterStartFrame": 1192,
+    "chapterStartFrame": 1186,
     "chapterEndFrame": 1259
   },
   {
@@ -319,56 +319,56 @@ export const CH03_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-16",
     "text": "đại xảo bất công\" từ thanh Huyền Thiết Trọng Kiếm nặng",
     "startFrame": 490,
-    "endFrame": 565,
+    "endFrame": 564,
     "chapterStartFrame": 2680,
-    "chapterEndFrame": 2755
+    "chapterEndFrame": 2754
   },
   {
     "sceneId": "SC-16",
-    "text": "bảy tám mươi cân và tự sáng tạo ra Ám Nhiên",
-    "startFrame": 565,
-    "endFrame": 639,
-    "chapterStartFrame": 2755,
-    "chapterEndFrame": 2829
+    "text": "bảy tám mươi cân và tự sáng tạo ra",
+    "startFrame": 564,
+    "endFrame": 634,
+    "chapterStartFrame": 2754,
+    "chapterEndFrame": 2824
   },
   {
     "sceneId": "SC-16",
-    "text": "Tiêu Hồn Chưởng từ nỗi đau chia ly mười sáu năm.",
-    "startFrame": 639,
+    "text": "Ám Nhiên Tiêu Hồn Chưởng từ nỗi đau chia ly mười sáu năm.",
+    "startFrame": 634,
     "endFrame": 714,
-    "chapterStartFrame": 2829,
+    "chapterStartFrame": 2824,
     "chapterEndFrame": 2904
   },
   {
     "sceneId": "SC-17",
     "text": "Năm 1259, dưới chân thành Tương Dương,",
     "startFrame": 0,
-    "endFrame": 58,
+    "endFrame": 95,
     "chapterStartFrame": 2934,
-    "chapterEndFrame": 2992
+    "chapterEndFrame": 3029
   },
   {
     "sceneId": "SC-17",
-    "text": "Dương Quá phi đá giết chết Đại Hãn",
-    "startFrame": 58,
-    "endFrame": 125,
-    "chapterStartFrame": 2992,
-    "chapterEndFrame": 3059
+    "text": "Dương Quá phi đá giết chết Đại Hãn Mông Kha",
+    "startFrame": 95,
+    "endFrame": 158,
+    "chapterStartFrame": 3029,
+    "chapterEndFrame": 3092
   },
   {
     "sceneId": "SC-17",
-    "text": "Mông Kha ngay giữa vạn quân Mông Cổ,",
-    "startFrame": 125,
-    "endFrame": 192,
-    "chapterStartFrame": 3059,
-    "chapterEndFrame": 3126
+    "text": "ngay giữa vạn quân Mông Cổ,",
+    "startFrame": 158,
+    "endFrame": 208,
+    "chapterStartFrame": 3092,
+    "chapterEndFrame": 3142
   },
   {
     "sceneId": "SC-17",
     "text": "giúp Nam Tống có thêm hơn mười năm bình yên.",
-    "startFrame": 192,
+    "startFrame": 208,
     "endFrame": 275,
-    "chapterStartFrame": 3126,
+    "chapterStartFrame": 3142,
     "chapterEndFrame": 3209
   },
   {
@@ -397,34 +397,26 @@ export const CH03_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-18",
-    "text": "Năm 1273,",
+    "text": "Năm 1273, sau hơn ba mươi năm ròng rã chống chọi trước",
     "startFrame": 89,
-    "endFrame": 105,
+    "endFrame": 200,
     "chapterStartFrame": 3505,
-    "chapterEndFrame": 3521
-  },
-  {
-    "sceneId": "SC-18",
-    "text": "sau hơn ba mươi năm ròng rã chống chọi trước",
-    "startFrame": 105,
-    "endFrame": 185,
-    "chapterStartFrame": 3521,
-    "chapterEndFrame": 3601
+    "chapterEndFrame": 3616
   },
   {
     "sceneId": "SC-18",
     "text": "đế chế kỵ binh mạnh nhất thế giới lúc bấy giờ,",
-    "startFrame": 185,
-    "endFrame": 273,
-    "chapterStartFrame": 3601,
-    "chapterEndFrame": 3689
+    "startFrame": 200,
+    "endFrame": 277,
+    "chapterStartFrame": 3616,
+    "chapterEndFrame": 3693
   },
   {
     "sceneId": "SC-18",
     "text": "Thành Tương Dương thất thủ!",
-    "startFrame": 273,
+    "startFrame": 277,
     "endFrame": 313,
-    "chapterStartFrame": 3689,
+    "chapterStartFrame": 3693,
     "chapterEndFrame": 3729
   },
   {
@@ -463,32 +455,40 @@ export const CH03_SUBTITLES: SubtitleCue[] = [
     "sceneId": "SC-18",
     "text": "Đồ Long Đao và Ỷ Thiên Kiếm,",
     "startFrame": 649,
-    "endFrame": 698,
+    "endFrame": 692,
     "chapterStartFrame": 4065,
-    "chapterEndFrame": 4114
+    "chapterEndFrame": 4108
   },
   {
     "sceneId": "SC-18",
-    "text": "giấu trực tiếp bên trong binh pháp Vũ Mục Di",
-    "startFrame": 698,
-    "endFrame": 769,
-    "chapterStartFrame": 4114,
-    "chapterEndFrame": 4185
+    "text": "giấu trực tiếp bên trong binh pháp",
+    "startFrame": 692,
+    "endFrame": 737,
+    "chapterStartFrame": 4108,
+    "chapterEndFrame": 4153
   },
   {
     "sceneId": "SC-18",
-    "text": "Thư của Nhạc Phi cùng hai bộ tuyệt học Cửu",
-    "startFrame": 769,
-    "endFrame": 839,
-    "chapterStartFrame": 4185,
-    "chapterEndFrame": 4255
+    "text": "Vũ Mục Di Thư của Nhạc Phi",
+    "startFrame": 737,
+    "endFrame": 790,
+    "chapterStartFrame": 4153,
+    "chapterEndFrame": 4206
   },
   {
     "sceneId": "SC-18",
-    "text": "Âm Chân Kinh và Hàng Long Thập Bát Chưởng.",
-    "startFrame": 839,
+    "text": "cùng hai bộ tuyệt học Cửu Âm Chân Kinh",
+    "startFrame": 790,
+    "endFrame": 848,
+    "chapterStartFrame": 4206,
+    "chapterEndFrame": 4264
+  },
+  {
+    "sceneId": "SC-18",
+    "text": "và Hàng Long Thập Bát Chưởng.",
+    "startFrame": 848,
     "endFrame": 903,
-    "chapterStartFrame": 4255,
+    "chapterStartFrame": 4264,
     "chapterEndFrame": 4319
   },
   {

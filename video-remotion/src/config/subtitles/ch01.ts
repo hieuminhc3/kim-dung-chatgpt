@@ -245,42 +245,34 @@ export const CH01_SUBTITLES: SubtitleCue[] = [
   },
   {
     "sceneId": "SC-07",
-    "text": "Tuy nhiên,",
+    "text": "Tuy nhiên, luồng kiếm khí vô hình từ đầu gậy trúc phóng ra",
     "startFrame": 549,
-    "endFrame": 563,
+    "endFrame": 622,
     "chapterStartFrame": 2297,
-    "chapterEndFrame": 2311
+    "chapterEndFrame": 2370
   },
   {
     "sceneId": "SC-07",
-    "text": "luồng kiếm khí vô hình",
-    "startFrame": 563,
-    "endFrame": 596,
-    "chapterStartFrame": 2311,
-    "chapterEndFrame": 2344
-  },
-  {
-    "sceneId": "SC-07",
-    "text": "từ đầu gậy trúc phóng ra vẫn xuyên qua không khí,",
-    "startFrame": 596,
+    "text": "vẫn xuyên qua không khí,",
+    "startFrame": 622,
     "endFrame": 671,
-    "chapterStartFrame": 2344,
+    "chapterStartFrame": 2370,
     "chapterEndFrame": 2419
   },
   {
     "sceneId": "SC-07",
     "text": "chấn thương lồng ngực Tây Thi, tạo nên điển tích \"Tây Tử phủ tâm\" —",
     "startFrame": 671,
-    "endFrame": 766,
+    "endFrame": 755,
     "chapterStartFrame": 2419,
-    "chapterEndFrame": 2514
+    "chapterEndFrame": 2503
   },
   {
     "sceneId": "SC-07",
     "text": "nàng Tây Thi ôm ngực nhíu mày đẹp nghiêng nước nghiêng thành.",
-    "startFrame": 766,
+    "startFrame": 755,
     "endFrame": 847,
-    "chapterStartFrame": 2514,
+    "chapterStartFrame": 2503,
     "chapterEndFrame": 2595
   },
   {
