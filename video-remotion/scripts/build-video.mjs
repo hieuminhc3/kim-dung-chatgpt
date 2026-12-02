@@ -7,14 +7,12 @@ const manifest = JSON.parse(readFileSync('public/audio/voiceover/manifest.json',
 const wordTimings = JSON.parse(readFileSync('src/config/word-timings.json', 'utf8'));
 const remotionCli = './node_modules/@remotion/cli/remotion-cli.js';
 const entrypoint = 'src/index.ts';
-const rawArgs = process.argv.slice(2);
-const resume = rawArgs.includes('--resume');
-const [mode = 'draft', selectedChapter] = rawArgs.filter((arg) => arg !== '--resume');
+const [mode = 'draft', selectedChapter] = process.argv.slice(2);
 const chapters = manifest.chapters.filter((chapter) => !selectedChapter || chapter.chapterId === selectedChapter);
 
 if (!['draft', 'stills', 'master', 'chapters'].includes(mode) || chapters.length === 0 ||
     (selectedChapter && ['master', 'chapters'].includes(mode))) {
-  throw new Error('Cách dùng: build-video.mjs draft [ch00..ch08] | stills [ch00..ch08] | master [--resume] | chapters');
+  throw new Error('Cách dùng: build-video.mjs draft [ch00..ch08] | stills [ch00..ch08] | master | chapters');
 }
 
 mkdirSync('out', { recursive: true });
@@ -57,29 +55,8 @@ function writeChapters() {
   writeFileSync('out/youtube-chapters.txt', lines.join('\n') + '\n' + readMusicCredits(), 'utf8');
 }
 
-function isChapterComplete(filename, chapter) {
-  if (!existsSync(filename)) return false;
-  try {
-    const probe = JSON.parse(capture('ffprobe', ['-v', 'error', '-show_streams', '-of', 'json', filename]).stdout);
-    const video = probe.streams.find((stream) => stream.codec_type === 'video');
-    const audio = probe.streams.find((stream) => stream.codec_type === 'audio');
-    if (!video || !audio) return false;
-    const [fpsNumerator, fpsDenominator] = video.r_frame_rate.split('/').map(Number);
-    return video.width === 1920 && video.height === 1080 &&
-      fpsNumerator / fpsDenominator === manifest.fps &&
-      Number(video.nb_frames) === chapter.durationFrames &&
-      Number(audio.sample_rate) === manifest.sampleRate;
-  } catch {
-    return false;
-  }
-}
-
 function renderChapter(chapter) {
   const path = `out/${chapter.chapterId}`;
-  if (resume && isChapterComplete(`${path}.mp4`, chapter)) {
-    console.log(`Bỏ qua ${chapter.chapterId}.mp4 (đã hoàn thành đủ ${chapter.durationFrames} frames).`);
-    return;
-  }
   runRemotion([
     'render', entrypoint, chapter.compositionId, `${path}.tmp.mp4`,
     '--codec=h264', '--crf=15', '--pixel-format=yuv420p', '--color-space=bt709',
